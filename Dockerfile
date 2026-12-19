@@ -6,6 +6,7 @@ COPY *.py *.html products.json return-policy.md ./
 COPY knowledge/ knowledge/
 COPY data/inventory.json data/orders.sqlite3 data/
 COPY training/evaluation/benchmark.json training/evaluation/
+COPY training/evaluation/clean-v2/scores.json training/evaluation/clean-v2/
 USER 10001:10001
 EXPOSE 8780
 CMD ["python","chat.py"]

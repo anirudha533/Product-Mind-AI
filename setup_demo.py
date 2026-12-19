@@ -22,26 +22,27 @@ def orders():
 def install():
     from huggingface_hub import snapshot_download
     from training.publish_adapters import BASES
-    tuning = ROOT / 'training/tuning'
-    index = tuning / 'results.json'
-    config = json.loads(index.read_text()) if index.exists() else {}
+    from urllib.request import urlopen
+    release = "https://github.com/anirudha533/Product-Mind-AI/releases/download/clean-v2"
+    checks = json.loads((ROOT/'training/evaluation/clean-v2/assets.json').read_text())
     for name, (base, rev) in BASES.items():
         weights = Path.home()/'.cache/novatech-mlx'/name
         if not (weights/'model.safetensors').exists():
             snapshot_download(base, revision=rev, local_dir=weights)
-        if name not in config:
-            config[name] = {'best':'published'}
-        path = tuning/name/config[name]['best']
-        if config[name]['best'] != 'published':
-            if not (path/'adapters.safetensors').exists():
-                raise FileNotFoundError(path)
-            continue
-        release = json.loads((ROOT/'training/evaluation'/f'{name}-published.json').read_text())
-        snapshot_download(release['repo'],revision=release['revision'],local_dir=path,
-                          allow_patterns=['adapter_config.json','adapters.safetensors'])
-        if hashlib.sha256((path/'adapters.safetensors').read_bytes()).hexdigest()!=release['sha256']:
-            raise ValueError(f'Unexpected adapter checksum for {name}')
-    index.write_text(json.dumps(config,indent=2)+'\n')
+        path = ROOT/'training/adapters/clean-v2'/name/'selected'
+        path.mkdir(parents=True,exist_ok=True)
+        for filename in ('adapters.safetensors','adapter_config.json'):
+            asset = f'{name}-{filename}'
+            target = path/filename
+            if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()==checks[asset]:
+                continue
+            if target.exists():
+                raise ValueError(f'Preserving existing local file at {target}. Move it before reinstalling.')
+            with urlopen(f'{release}/{asset}', timeout=90) as response:
+                content = response.read()
+            if hashlib.sha256(content).hexdigest()!=checks[asset]:
+                raise ValueError(f'Unexpected checksum for {asset}')
+            target.write_bytes(content)
 
 
 if __name__ == '__main__':

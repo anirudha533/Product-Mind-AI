@@ -73,7 +73,10 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 <button id="launch">Start local training</button>
 <small id="job" role="status"></small>
 </form></details>
-<section id="scores"><h2>Optimized model benchmark</h2><div id="metrics">Checking for results…</div>
+<section id="scores"><h2>Cleaned dataset · v2</h2>
+<p>Both versions answered the same 190 replies across 150 recorded conversations. Reviewed accuracy includes correct answers in different words. This measures model replies without live search or tools.</p>
+<div id="cleanMetrics">Loading comparison…</div>
+<h3>Earlier benchmark · original questions and models</h3><div id="metrics">Checking for results…</div>
 <p>150 test conversations · 190 replies per model. Exact matches require the expected wording or equivalent tool JSON. Unsupported claims are reviewed separately. Times exclude loading and live search. MLX and process peaks overlap. Do not add them.</p>
 </section>
 </main>
@@ -156,6 +159,20 @@ $('#trainForm').onsubmit=async event=>{
  }catch{$('#job').textContent='Could not confirm start. Refresh to check the job.';$('#launch').disabled=false}
 }
 async function report(){
+ const scores=await (await fetch('/clean-scores')).json()
+ const panel=$('#cleanMetrics')
+ if(scores.qwen && scores.smol){
+   const comparison=document.createElement('table')
+   const row=(tag,values)=>{const tr=comparison.insertRow();for(const value of values)tr.append(element(tag,value))}
+   row('th',['Model','Previous','Retrained','Change','Exact matches'])
+   for(const [name,s] of Object.entries(scores)){
+     const percent=n=>(100*n/s.total).toFixed(2)+'%'
+     const delta=s.new_correct-s.old_correct
+     row('td',[names[name],percent(s.old_correct),percent(s.new_correct)+' ('+s.new_correct+'/'+s.total+')',
+       (delta>0?'+':'')+(100*delta/s.total).toFixed(2)+' points',s.new_exact+'/'+s.total])
+   }
+   panel.replaceChildren(comparison)
+ }else panel.textContent='Cleaned dataset results unavailable.'
  const data=await (await fetch('/benchmark')).json()
  if(!data.qwen){$('#metrics').textContent='No completed benchmark yet.';return}
  const table=document.createElement('table')

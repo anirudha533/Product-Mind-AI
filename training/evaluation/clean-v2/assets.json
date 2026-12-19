@@ -1,0 +1,6 @@
+{
+  "qwen-adapter_config.json": "44ab0a6c829f1c2aa43809cd5d96581d8c82a2aeb90754bc9f182b8865de7997",
+  "qwen-adapters.safetensors": "d685b519268fcaff8c4d9321430130fe670aa7decba10207bd7d8cf2d1be6fde",
+  "smol-adapter_config.json": "f6a517677da8ed8f5bf5509b0aba9481abebc55e7f7b0caadab9768547243c70",
+  "smol-adapters.safetensors": "06ec6a7f6206df99b2c830e4e3ed46351c17382fa35a2f4937fe53a4ca4bf5ef"
+}

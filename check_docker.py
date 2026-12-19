@@ -11,6 +11,8 @@ with sync_playwright() as pw:
     page = browser.new_page()
     page.goto(url+"/dashboard")
     page.wait_for_selector("#metrics table")
+    page.wait_for_selector("#cleanMetrics table")
+    assert all(v in page.inner_text("#cleanMetrics") for v in ("90.00%", "76.32%"))
     page.wait_for_function("document.querySelector('#job').textContent.length > 0")
     page.select_option('#mode','both')
     with page.expect_response("**/run",timeout=120000) as response:

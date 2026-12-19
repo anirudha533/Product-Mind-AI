@@ -39,6 +39,8 @@ with tempfile.TemporaryDirectory() as folder, sync_playwright() as pw, server(0,
     browser = pw.chromium.launch(channel="chrome")
     page = browser.new_page()
     page.goto(f"http://127.0.0.1:{httpd.server_port}/dashboard")
+    page.wait_for_selector("#cleanMetrics table")
+    assert all(v in page.inner_text("#cleanMetrics") for v in ("90.00%", "76.32%", "171/190", "145/190"))
     result = run("both", desk, True, True, ["qwen","smol"], "knowledge/recycling.txt")
     assert all("Room 12" in r["answer"] for r in result["results"])
     run("qwen", desk, False, False, ["qwen"], "")

@@ -16,3 +16,5 @@
 !data/inventory.json
 !data/orders.sqlite3
 !training/evaluation/benchmark.json
+!policy_context.py
+!training/evaluation/clean-v2/scores.json

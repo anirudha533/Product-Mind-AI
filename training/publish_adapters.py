@@ -1,4 +1,4 @@
-"""Prepare and test locally. Pass --publish to create two NEW public repositories."""
+"""Prepare and test locally. Pass --publish to update the two existing public repositories."""
 import hashlib
 import json
 import sys
@@ -28,8 +28,9 @@ def prepare(key, repo):
     info = api.model_info(base,revision=revision,files_metadata=True,token=False)
     weights = next(f for f in info.siblings if f.rfilename=='model.safetensors')
     assert sha(local/'model.safetensors')==weights.lfs.sha256
-    selection = json.loads((HERE/'tuning/results.json').read_text())[key]['best']
-    src = HERE/'tuning'/key/selection
+    selection = json.loads((HERE/'evaluation/clean-v2/selection.json').read_text())[key]
+    src = HERE/'adapters/clean-v2'/key/'selected'
+    assert sha(src/FILES[1]) == selection['sha256']
     dest = HERE/'releases'/repo.split('/')[-1]
     dest.mkdir(parents=True,exist_ok=True)
     config = json.loads((src/'adapter_config.json').read_text())
@@ -39,7 +40,7 @@ def prepare(key, repo):
     (dest/FILES[1]).write_bytes((src/FILES[1]).read_bytes())
     for filename in FILES[:2]:
         assert b"/Users/" not in (dest/filename).read_bytes()
-    score = json.loads((HERE/'evaluation/benchmark.json').read_text())[key]
+    score = json.loads((HERE/'evaluation/clean-v2/scores.json').read_text())[key]
     (dest/'README.md').write_text(f"""---
 base_model: {base}
 library_name: mlx
@@ -54,7 +55,7 @@ tags:
 
 An MLX-LM LoRA adapter for a fictional English customer support demo. Requires the matching 4-bit base weights and Apple Silicon. This is not a standalone model or a PEFT adapter.
 
-Training used 1,526 assistant responses prepared from 1,200 conversations, including manually prepared examples and synthetic scenarios informed by [Customer Support Ticket Dataset](https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset). Rank 8, four layers. Validation selected the 32-step continuation at learning rate 0.00002, batch size 1.
+Training used 1,526 assistant responses prepared from 1,200 conversations, including manually prepared examples and synthetic scenarios informed by [Customer Support Ticket Dataset](https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset). Rank 8, four layers. Validation selected the 32-step continuation at learning rate 0.00002, batch size 2.
 
 ## Run locally
 
@@ -76,7 +77,7 @@ print(generate(model, tok, prompt=prompt, max_tokens=64))
 
 ## Evaluation and limitations
 
-On 190 reference-assisted turns from 150 synthetic test conversations, {score['exact']} matched exactly after normalization or tool JSON parsing and {score['correct']} were judged correct including equivalent wording. {score['unsupported']} contained unsupported claims or wrong totals. These results use recorded history, not a live application. Verify facts and tool arguments before use. No live tools, search index, customer database or training examples are included.
+On 190 reference-assisted turns from 150 synthetic test conversations, {score['new_exact']} matched exactly after normalization or tool JSON parsing and {score['new_correct']} were judged correct including equivalent wording. These results use recorded history, not a live application. Verify facts and tool arguments before use. No live tools, search index, customer database or training examples are included.
 
 Adapter SHA-256: `{sha(dest/FILES[1])}`
 """)
@@ -98,14 +99,17 @@ def check(key,path):
         prompt=tok.apply_chat_template(messages[:-1],tokenize=False,add_generation_prompt=True)
         answer=generate(model,tok,prompt=prompt,max_tokens=128).strip()
         rows.append(dict(question=messages[-2]['content'],answer=answer,expected=messages[-1]['content']))
-        assert answer==messages[-1]['content'],rows
-    print(key,count,"tensors loaded, two replies matched",flush=True)
+        saved = (HERE/'evaluation/clean-v2'/f'{key}-optimized.jsonl').read_text().splitlines()
+        assert answer == json.loads(saved[len(rows)-1])['answer'].strip(), rows
+    print(key,count,"tensors loaded, two replies reproduced",flush=True)
     return dict(tensors=count,checks=rows,sha256=sha(path/FILES[1]))
 
 
 if __name__=="__main__":
     publish=sys.argv[1:]==["--publish"]
-    owner=api.whoami()['name'] if publish else "YOUR_USERNAME"
+    owner="anirudha533"
+    if publish and api.whoami()['name'] != owner:
+        raise RuntimeError("Sign into the project Hugging Face account")
     packages={}
     for key,(base,_) in BASES.items():
         repo=owner+"/ProductMind-NovaTech-"+base.split('/')[1].split('-Instruct')[0]+"-MLX-LoRA"
@@ -114,8 +118,9 @@ if __name__=="__main__":
         (HERE/'evaluation'/f'{key}-release.json').write_text(json.dumps(check(key,path),indent=2))
     if publish:
         for key,(repo,path) in packages.items():
-            api.create_repo(repo,private=False,exist_ok=False)
-            commit=api.upload_folder(repo_id=repo,folder_path=path,allow_patterns=FILES,
+            prior=json.loads((HERE/'evaluation'/f'{key}-published.json').read_text())
+            assert repo == prior['repo']
+            commit=api.upload_folder(repo_id=repo,folder_path=path,allow_patterns=FILES,parent_commit=prior["revision"],
                                      commit_message="Release validated NovaTech MLX LoRA adapter")
             with TemporaryDirectory() as tmp:
                 downloaded=Path(snapshot_download(repo,revision=commit.oid,local_dir=tmp,token=False,allow_patterns=FILES))

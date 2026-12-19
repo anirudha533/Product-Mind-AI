@@ -31,11 +31,12 @@ class Chat(BaseHTTPRequestHandler):
             except OSError:
                 return self.send_error(503)
             return self.send_body(state.encode(), "text/plain")
-        if self.path in ("/training-status", "/benchmark"):
+        if self.path in ("/training-status", "/benchmark", "/clean-scores"):
             if self.path == "/training-status":
                 result = training_control.status()
             else:
-                report = Path(__file__).parent/"training/evaluation/benchmark.json"
+                filename = "clean-v2/scores.json" if self.path == "/clean-scores" else "benchmark.json"
+                report = Path(__file__).parent/"training/evaluation"/filename
                 result = json.loads(report.read_text()) if report.exists() else {}
             return self.send_body(json.dumps(result).encode(), "application/json")
         if self.path not in ("/", "/dashboard"):

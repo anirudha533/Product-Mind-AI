@@ -29,7 +29,7 @@ flowchart LR
 
 ## Quick start on macOS
 
-Use an Apple Silicon Mac with Python 3.13, Git and [Ollama](https://ollama.com/). Start Ollama, then run these commands. The first run downloads both 4-bit base models and two pinned public adapters.
+Use an Apple Silicon Mac with Python 3.13, Git and [Ollama](https://ollama.com/). Start Ollama, then run these commands. The first run downloads both 4-bit base models and two checksum-verified adapters from the [clean-v2 GitHub release](https://github.com/anirudha533/Product-Mind-AI/releases/tag/clean-v2).
 
 ```bash
 git clone https://github.com/anirudha533/Product-Mind-AI.git
@@ -53,6 +53,19 @@ The setup script creates demo orders and checks the downloaded adapter hashes. B
 After the setup steps above, replace `python chat.py` with `./docker-mac.sh`. Open [Docker chat](http://127.0.0.1:8780/) or [Docker playground](http://127.0.0.1:8780/dashboard). The web app runs in Linux while a local Mac worker handles MLX, training and retrieval. See [Docker setup](DOCKER.md) for ports, storage and shutdown.
 
 ## Evaluation
+
+The dashboard compares both generations on the same 190 replies from 150 cleaned test conversations. Reviewed scores include equivalent wording. The test supplies recorded history and does not measure live chat accuracy.
+
+| Model | Earlier adapter | Clean v2 | Exact v2 |
+|---|---:|---:|---:|
+| Qwen2.5 | 139/190 | 171/190 (90.00%) | 154 |
+| SmolLM2 | 114/190 | 145/190 (76.32%) | 127 |
+
+See the [category scores](training/evaluation/clean-v2/scores.json) and [validation results](training/evaluation/clean-v2/selection.json). The Docker image serves the updated dashboard and connects to these models through the Mac worker.
+
+### Historical results
+
+These historical scores use the original test wording. See the [revised question audit and comparison](training/evaluation/split-audit/README.md) for the follow-up evaluation.
 
 Both optimized adapters answered 190 turns across 150 synthetic English test conversations. Each turn used recorded history. The timing excludes model loading, retrieval and browser overhead.
 

@@ -1,0 +1,26 @@
+{
+  "qwen": {
+    "original_questions": {
+      "exact": 178,
+      "reviewed_correct": 182,
+      "total": 190
+    },
+    "rephrased_questions": {
+      "exact": 94,
+      "reviewed_correct": 139,
+      "total": 190
+    }
+  },
+  "smol": {
+    "original_questions": {
+      "exact": 151,
+      "reviewed_correct": 162,
+      "total": 190
+    },
+    "rephrased_questions": {
+      "exact": 72,
+      "reviewed_correct": 114,
+      "total": 190
+    }
+  }
+}

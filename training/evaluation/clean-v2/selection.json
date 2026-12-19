@@ -1,0 +1,29 @@
+{
+  "split_hashes": {
+    "train": "33c284f61f2b9151be69fc4795e878dd76bdb2fd67114121a096a32e94dd2c61",
+    "validation": "daa388258299b4a0f9d7e7b95aa7404683d6e77b569a18cf7d1748eaac8a7067",
+    "test": "b7772ffa5f2b0e14bdb1449cf038fc66627c0abe93a0da6d51a8ac893d2f631a"
+  },
+  "qwen": {
+    "full_run": "qwen-20261219-142806",
+    "validation_loss": {
+      "baseline": 0.10284800827503204,
+      "lr2e-05-batch1": 0.08749905973672867,
+      "lr0.0001-batch1": 0.4084177613258362,
+      "lr2e-05-batch2": 0.07477428764104843
+    },
+    "best": "lr2e-05-batch2",
+    "sha256": "d685b519268fcaff8c4d9321430130fe670aa7decba10207bd7d8cf2d1be6fde"
+  },
+  "smol": {
+    "full_run": "smol-20261219-145953",
+    "validation_loss": {
+      "baseline": 0.11628225445747375,
+      "lr2e-05-batch1": 0.11962898820638657,
+      "lr0.0001-batch1": 0.2369091510772705,
+      "lr2e-05-batch2": 0.11183977127075195
+    },
+    "best": "lr2e-05-batch2",
+    "sha256": "06ec6a7f6206df99b2c830e4e3ed46351c17382fa35a2f4937fe53a4ca4bf5ef"
+  }
+}

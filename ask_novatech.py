@@ -196,6 +196,14 @@ def load_tuned(name, tuned=True):
     base = Path.home() / ".cache" / "novatech-mlx" / name
     if not tuned:
         return load(str(base))
+    selected = ROOT / "training/adapters/clean-v2" / name / "selected"
+    if selected.exists():
+        import hashlib
+        manifest = ROOT / "training/evaluation/clean-v2/selection.json"
+        expected = json.loads(manifest.read_text())[name]["sha256"]
+        if hashlib.sha256((selected / "adapters.safetensors").read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Unexpected clean-v2 weights for {name}")
+        return load(str(base), adapter_path=str(selected))
     tuning = ROOT / "training" / "tuning"
     results = json.loads((tuning / "results.json").read_text())
     adapter = tuning / name / results[name]["best"]

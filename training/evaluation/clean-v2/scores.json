@@ -1,0 +1,122 @@
+{
+  "qwen": {
+    "total": 190,
+    "old_correct": 139,
+    "new_correct": 171,
+    "gained": 43,
+    "lost": 11,
+    "old_exact": 94,
+    "new_exact": 154,
+    "by_category": {
+      "conversation": {
+        "total": 40,
+        "old_correct": 29,
+        "new_correct": 32,
+        "gained": 9,
+        "lost": 6
+      },
+      "policy": {
+        "total": 10,
+        "old_correct": 3,
+        "new_correct": 8,
+        "gained": 5,
+        "lost": 0
+      },
+      "product": {
+        "total": 30,
+        "old_correct": 22,
+        "new_correct": 29,
+        "gained": 8,
+        "lost": 1
+      },
+      "recommendation": {
+        "total": 20,
+        "old_correct": 15,
+        "new_correct": 17,
+        "gained": 3,
+        "lost": 1
+      },
+      "tool": {
+        "total": 40,
+        "old_correct": 36,
+        "new_correct": 37,
+        "gained": 2,
+        "lost": 1
+      },
+      "troubleshooting": {
+        "total": 30,
+        "old_correct": 16,
+        "new_correct": 28,
+        "gained": 14,
+        "lost": 2
+      },
+      "unknown": {
+        "total": 20,
+        "old_correct": 18,
+        "new_correct": 20,
+        "gained": 2,
+        "lost": 0
+      }
+    }
+  },
+  "smol": {
+    "total": 190,
+    "old_correct": 114,
+    "new_correct": 145,
+    "gained": 41,
+    "lost": 10,
+    "old_exact": 72,
+    "new_exact": 127,
+    "by_category": {
+      "conversation": {
+        "total": 40,
+        "old_correct": 21,
+        "new_correct": 34,
+        "gained": 13,
+        "lost": 0
+      },
+      "policy": {
+        "total": 10,
+        "old_correct": 4,
+        "new_correct": 4,
+        "gained": 1,
+        "lost": 1
+      },
+      "product": {
+        "total": 30,
+        "old_correct": 23,
+        "new_correct": 27,
+        "gained": 6,
+        "lost": 2
+      },
+      "recommendation": {
+        "total": 20,
+        "old_correct": 9,
+        "new_correct": 14,
+        "gained": 6,
+        "lost": 1
+      },
+      "tool": {
+        "total": 40,
+        "old_correct": 34,
+        "new_correct": 36,
+        "gained": 5,
+        "lost": 3
+      },
+      "troubleshooting": {
+        "total": 30,
+        "old_correct": 10,
+        "new_correct": 11,
+        "gained": 3,
+        "lost": 2
+      },
+      "unknown": {
+        "total": 20,
+        "old_correct": 13,
+        "new_correct": 19,
+        "gained": 7,
+        "lost": 1
+      }
+    }
+  }
+}

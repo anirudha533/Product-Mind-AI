@@ -1,0 +1,1286 @@
+{
+  "baseline": "cafced5179401bbbc537f0f666b6176b2f2d75b7",
+  "before": {
+    "hashes": {
+      "train": "e73b9581c8feb05275d823677802e23884df0312125afc085942b24a4eee33b1",
+      "validation": "953eb896c28482e8de9ad41e0d4114571e5d848a18cae66caff665aa26f01ba2",
+      "test": "1c427bf39741fffa780f3efa37f3c631c3b5b09b3c493f56763c5a2ef1fa66c8"
+    },
+    "opening_literal": {
+      "train-train": {
+        "pairs": 6035,
+        "exact": 0,
+        "affected_right_conversations": 907,
+        "examples": [
+          [
+            [
+              6,
+              1,
+              "Can you give me the SKU and unit price of the Linden Studio for a purchase request?"
+            ],
+            [
+              13,
+              1,
+              "Can you give me the SKU and unit price of the Grove Go for a purchase request?"
+            ],
+            90.6
+          ],
+          [
+            [
+              22,
+              1,
+              "Can you confirm loaner availability for the Fern Flex?"
+            ],
+            [
+              25,
+              1,
+              "Can you confirm loaner availability for the Alder Flex?"
+            ],
+            95.3
+          ],
+          [
+            [
+              14,
+              1,
+              "Can you confirm loaner availability for the Iris Go?"
+            ],
+            [
+              30,
+              1,
+              "Can you confirm loaner availability for the Maple Go?"
+            ],
+            91.3
+          ]
+        ]
+      },
+      "train-validation": {
+        "pairs": 1652,
+        "exact": 0,
+        "affected_right_conversations": 102,
+        "examples": [
+          [
+            [
+              285,
+              1,
+              "I need help with my Grove Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            92.1
+          ],
+          [
+            [
+              479,
+              1,
+              "I need help with my Pine Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            90.3
+          ],
+          [
+            [
+              589,
+              1,
+              "I need help with my Elm Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            91.8
+          ]
+        ]
+      },
+      "train-test": {
+        "pairs": 1317,
+        "exact": 0,
+        "affected_right_conversations": 104,
+        "examples": [
+          [
+            [
+              112,
+              1,
+              "What does a pair of Harbor Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.2
+          ],
+          [
+            [
+              115,
+              1,
+              "What does a pair of Orchid Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            90.2
+          ],
+          [
+            [
+              146,
+              1,
+              "What does a pair of Maple Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            91.1
+          ]
+        ]
+      },
+      "validation-validation": {
+        "pairs": 204,
+        "exact": 0,
+        "affected_right_conversations": 99,
+        "examples": [
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            98.2
+          ],
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            98.2
+          ],
+          [
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            96.4
+          ]
+        ]
+      },
+      "validation-test": {
+        "pairs": 171,
+        "exact": 0,
+        "affected_right_conversations": 69,
+        "examples": [
+          [
+            [
+              83,
+              1,
+              "What does a pair of Spruce Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.2
+          ],
+          [
+            [
+              147,
+              1,
+              "What does a pair of Reed Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.0
+          ],
+          [
+            [
+              58,
+              1,
+              "Can you confirm loaner availability for the Reed Go?"
+            ],
+            [
+              2,
+              1,
+              "Can you confirm loaner availability for the Willow Go?"
+            ],
+            90.4
+          ]
+        ]
+      },
+      "test-test": {
+        "pairs": 164,
+        "exact": 0,
+        "affected_right_conversations": 93,
+        "examples": [
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              10,
+              1,
+              "I need to budget for several Willow Desk units."
+            ],
+            93.3
+          ],
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              16,
+              1,
+              "I need to budget for several Willow Studio units."
+            ],
+            93.5
+          ],
+          [
+            [
+              10,
+              1,
+              "I need to budget for several Willow Desk units."
+            ],
+            [
+              16,
+              1,
+              "I need to budget for several Willow Studio units."
+            ],
+            91.5
+          ]
+        ]
+      }
+    },
+    "opening_masked": {
+      "train-train": {
+        "pairs": 15072,
+        "exact": 13991,
+        "affected_right_conversations": 994,
+        "examples": [
+          [
+            [
+              4,
+              1,
+              "Can you confirm discount code for the Fern Studio?"
+            ],
+            [
+              5,
+              1,
+              "Can you confirm discount code for the Kestrel Desk?"
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "Can you give me the SKU and unit price of the Linden Studio for a purchase request?"
+            ],
+            [
+              13,
+              1,
+              "Can you give me the SKU and unit price of the Grove Go for a purchase request?"
+            ],
+            100.0
+          ],
+          [
+            [
+              14,
+              1,
+              "Can you confirm loaner availability for the Iris Go?"
+            ],
+            [
+              22,
+              1,
+              "Can you confirm loaner availability for the Fern Flex?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "train-validation": {
+        "pairs": 3913,
+        "exact": 3749,
+        "affected_right_conversations": 106,
+        "examples": [
+          [
+            [
+              38,
+              1,
+              "I need help with my Linden Desk."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ],
+          [
+            [
+              49,
+              1,
+              "I need help with my Linden Flex."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ],
+          [
+            [
+              93,
+              1,
+              "I need help with my Elm Go."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ]
+        ]
+      },
+      "train-test": {
+        "pairs": 4349,
+        "exact": 3860,
+        "affected_right_conversations": 125,
+        "examples": [
+          [
+            [
+              21,
+              1,
+              "What does a pair of Harbor Desk units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              39,
+              1,
+              "What does a pair of Quartz Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              106,
+              1,
+              "What does a pair of Orchid Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "validation-validation": {
+        "pairs": 272,
+        "exact": 263,
+        "affected_right_conversations": 112,
+        "examples": [
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            100.0
+          ],
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            100.0
+          ],
+          [
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "validation-test": {
+        "pairs": 553,
+        "exact": 524,
+        "affected_right_conversations": 112,
+        "examples": [
+          [
+            [
+              38,
+              1,
+              "What does a pair of Reed Desk units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              74,
+              1,
+              "What does a pair of Spruce Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              82,
+              1,
+              "What does a pair of Spruce Studio units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "test-test": {
+        "pairs": 301,
+        "exact": 265,
+        "affected_right_conversations": 115,
+        "examples": [
+          [
+            [
+              3,
+              1,
+              "Look up Willow Desk. What part code identifies it?"
+            ],
+            [
+              9,
+              1,
+              "Look up Zephyr Desk. What part code identifies it?"
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              10,
+              1,
+              "I need to budget for several Willow Desk units."
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              16,
+              1,
+              "I need to budget for several Willow Studio units."
+            ],
+            100.0
+          ]
+        ]
+      }
+    },
+    "all_literal": {
+      "train-train": {
+        "pairs": 7165,
+        "exact": 1130,
+        "affected_right_conversations": 915,
+        "examples": [
+          [
+            [
+              6,
+              1,
+              "Can you give me the SKU and unit price of the Linden Studio for a purchase request?"
+            ],
+            [
+              13,
+              1,
+              "Can you give me the SKU and unit price of the Grove Go for a purchase request?"
+            ],
+            90.6
+          ],
+          [
+            [
+              22,
+              1,
+              "Can you confirm loaner availability for the Fern Flex?"
+            ],
+            [
+              25,
+              1,
+              "Can you confirm loaner availability for the Alder Flex?"
+            ],
+            95.3
+          ],
+          [
+            [
+              14,
+              1,
+              "Can you confirm loaner availability for the Iris Go?"
+            ],
+            [
+              30,
+              1,
+              "Can you confirm loaner availability for the Maple Go?"
+            ],
+            91.3
+          ]
+        ]
+      },
+      "train-validation": {
+        "pairs": 1928,
+        "exact": 276,
+        "affected_right_conversations": 102,
+        "examples": [
+          [
+            [
+              285,
+              1,
+              "I need help with my Grove Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            92.1
+          ],
+          [
+            [
+              479,
+              1,
+              "I need help with my Pine Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            90.3
+          ],
+          [
+            [
+              589,
+              1,
+              "I need help with my Elm Studio."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            91.8
+          ]
+        ]
+      },
+      "train-test": {
+        "pairs": 1639,
+        "exact": 322,
+        "affected_right_conversations": 104,
+        "examples": [
+          [
+            [
+              112,
+              1,
+              "What does a pair of Harbor Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.2
+          ],
+          [
+            [
+              115,
+              1,
+              "What does a pair of Orchid Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            90.2
+          ],
+          [
+            [
+              146,
+              1,
+              "What does a pair of Maple Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            91.1
+          ]
+        ]
+      },
+      "validation-validation": {
+        "pairs": 232,
+        "exact": 28,
+        "affected_right_conversations": 102,
+        "examples": [
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            98.2
+          ],
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            98.2
+          ],
+          [
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            96.4
+          ]
+        ]
+      },
+      "validation-test": {
+        "pairs": 213,
+        "exact": 42,
+        "affected_right_conversations": 72,
+        "examples": [
+          [
+            [
+              83,
+              1,
+              "What does a pair of Spruce Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.2
+          ],
+          [
+            [
+              147,
+              1,
+              "What does a pair of Reed Go units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            92.0
+          ],
+          [
+            [
+              58,
+              1,
+              "Can you confirm loaner availability for the Reed Go?"
+            ],
+            [
+              2,
+              1,
+              "Can you confirm loaner availability for the Willow Go?"
+            ],
+            90.4
+          ]
+        ]
+      },
+      "test-test": {
+        "pairs": 195,
+        "exact": 31,
+        "affected_right_conversations": 96,
+        "examples": [
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              10,
+              1,
+              "I need to budget for several Willow Desk units."
+            ],
+            93.3
+          ],
+          [
+            [
+              6,
+              3,
+              "Three."
+            ],
+            [
+              10,
+              3,
+              "Three."
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              16,
+              1,
+              "I need to budget for several Willow Studio units."
+            ],
+            93.5
+          ]
+        ]
+      }
+    },
+    "all_masked": {
+      "train-train": {
+        "pairs": 16202,
+        "exact": 15121,
+        "affected_right_conversations": 994,
+        "examples": [
+          [
+            [
+              4,
+              1,
+              "Can you confirm discount code for the Fern Studio?"
+            ],
+            [
+              5,
+              1,
+              "Can you confirm discount code for the Kestrel Desk?"
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "Can you give me the SKU and unit price of the Linden Studio for a purchase request?"
+            ],
+            [
+              13,
+              1,
+              "Can you give me the SKU and unit price of the Grove Go for a purchase request?"
+            ],
+            100.0
+          ],
+          [
+            [
+              14,
+              1,
+              "Can you confirm loaner availability for the Iris Go?"
+            ],
+            [
+              22,
+              1,
+              "Can you confirm loaner availability for the Fern Flex?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "train-validation": {
+        "pairs": 4189,
+        "exact": 4025,
+        "affected_right_conversations": 106,
+        "examples": [
+          [
+            [
+              38,
+              1,
+              "I need help with my Linden Desk."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ],
+          [
+            [
+              49,
+              1,
+              "I need help with my Linden Flex."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ],
+          [
+            [
+              93,
+              1,
+              "I need help with my Elm Go."
+            ],
+            [
+              2,
+              1,
+              "I need help with my Reed Studio."
+            ],
+            100.0
+          ]
+        ]
+      },
+      "train-test": {
+        "pairs": 4671,
+        "exact": 4182,
+        "affected_right_conversations": 125,
+        "examples": [
+          [
+            [
+              21,
+              1,
+              "What does a pair of Harbor Desk units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              39,
+              1,
+              "What does a pair of Quartz Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              106,
+              1,
+              "What does a pair of Orchid Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "validation-validation": {
+        "pairs": 300,
+        "exact": 291,
+        "affected_right_conversations": 112,
+        "examples": [
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            100.0
+          ],
+          [
+            [
+              7,
+              1,
+              "What does accessory AX28-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            100.0
+          ],
+          [
+            [
+              10,
+              1,
+              "What does accessory AX27-4 do, and what is its model name?"
+            ],
+            [
+              11,
+              1,
+              "What does accessory AX28-2 do, and what is its model name?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "validation-test": {
+        "pairs": 595,
+        "exact": 566,
+        "affected_right_conversations": 112,
+        "examples": [
+          [
+            [
+              38,
+              1,
+              "What does a pair of Reed Desk units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              74,
+              1,
+              "What does a pair of Spruce Flex units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ],
+          [
+            [
+              82,
+              1,
+              "What does a pair of Spruce Studio units cost before tax?"
+            ],
+            [
+              1,
+              1,
+              "What does a pair of Zephyr Go units cost before tax?"
+            ],
+            100.0
+          ]
+        ]
+      },
+      "test-test": {
+        "pairs": 332,
+        "exact": 296,
+        "affected_right_conversations": 115,
+        "examples": [
+          [
+            [
+              3,
+              1,
+              "Look up Willow Desk. What part code identifies it?"
+            ],
+            [
+              9,
+              1,
+              "Look up Zephyr Desk. What part code identifies it?"
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              1,
+              "I need to budget for several Willow Go units."
+            ],
+            [
+              10,
+              1,
+              "I need to budget for several Willow Desk units."
+            ],
+            100.0
+          ],
+          [
+            [
+              6,
+              3,
+              "Three."
+            ],
+            [
+              10,
+              3,
+              "Three."
+            ],
+            100.0
+          ]
+        ]
+      }
+    }
+  },
+  "rewritten": {
+    "train": 989,
+    "validation": 150,
+    "test": 150
+  },
+  "after": {
+    "hashes": {
+      "train": "33c284f61f2b9151be69fc4795e878dd76bdb2fd67114121a096a32e94dd2c61",
+      "validation": "daa388258299b4a0f9d7e7b95aa7404683d6e77b569a18cf7d1748eaac8a7067",
+      "test": "b7772ffa5f2b0e14bdb1449cf038fc66627c0abe93a0da6d51a8ac893d2f631a"
+    },
+    "opening_literal": {
+      "train-train": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "test-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      }
+    },
+    "opening_masked": {
+      "train-train": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "test-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      }
+    },
+    "all_literal": {
+      "train-train": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "test-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      }
+    },
+    "all_masked": {
+      "train-train": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "train-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-validation": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "validation-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      },
+      "test-test": {
+        "pairs": 0,
+        "exact": 0,
+        "affected_right_conversations": 0,
+        "examples": []
+      }
+    }
+  }
+}
