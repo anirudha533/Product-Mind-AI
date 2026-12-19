@@ -36,6 +36,13 @@ def install():
             target = path/filename
             if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()==checks[asset]:
                 continue
+            if target.exists() and filename == 'adapter_config.json':
+                # Training stores additional run metadata in the original config.
+                config = json.loads(target.read_text())
+                clean = {k: config[k] for k in ('fine_tune_type','lora_parameters','num_layers')}
+                clean['model'] = base
+                if hashlib.sha256((json.dumps(clean,indent=2)+'\n').encode()).hexdigest()==checks[asset]:
+                    continue
             if target.exists():
                 raise ValueError(f'Preserving existing local file at {target}. Move it before reinstalling.')
             with urlopen(f'{release}/{asset}', timeout=90) as response:
