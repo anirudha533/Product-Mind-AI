@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductMind AI · Playground</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7fb;color:#202239;font:15px/1.55 system-ui}
+header,.row,nav{display:flex;align-items:center;gap:12px;justify-content:space-between}
+header{padding:16px 5%;background:white;border-bottom:1px solid #dee1eb}header strong{font-size:19px;letter-spacing:-.7px}
+.logo{background:#5842d6;color:white;padding:4px 9px;border-radius:10px;margin-right:9px}a{color:#5340bd;text-decoration:none;font-weight:600}
+main{width:min(1160px,92%);margin:36px auto}h1{font-size:34px;line-height:1.2;letter-spacing:-1.4px;margin:6px 0 24px}
+small,p{font-size:13px;color:#666b82}small{display:block}b{color:#6551d6;font-size:12px;letter-spacing:1.5px}
+.grid,#cards{display:grid;gap:20px;grid-template-columns:282px minmax(0,1fr);align-items:start}
+fieldset,section,article{background:white;border:1px solid #e0e2ed;border-radius:18px;padding:22px;min-width:0;margin:0;box-shadow:0 3px 8px #25346504}
+h2{font-size:17px;margin:0 0 18px}label{display:block;font-size:14px;font-weight:600;margin:16px 0 6px}label.row{margin:15px 0}
+select,textarea,button,input{font:inherit;accent-color:#6349de}select,textarea{width:100%;border:1px solid #d5d8e5;border-radius:10px;padding:11px;background:#fcfcfe;color:inherit}
+textarea{resize:vertical;min-height:94px}textarea:focus,select:focus{outline:2px solid #7966ea}
+input[type=range]{width:100%}input[type=checkbox]{width:20px;height:20px}hr{border:0;border-top:1px solid #eeeef6;margin:20px 0}
+button{border:none;background:#f1efff;color:#5341bc;border-radius:9px;padding:8px 12px;cursor:pointer;font-size:13px;font-weight:600}
+button:hover{filter:brightness(.94)}button:disabled{opacity:.6;cursor:wait}nav{justify-content:start;gap:7px;flex-wrap:wrap;margin:12px 0 18px}
+#run{background:#5942ce;color:white;font-size:15px;padding:12px 22px;white-space:nowrap}
+#cards{grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr));align-items:stretch;margin:16px 0}
+article{min-height:175px;overflow-wrap:anywhere}article h2:before{content:"";display:inline-block;width:10px;height:10px;background:#7964ef;border-radius:50%;margin-right:9px}article+article h2:before{background:#14a291}
+.answer,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}article small{margin-top:15px}#status{margin-top:18px;color:#52458f;font-size:14px}
+details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-size:14px;overflow-wrap:anywhere}summary{cursor:pointer}
+@media(max-width:800px){.grid{grid-template-columns:1fr}main{margin:20px auto}header strong{font-size:16px}a{font-size:13px}.row{flex-wrap:wrap}#run{width:100%}}
+</style>
+<header><strong><span class="logo">P</span>ProductMind AI</strong><a href="/">Customer chat ↗</a></header>
+<main><b>NOVATECH &nbsp; / &nbsp; LOCAL WORKSPACE</b><h1>Model playground</h1><nav><a href="#training" onclick="document.querySelector('#training').open=true">Training settings ↓</a> · <a href="#scores">Benchmark ↓</a></nav>
+<form class="grid">
+<fieldset><h2>Configuration</h2>
+<label for="mode">Model selection</label>
+<select id="mode"><option value="both">Compare both models</option><option value="auto">Automatic routing</option><option value="qwen">Qwen2.5 · 1.5B</option><option value="smol">SmolLM2 · 1.7B</option></select>
+<label for="version">Model version</label>
+<select id="version"><option value="tuned">Fine-tuned on NovaTech</option><option value="base">Original instruct model</option></select>
+<hr>
+<label class="row">Document search (RAG)<input id="rag" type="checkbox" checked></label>
+<label class="row">Agent tools<input id="tools" type="checkbox" checked></label>
+<small>Tools run first. Ticket requests save a local demo ticket. If no tool applies, RAG can look up a document.</small>
+<hr>
+<label for="temp" class="row">Temperature <output id="value">0.0</output></label>
+<input type="range" id="temp" min="0" max="1" step=".1" value="0">
+<small>Higher values vary the wording.</small>
+<label for="tokens">Maximum output tokens</label>
+<select id="tokens"><option>64</option><option selected>192</option><option>256</option><option>512</option></select>
+</fieldset>
+<div><section><h2><label for="question" style="font:inherit;margin:0">Customer question</label></h2>
+<textarea required maxlength="2000" id="question" rows="3" placeholder="Type an English question or choose an example…">Where is the NovaTech recycling desk located?</textarea>
+<nav><button type="button" data-q="Where is the NovaTech recycling desk located?">Recycling</button><button type="button" data-q="My NovaBook won’t connect to wireless internet. What should I try?">Wi-Fi help</button><button type="button" data-q="Is NovaBook Air in stock?">Stock</button><button type="button" data-q="Where is my order NT-2102?">Order status</button></nav>
+<div class="row"><small>Each run starts fresh. Models run one at a time.</small><button id="run">Compare answers →</button></div></section>
+<div id="status" role="status"></div>
+<details hidden><summary></summary><pre></pre></details>
+<div id="cards"></div>
+<p>Outputs are unedited. Verify company facts against the reference. Times include model loading and generation.</p>
+</div></form><style>
+#training,#scores{margin:22px 0;padding:24px;background:white;border:1px solid #e0e2ed;border-radius:16px;color:inherit}
+#training summary{font-weight:650;font-size:17px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px}
+#steps{width:100%;padding:11px;border:1px solid #d5d8e5;border-radius:10px}
+#job{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 0}
+#scores{overflow:auto}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #eee}
+</style>
+<details id="training"><summary>Training configuration · LoRA</summary>
+<p>Train a new adapter from an original instruct model on 1,526 NovaTech training replies. Existing models stay unchanged. Larger batches and more layers use more memory.</p>
+<form id="trainForm">
+<div class="fields">
+<label>Training model<select id="trainModel"><option value="qwen">Qwen2.5</option><option value="smol">SmolLM2</option></select></label>
+<label>Learning rate<select id="rate"><option>0.00001</option><option>0.00002</option><option>0.00005</option><option selected>0.0001</option></select></label>
+<label>Batch size<select id="batch"><option>1</option><option>2</option></select></label>
+<label>Training steps<input type="number" required min="1" max="5000" id="steps" value="1526"></label>
+<label>LoRA layers<select id="layers"><option>2</option><option selected>4</option><option>8</option></select></label>
+</div>
+<p id="estimate"></p>
+<button id="save" type="button">Save settings in browser</button>
+<button id="launch">Start local training</button>
+<small id="job" role="status"></small>
+</form></details>
+<section id="scores"><h2>Optimized model benchmark</h2><div id="metrics">Checking for results…</div>
+<p>150 test conversations · 190 replies per model. Exact matches require the expected wording or equivalent tool JSON. Unsupported claims are reviewed separately. Times exclude loading and live search. MLX and process peaks overlap. Do not add them.</p>
+</section>
+</main>
+<script>
+const $=s=>document.querySelector(s),form=$('form'),mode=$('#mode'),q=$('#question'),statusLine=$('#status')
+const names={qwen:'Qwen2.5 · 1.5B',smol:'SmolLM2 · 1.7B',auto:'Automatic routing'}
+function element(type,text){const el=document.createElement(type);el.textContent=text;return el}
+function cards(rows){
+ $('#cards').replaceChildren()
+ for(const r of rows){
+ const card=element('article',''),body=element('div',r.error||r.answer||'No output returned.')
+ body.className='answer'
+ card.append(element('h2',names[r.model]),body)
+ if(r.seconds!=null)card.append(element('small',r.seconds+' s · load + generation'))
+ $('#cards').append(card)
+ }
+}
+function reset(){
+ $('#run').textContent=mode.value==='both'?'Compare answers →':'Generate answer →'
+ $('#value').textContent=(+$('#temp').value).toFixed(1)
+ $('details').hidden=true;statusLine.textContent=''
+ cards((mode.value==='both'?['qwen','smol']:[mode.value]).map(model=>({model,answer:'Your answer will appear here.'})))
+}
+form.oninput=reset;reset()
+for(const btn of document.querySelectorAll('nav button'))btn.onclick=()=>{q.value=btn.dataset.q;reset();q.focus()}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ if(!q.value.trim())return
+ const data={question:q.value.trim(),mode:mode.value,tuned:$('#version').value==='tuned',rag:$('#rag').checked,tools:$('#tools').checked,temp:+$('#temp').value,tokens:+$('#tokens').value}
+ reset()
+ const busy=v=>{for(const el of form.querySelectorAll('select,input,button,textarea'))el.disabled=v}
+ busy(true);statusLine.textContent='Running locally… This can take a moment.'
+ try{
+ const res=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+ if(!res.ok)throw Error()
+ const result=await res.json()
+ cards(result.results)
+ statusLine.textContent=result.source?'Shared input · '+result.source:(data.rag?'No matching document found.':'No external reference supplied.')
+ $('details').hidden=!result.source
+ $('details').open=true
+ $('summary').textContent=result.source.startsWith('Tool')?'Actual tool result · use this for action status':'Company reference · check outputs against this' 
+ $('pre').textContent=result.reference
+ }catch{statusLine.textContent='Run failed. Check the local server and Ollama. Check existing tickets before retrying.'}
+ finally{busy(false)}
+}
+</script><script>
+const config=()=>({model:$('#trainModel').value,rate:$('#rate').value,batch:+$('#batch').value,layers:+$('#layers').value,steps:+$('#steps').value})
+function updateEstimate(){
+ const c=config()
+ $('#estimate').textContent=c.steps*c.batch+' training examples processed across '+c.steps+' updates. Learning rate controls the size of each update.'
+}
+try{
+ const saved=JSON.parse(localStorage.getItem('pm-training'))
+ if(saved)for(const key of Object.keys(config()))$('#'+(key==='model'?'trainModel':key)).value=saved[key]
+}catch{}
+$('#trainForm').oninput=()=>{updateEstimate();$('#save').textContent='Save settings in browser'};updateEstimate()
+$('#save').onclick=()=>{
+ if(!$('#trainForm').reportValidity())return
+ try{localStorage.setItem('pm-training',JSON.stringify(config()));$('#save').textContent='Saved in browser'}catch{$('#save').textContent='Storage unavailable'}
+}
+let timer
+async function showJob(job){
+ clearTimeout(timer)
+ if(!job)job=await (await fetch('/training-status')).json()
+ $('#launch').disabled=job.state==='Running'
+ $('#job').textContent=[job.state,job.path,job.last].filter(Boolean).join('\n')
+ if($('#launch').disabled)timer=setTimeout(()=>showJob(),3000)
+}
+showJob()
+$('#trainForm').onsubmit=async event=>{
+ event.preventDefault()
+ const c=config()
+ if(!confirm('Start '+c.steps+' training steps for '+c.model+' on this Mac? This can take a long time. Keep the server running.'))return
+ $('#launch').disabled=true
+ try{
+ const res=await fetch('/train',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)})
+ if(res.status===409)return showJob()
+ if(!res.ok)throw Error()
+ await showJob(await res.json())
+ }catch{$('#job').textContent='Could not confirm start. Refresh to check the job.';$('#launch').disabled=false}
+}
+async function report(){
+ const data=await (await fetch('/benchmark')).json()
+ if(!data.qwen){$('#metrics').textContent='No completed benchmark yet.';return}
+ const table=document.createElement('table')
+ const add=(tag,values)=>{const row=table.insertRow();for(const v of values)row.append(element(tag,v))}
+ add('th',['Model','Correct¹','Exact matches','Unsupported claims²','Mean time','Peak MLX','Peak process RAM'])
+ for(const [name,r] of Object.entries(data))add('td',[names[name],r.correct+'/190',r.exact+'/190',r.unsupported+'/190',r.mean+' s',r.mlx+' GiB',r.rss+' GiB'])
+ $('#metrics').replaceChildren(table,element('small','¹ Includes equivalent wording after manual review. ² Includes invented facts and wrong totals.'))
+}
+report()
+</script>
+</html>

@@ -1,0 +1,24 @@
+name: productmind
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:8780:8780"
+    environment:
+      - PM_TOKEN
+    volumes:
+      - tickets:/state
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8780/health', timeout=10)"]
+      interval: 30s
+      start_period: 15s
+      timeout: 12s
+      retries: 4
+volumes:
+  tickets:

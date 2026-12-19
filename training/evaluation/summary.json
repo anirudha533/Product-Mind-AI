@@ -1,0 +1,364 @@
+{
+  "qwen-original": {
+    "replies": 190,
+    "matched": 0,
+    "conversations": 150,
+    "all_turns_matched": 0,
+    "mean_seconds": 1.829,
+    "median_seconds": 1.61,
+    "contains_expected_amount": {
+      "hits": 8,
+      "total": 14,
+      "lines": [
+        6,
+        10,
+        16,
+        58,
+        89,
+        118,
+        140,
+        150
+      ]
+    },
+    "tool_calls": {
+      "replies": 20,
+      "matched": 0,
+      "conversations": 20,
+      "all_turns_matched": 0,
+      "mean_seconds": 1.117,
+      "median_seconds": 0.977
+    },
+    "by_category": {
+      "conversation": {
+        "replies": 40,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.208,
+        "median_seconds": 2.626
+      },
+      "policy": {
+        "replies": 10,
+        "matched": 0,
+        "conversations": 10,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.57,
+        "median_seconds": 1.773
+      },
+      "product": {
+        "replies": 30,
+        "matched": 0,
+        "conversations": 30,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.307,
+        "median_seconds": 1.175
+      },
+      "recommendation": {
+        "replies": 20,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.554,
+        "median_seconds": 2.362
+      },
+      "tool": {
+        "replies": 40,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.055,
+        "median_seconds": 0.988
+      },
+      "troubleshooting": {
+        "replies": 30,
+        "matched": 0,
+        "conversations": 30,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.658,
+        "median_seconds": 2.913
+      },
+      "unknown": {
+        "replies": 20,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.564,
+        "median_seconds": 1.464
+      }
+    }
+  },
+  "qwen-tuned": {
+    "replies": 190,
+    "matched": 175,
+    "conversations": 150,
+    "all_turns_matched": 135,
+    "mean_seconds": 0.935,
+    "median_seconds": 0.855,
+    "contains_expected_amount": {
+      "hits": 13,
+      "total": 14,
+      "lines": [
+        1,
+        6,
+        10,
+        16,
+        17,
+        28,
+        59,
+        67,
+        81,
+        89,
+        118,
+        140,
+        150
+      ]
+    },
+    "tool_calls": {
+      "replies": 20,
+      "matched": 20,
+      "conversations": 20,
+      "all_turns_matched": 20,
+      "mean_seconds": 0.724,
+      "median_seconds": 0.721
+    },
+    "by_category": {
+      "conversation": {
+        "replies": 40,
+        "matched": 32,
+        "conversations": 20,
+        "all_turns_matched": 12,
+        "mean_seconds": 0.793,
+        "median_seconds": 0.783
+      },
+      "policy": {
+        "replies": 10,
+        "matched": 10,
+        "conversations": 10,
+        "all_turns_matched": 10,
+        "mean_seconds": 0.92,
+        "median_seconds": 0.957
+      },
+      "product": {
+        "replies": 30,
+        "matched": 28,
+        "conversations": 30,
+        "all_turns_matched": 28,
+        "mean_seconds": 0.943,
+        "median_seconds": 0.946
+      },
+      "recommendation": {
+        "replies": 20,
+        "matched": 20,
+        "conversations": 20,
+        "all_turns_matched": 20,
+        "mean_seconds": 1.592,
+        "median_seconds": 1.461
+      },
+      "tool": {
+        "replies": 40,
+        "matched": 36,
+        "conversations": 20,
+        "all_turns_matched": 16,
+        "mean_seconds": 0.68,
+        "median_seconds": 0.698
+      },
+      "troubleshooting": {
+        "replies": 30,
+        "matched": 29,
+        "conversations": 30,
+        "all_turns_matched": 29,
+        "mean_seconds": 0.931,
+        "median_seconds": 0.977
+      },
+      "unknown": {
+        "replies": 20,
+        "matched": 20,
+        "conversations": 20,
+        "all_turns_matched": 20,
+        "mean_seconds": 1.077,
+        "median_seconds": 1.085
+      }
+    }
+  },
+  "smol-original": {
+    "replies": 190,
+    "matched": 19,
+    "conversations": 150,
+    "all_turns_matched": 0,
+    "mean_seconds": 2.383,
+    "median_seconds": 2.273,
+    "contains_expected_amount": {
+      "hits": 8,
+      "total": 14,
+      "lines": [
+        6,
+        17,
+        28,
+        58,
+        59,
+        67,
+        89,
+        118
+      ]
+    },
+    "tool_calls": {
+      "replies": 20,
+      "matched": 19,
+      "conversations": 20,
+      "all_turns_matched": 19,
+      "mean_seconds": 1.116,
+      "median_seconds": 1.107
+    },
+    "by_category": {
+      "conversation": {
+        "replies": 40,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.786,
+        "median_seconds": 2.842
+      },
+      "policy": {
+        "replies": 10,
+        "matched": 0,
+        "conversations": 10,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.429,
+        "median_seconds": 2.376
+      },
+      "product": {
+        "replies": 30,
+        "matched": 0,
+        "conversations": 30,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.855,
+        "median_seconds": 1.776
+      },
+      "recommendation": {
+        "replies": 20,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 3.028,
+        "median_seconds": 2.792
+      },
+      "tool": {
+        "replies": 40,
+        "matched": 19,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 1.492,
+        "median_seconds": 1.292
+      },
+      "troubleshooting": {
+        "replies": 30,
+        "matched": 0,
+        "conversations": 30,
+        "all_turns_matched": 0,
+        "mean_seconds": 3.152,
+        "median_seconds": 3.647
+      },
+      "unknown": {
+        "replies": 20,
+        "matched": 0,
+        "conversations": 20,
+        "all_turns_matched": 0,
+        "mean_seconds": 2.332,
+        "median_seconds": 2.277
+      }
+    }
+  },
+  "smol-tuned": {
+    "replies": 190,
+    "matched": 148,
+    "conversations": 150,
+    "all_turns_matched": 108,
+    "mean_seconds": 1.538,
+    "median_seconds": 1.403,
+    "contains_expected_amount": {
+      "hits": 13,
+      "total": 14,
+      "lines": [
+        1,
+        6,
+        10,
+        16,
+        17,
+        28,
+        58,
+        59,
+        67,
+        81,
+        89,
+        118,
+        150
+      ]
+    },
+    "tool_calls": {
+      "replies": 20,
+      "matched": 20,
+      "conversations": 20,
+      "all_turns_matched": 20,
+      "mean_seconds": 1.199,
+      "median_seconds": 1.17
+    },
+    "by_category": {
+      "conversation": {
+        "replies": 40,
+        "matched": 34,
+        "conversations": 20,
+        "all_turns_matched": 14,
+        "mean_seconds": 1.329,
+        "median_seconds": 1.321
+      },
+      "policy": {
+        "replies": 10,
+        "matched": 8,
+        "conversations": 10,
+        "all_turns_matched": 8,
+        "mean_seconds": 1.461,
+        "median_seconds": 1.419
+      },
+      "product": {
+        "replies": 30,
+        "matched": 23,
+        "conversations": 30,
+        "all_turns_matched": 23,
+        "mean_seconds": 1.484,
+        "median_seconds": 1.479
+      },
+      "recommendation": {
+        "replies": 20,
+        "matched": 16,
+        "conversations": 20,
+        "all_turns_matched": 16,
+        "mean_seconds": 2.802,
+        "median_seconds": 2.623
+      },
+      "tool": {
+        "replies": 40,
+        "matched": 37,
+        "conversations": 20,
+        "all_turns_matched": 17,
+        "mean_seconds": 1.106,
+        "median_seconds": 1.133
+      },
+      "troubleshooting": {
+        "replies": 30,
+        "matched": 10,
+        "conversations": 30,
+        "all_turns_matched": 10,
+        "mean_seconds": 1.548,
+        "median_seconds": 1.521
+      },
+      "unknown": {
+        "replies": 20,
+        "matched": 20,
+        "conversations": 20,
+        "all_turns_matched": 20,
+        "mean_seconds": 1.662,
+        "median_seconds": 1.659
+      }
+    }
+  }
+}

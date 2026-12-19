@@ -1,0 +1,24 @@
+{
+  "qwen": {
+    "exact": 178,
+    "correct": 182,
+    "unsupported": 4,
+    "invented": 3,
+    "arithmetic": 1,
+    "mean": 0.961,
+    "median": 0.884,
+    "mlx": 1.564,
+    "rss": 0.457
+  },
+  "smol": {
+    "exact": 151,
+    "correct": 162,
+    "unsupported": 20,
+    "invented": 19,
+    "arithmetic": 1,
+    "mean": 1.565,
+    "median": 1.416,
+    "mlx": 1.909,
+    "rss": 0.952
+  }
+}
