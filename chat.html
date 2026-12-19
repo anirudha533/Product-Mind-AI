@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NovaTech · Customer support</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#f7f9f7;color:#142f2c;font:16px/1.55 system-ui}
+header,form,header div{display:flex;align-items:center;gap:12px}header{background:white;padding:16px 5%;border-bottom:1px solid #dde5e2;justify-content:space-between}
+.logo,form button{color:white;background:#006354;border-radius:14px;width:44px;height:44px;display:grid;place-items:center;font-size:23px;font-weight:700}
+button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #d7e2de;border-radius:14px;padding:9px 15px}button:hover{background:#e2f4ee;color:#005649}button:disabled{opacity:.55;cursor:wait}
+main{flex:1;overflow:auto}section,footer{width:min(760px,92%);margin:auto}
+#welcome{padding:clamp(30px,10vh,110px) 0 28px}small{color:#526965;font-size:13px;display:block}h1{font-size:clamp(30px,5vw,44px);letter-spacing:-.05em;margin:8px 0 22px;line-height:1.15}
+nav{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}nav button{text-align:left;padding:16px;font-weight:600}nav button:after{content:'↗';float:right;color:#007765}
+article{white-space:pre-wrap;overflow-wrap:anywhere;max-width:92%;width:fit-content;background:white;border:1px solid #e0e8e5;border-radius:5px 20px 20px;padding:14px 18px;margin:18px 0}
+.me{margin-left:auto;background:#005c50;color:white;border-radius:20px 5px 20px 20px}article small{margin-bottom:6px;font-weight:600;color:#006454}
+form{background:white;padding:12px;border:1px solid #cadad6;border-radius:24px;box-shadow:0 6px 24px #003a3010}form:focus-within{border-color:#008673}textarea{border:none;outline:none;resize:none;flex:1;min-width:0;padding:8px}form button{padding:0;border:0}footer small{text-align:center;padding:10px 0 16px}
+@media(max-width:540px){nav button{font-size:14px;padding:10px}nav button:after{display:none}header{font-size:14px}header button{padding:7px}footer small{font-size:12px}}
+</style>
+<header><div><span class="logo">N</span><strong>NovaTech</strong> Support</div><a href="/dashboard" style="color:inherit;font-size:13px">Dashboard</a><button id="reset">＋ New chat</button></header>
+<main><section>
+<div id="welcome"><small>ENGLISH SUPPORT &nbsp; / &nbsp; LOCAL DEMO</small>
+<h1>How can we help?</h1>
+<nav>
+<button data-q="Search for NovaBook">Find a product</button>
+<button data-q="Where is my order NT-2102?">Track a demo order</button>
+<button data-q="Compare NovaBook Air and Pro">Compare laptops</button>
+<button data-q="Is NovaBook Air in stock?">Check stock</button>
+<button data-q="I dropped my NovaBook Air. Is that covered?">Check warranty</button>
+<button data-q="Please create a support ticket for ">Open a ticket</button>
+<button data-q="My NovaBook won’t connect to wireless internet. What should I try?">Fix Wi-Fi</button>
+<button data-q="Where is the NovaTech recycling desk located?">Find recycling desk</button>
+</nav></div>
+<div id="messages" role="log" aria-live="polite"></div>
+</section></main>
+<footer><form><textarea aria-label="Your question" rows="1" maxlength="2000" placeholder="Ask about a NovaTech product…" required></textarea><button aria-label="Send question">↑</button></form>
+<small>New chat or refresh clears context. Demo tickets are saved locally. Avoid personal details.</small></footer>
+<script>
+const $=s=>document.querySelector(s), box=$('textarea'), form=$('form'), log=$('#messages')
+let memory={}
+function bubble(text,mine=false){
+ const item=document.createElement('article')
+ if(mine)item.className='me'
+ item.textContent=text
+ log.append(item)
+ item.scrollIntoView({block:'end'})
+ return item
+}
+$('#reset').onclick=()=>{memory={};log.replaceChildren();$('#welcome').hidden=false;box.value='';box.focus()}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{box.value=b.dataset.q;box.focus();box.setSelectionRange(box.value.length,box.value.length)})
+box.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit()}}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const question=box.value.trim()
+ if(!question||box.disabled)return
+ $('#welcome').hidden=true
+ box.value=''
+ const busy=v=>{box.disabled=$('form button').disabled=$('#reset').disabled=v}
+ busy(true)
+ bubble(question,true)
+ const item=bubble('Checking NovaTech information…')
+ try{
+ const response=await fetch('/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,memory})})
+ if(!response.ok)throw Error()
+ const {answer,memory:next}=await response.json()
+ memory=next
+ const route=answer.match(/^(Tool|Model): (.+)\n/)
+ item.textContent=answer.slice(route?.[0].length||0).replace('Source supplied:', 'Source:')
+ const label=document.createElement('small')
+ const name=route?.[2]
+ label.textContent='NovaTech  ·  '+({smol:'SmolLM2',qwen:'Qwen',ollama:'Ollama'}[name]||name?.replaceAll('_',' ')||'Help desk')
+ item.prepend(label)
+ }catch{item.textContent='We couldn’t get an answer. Check the local server and Ollama, then try again.';box.value=question}
+ busy(false);box.focus();item.scrollIntoView({block:'end'})
+}
+</script></html>

@@ -1,0 +1,417 @@
+[
+  {
+    "name": "NovaBook Air",
+    "category": "Laptop",
+    "description": "Lightweight laptop for everyday work"
+  },
+  {
+    "name": "NovaBook Pro",
+    "category": "Laptop",
+    "description": "Performance laptop for development and creative work"
+  },
+  {
+    "name": "NovaWatch Fit",
+    "category": "Smartwatch",
+    "description": "Smartwatch for activity and fitness tracking"
+  },
+  {
+    "name": "Alder Go",
+    "category": "keyboard",
+    "description": "AX11-1. For typing at a desk. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Alder Desk",
+    "category": "keyboard",
+    "description": "AX11-2. For typing at a desk. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Alder Studio",
+    "category": "keyboard",
+    "description": "AX11-3. For typing at a desk. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Alder Flex",
+    "category": "keyboard",
+    "description": "AX11-4. For typing at a desk. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Birch Go",
+    "category": "mouse",
+    "description": "AX12-1. For precise pointer control. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Birch Desk",
+    "category": "mouse",
+    "description": "AX12-2. For precise pointer control. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Birch Studio",
+    "category": "mouse",
+    "description": "AX12-3. For precise pointer control. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Birch Flex",
+    "category": "mouse",
+    "description": "AX12-4. For precise pointer control. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Cedar Go",
+    "category": "webcam",
+    "description": "AX13-1. For video calls. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Cedar Desk",
+    "category": "webcam",
+    "description": "AX13-2. For video calls. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Cedar Studio",
+    "category": "webcam",
+    "description": "AX13-3. For video calls. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Cedar Flex",
+    "category": "webcam",
+    "description": "AX13-4. For video calls. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Delta Go",
+    "category": "microphone",
+    "description": "AX14-1. For voice recording. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Delta Desk",
+    "category": "microphone",
+    "description": "AX14-2. For voice recording. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Delta Studio",
+    "category": "microphone",
+    "description": "AX14-3. For voice recording. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Delta Flex",
+    "category": "microphone",
+    "description": "AX14-4. For voice recording. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Elm Go",
+    "category": "speaker",
+    "description": "AX15-1. For desktop audio playback. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Elm Desk",
+    "category": "speaker",
+    "description": "AX15-2. For desktop audio playback. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Elm Studio",
+    "category": "speaker",
+    "description": "AX15-3. For desktop audio playback. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Elm Flex",
+    "category": "speaker",
+    "description": "AX15-4. For desktop audio playback. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Fern Go",
+    "category": "card reader",
+    "description": "AX16-1. For reading memory cards. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Fern Desk",
+    "category": "card reader",
+    "description": "AX16-2. For reading memory cards. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Fern Studio",
+    "category": "card reader",
+    "description": "AX16-3. For reading memory cards. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Fern Flex",
+    "category": "card reader",
+    "description": "AX16-4. For reading memory cards. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Grove Go",
+    "category": "presentation remote",
+    "description": "AX17-1. For advancing slides. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Grove Desk",
+    "category": "presentation remote",
+    "description": "AX17-2. For advancing slides. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Grove Studio",
+    "category": "presentation remote",
+    "description": "AX17-3. For advancing slides. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Grove Flex",
+    "category": "presentation remote",
+    "description": "AX17-4. For advancing slides. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Harbor Go",
+    "category": "scanner",
+    "description": "AX18-1. For scanning paper documents. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Harbor Desk",
+    "category": "scanner",
+    "description": "AX18-2. For scanning paper documents. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Harbor Studio",
+    "category": "scanner",
+    "description": "AX18-3. For scanning paper documents. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Harbor Flex",
+    "category": "scanner",
+    "description": "AX18-4. For scanning paper documents. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Iris Go",
+    "category": "headset",
+    "description": "AX19-1. For listening during calls. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Iris Desk",
+    "category": "headset",
+    "description": "AX19-2. For listening during calls. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Iris Studio",
+    "category": "headset",
+    "description": "AX19-3. For listening during calls. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Iris Flex",
+    "category": "headset",
+    "description": "AX19-4. For listening during calls. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Juniper Go",
+    "category": "drawing tablet",
+    "description": "AX20-1. For digital drawing. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Juniper Desk",
+    "category": "drawing tablet",
+    "description": "AX20-2. For digital drawing. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Juniper Studio",
+    "category": "drawing tablet",
+    "description": "AX20-3. For digital drawing. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Juniper Flex",
+    "category": "drawing tablet",
+    "description": "AX20-4. For digital drawing. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Kestrel Go",
+    "category": "label printer",
+    "description": "AX21-1. For printing labels. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Kestrel Desk",
+    "category": "label printer",
+    "description": "AX21-2. For printing labels. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Kestrel Studio",
+    "category": "label printer",
+    "description": "AX21-3. For printing labels. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Kestrel Flex",
+    "category": "label printer",
+    "description": "AX21-4. For printing labels. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Linden Go",
+    "category": "document camera",
+    "description": "AX22-1. For showing printed pages. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Linden Desk",
+    "category": "document camera",
+    "description": "AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Linden Studio",
+    "category": "document camera",
+    "description": "AX22-3. For showing printed pages. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Linden Flex",
+    "category": "document camera",
+    "description": "AX22-4. For showing printed pages. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Maple Go",
+    "category": "numeric keypad",
+    "description": "AX23-1. For entering spreadsheet numbers. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Maple Desk",
+    "category": "numeric keypad",
+    "description": "AX23-2. For entering spreadsheet numbers. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Maple Studio",
+    "category": "numeric keypad",
+    "description": "AX23-3. For entering spreadsheet numbers. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Maple Flex",
+    "category": "numeric keypad",
+    "description": "AX23-4. For entering spreadsheet numbers. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Orchid Go",
+    "category": "conference camera",
+    "description": "AX24-1. For framing group calls. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Orchid Desk",
+    "category": "conference camera",
+    "description": "AX24-2. For framing group calls. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Orchid Studio",
+    "category": "conference camera",
+    "description": "AX24-3. For framing group calls. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Orchid Flex",
+    "category": "conference camera",
+    "description": "AX24-4. For framing group calls. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Pine Go",
+    "category": "audio interface",
+    "description": "AX25-1. For recording an instrument. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Pine Desk",
+    "category": "audio interface",
+    "description": "AX25-2. For recording an instrument. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Pine Studio",
+    "category": "audio interface",
+    "description": "AX25-3. For recording an instrument. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Pine Flex",
+    "category": "audio interface",
+    "description": "AX25-4. For recording an instrument. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Quartz Go",
+    "category": "trackball",
+    "description": "AX26-1. For pointer navigation. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Quartz Desk",
+    "category": "trackball",
+    "description": "AX26-2. For pointer navigation. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Quartz Studio",
+    "category": "trackball",
+    "description": "AX26-3. For pointer navigation. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Quartz Flex",
+    "category": "trackball",
+    "description": "AX26-4. For pointer navigation. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Reed Go",
+    "category": "barcode reader",
+    "description": "AX27-1. For scanning inventory labels. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Reed Desk",
+    "category": "barcode reader",
+    "description": "AX27-2. For scanning inventory labels. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Reed Studio",
+    "category": "barcode reader",
+    "description": "AX27-3. For scanning inventory labels. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Reed Flex",
+    "category": "barcode reader",
+    "description": "AX27-4. For scanning inventory labels. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Spruce Go",
+    "category": "foot pedal",
+    "description": "AX28-1. For hands-free shortcuts. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Spruce Desk",
+    "category": "foot pedal",
+    "description": "AX28-2. For hands-free shortcuts. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Spruce Studio",
+    "category": "foot pedal",
+    "description": "AX28-3. For hands-free shortcuts. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Spruce Flex",
+    "category": "foot pedal",
+    "description": "AX28-4. For hands-free shortcuts. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Willow Go",
+    "category": "USB lamp",
+    "description": "AX29-1. For lighting a desk. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Willow Desk",
+    "category": "USB lamp",
+    "description": "AX29-2. For lighting a desk. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Willow Studio",
+    "category": "USB lamp",
+    "description": "AX29-3. For lighting a desk. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Willow Flex",
+    "category": "USB lamp",
+    "description": "AX29-4. For lighting a desk. Verified host: both NovaBook models. Includes a cable pouch."
+  },
+  {
+    "name": "Zephyr Go",
+    "category": "desk timer",
+    "description": "AX30-1. For timing work sessions. Verified host: NovaBook Air. Includes a travel sleeve."
+  },
+  {
+    "name": "Zephyr Desk",
+    "category": "desk timer",
+    "description": "AX30-2. For timing work sessions. Verified host: NovaBook Pro. Includes a desk stand."
+  },
+  {
+    "name": "Zephyr Studio",
+    "category": "desk timer",
+    "description": "AX30-3. For timing work sessions. Verified host: both NovaBook models. Includes a storage case."
+  },
+  {
+    "name": "Zephyr Flex",
+    "category": "desk timer",
+    "description": "AX30-4. For timing work sessions. Verified host: both NovaBook models. Includes a cable pouch."
+  }
+]

@@ -1,0 +1,95 @@
+"""Local NovaTech chat. Run with .venv/bin/python chat.py"""
+import json
+import traceback
+from concurrent.futures import ThreadPoolExecutor
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from conversation import chat_turn
+import playground
+import mac_rpc
+import training_control
+
+# Keep MLX inference and document indexing on one worker.
+worker = ThreadPoolExecutor(max_workers=1)
+
+
+class Chat(BaseHTTPRequestHandler):
+    def send_body(self, body, mime, status=200):
+        self.send_response(status)
+        self.send_header("Content-Type", mime + "; charset=utf-8")
+        self.send_header("Content-Length", str(len(body)))
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("X-Frame-Options", "DENY")
+        self.end_headers()
+        self.wfile.write(body)
+
+    def do_GET(self):
+        if self.path == "/health":
+            try:
+                state = mac_rpc.call("ready") if mac_rpc.REMOTE else "ready"
+            except OSError:
+                return self.send_error(503)
+            return self.send_body(state.encode(), "text/plain")
+        if self.path in ("/training-status", "/benchmark"):
+            if self.path == "/training-status":
+                result = training_control.status()
+            else:
+                report = Path(__file__).parent/"training/evaluation/benchmark.json"
+                result = json.loads(report.read_text()) if report.exists() else {}
+            return self.send_body(json.dumps(result).encode(), "application/json")
+        if self.path not in ("/", "/dashboard"):
+            return self.send_error(404)
+        self.send_body(Path(__file__).with_name("chat.html" if self.path == "/" else "dashboard.html").read_bytes(), "text/html")
+
+    def do_POST(self):
+        port = self.server.server_port
+        if self.path not in ("/chat", "/run", "/train") or self.headers.get("Origin") not in (
+            f"http://127.0.0.1:{port}", f"http://localhost:{port}"
+        ) or self.headers.get_content_type() != "application/json":
+            return self.send_error(403)
+        try:
+            size = int(self.headers.get("Content-Length", 0))
+            if not 0 < size <= 16384:
+                raise ValueError
+            payload = json.loads(self.rfile.read(size))
+            if self.path == "/train":
+                try:
+                    job = training_control.start(payload)
+                except RuntimeError:
+                    return self.send_error(409)
+                except OSError:
+                    return self.send_error(503)
+                return self.send_body(json.dumps(job).encode(), "application/json")
+            if self.path == "/run":
+                playground.validate(payload)
+            memory = payload.get("memory", {})
+            if not isinstance(memory, dict):
+                raise ValueError
+            question = payload["question"].strip()
+            if not 0 < len(question) <= 2000:
+                raise ValueError
+        except (ValueError, TypeError, KeyError, AttributeError):
+            return self.send_error(400)
+        try:
+            if self.path == "/run":
+                response = worker.submit(playground.run, question, payload, self.server.database).result()
+            else:
+                answer, state = worker.submit(chat_turn, question, memory, database=self.server.database).result()
+                response = {"answer": answer, "memory": state}
+        except Exception:
+            traceback.print_exc()
+            return self.send_error(503)
+        self.send_body(json.dumps(response).encode(), "application/json")
+
+
+def server(port=8765, database=None, host="127.0.0.1"):
+    httpd = ThreadingHTTPServer((host, port), Chat)
+    httpd.database = database
+    return httpd
+
+
+if __name__ == "__main__":
+    settings = dict(host="0.0.0.0", port=8780, database="/state/tickets.sqlite3") if mac_rpc.REMOTE else {}
+    with server(**settings) as httpd:
+        httpd.serve_forever()

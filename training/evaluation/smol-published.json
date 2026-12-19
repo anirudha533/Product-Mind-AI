@@ -1,0 +1,18 @@
+{
+  "tensors": 56,
+  "checks": [
+    {
+      "question": "What does a pair of Zephyr Go units cost before tax?",
+      "answer": "Two units cost USD 124 before tax.",
+      "expected": "Two units cost USD 124 before tax."
+    },
+    {
+      "question": "Can you confirm loaner availability for the Willow Go?",
+      "answer": "The available documents do not specify loaner availability for this model. The documented warranty period is 12 months.",
+      "expected": "The available documents do not specify loaner availability for this model. The documented warranty period is 12 months."
+    }
+  ],
+  "sha256": "5dc2c33e9b5c0701ddc474669de72173c70ac4204c4ccdd40fb4c1319ab8a0e6",
+  "repo": "anirudha533/ProductMind-NovaTech-SmolLM2-1.7B-MLX-LoRA",
+  "revision": "e5eba44e707e3aef56834715867615a6dd6d13e6"
+}
