@@ -1,0 +1,55 @@
+@Mistral Folio is a document sleeve. Its code is MF-703. One costs USD 17 before tax and weighs 93 g. A magnetic clasp is included. Only the charcoal version has been documented.
+fact|Our purchasing clerk needs the inventory identifier for the Mistral Folio sleeve. What should she enter?|MF-703
+math|We need one for each of six visitors. What total should I put in the budget, excluding tax?|102
+math|The guest list just grew by four. Update that figure for me.|170
+memory|What keeps a single sleeve shut?|magnetic clasp
+unknown|Can you guarantee I can choose a teal one at checkout?|not verified
+
+@The Nori Clip is a USB reading light, code NC-517. Each costs USD 23 before tax. It weighs 62 g and includes a clamp. The Nori Rail is a monitor light, code NR-528. It weighs 184 g, includes a mounting bar and costs USD 39 before tax.
+fact|I'm looking at Nori Rail and Nori Clip. Which one sits on a monitor by design?|Rail
+memory|How many grams will I save by packing the Clip instead of the Rail?|122
+math|If I take three of the less expensive design, how much is that altogether before tax?|69
+memory|Which mounting accessory comes with the pricier design?|mounting bar
+unknown|Is the clamp's maximum opening documented in millimetres?|not specified
+
+@The Paloma Mini receiver PM-841 connects a wireless presenter. When the status ring stays amber, first move the receiver to a direct USB port. If amber persists, hold the link button for eight seconds. After both checks, provide the receiver code and final ring colour to support.
+fact|What is the Paloma Mini receiver intended to connect?|wireless presenter
+support|The ring is stuck on amber. Tell me only the first thing to change.|direct USB port
+support|I moved it out of the hub and the colour hasn't changed. What do I press and for how long?|link button 8 seconds
+memory|Still amber after that too. Which two details does the service team require?|PM-841 and final ring colour
+unknown|Will the technician come to my house this afternoon?|unknown
+
+@Orsa Tray OT-924 is a desktop organizer. One costs USD 31 before tax. The product warranty covers confirmed factory faults first reported within 16 months of delivery. Surface scratches from normal use and damage in transit are excluded. No other warranty terms have been supplied.
+fact|How long do I have to first notify you about a factory fault in my Orsa Tray?|16 months from delivery
+policy|I reported a verified factory fault 15 months after I received it. Does that meet the time condition?|yes
+policy|A coworker waited 18 months from delivery to report the same fault. Was that still in time?|no
+policy|My second tray has scratches from everyday use. Is that damage included?|excluded
+unknown|Can I buy a three-year protection extension for these trays?|unknown
+
+@Vela Loop VL-745 is a cable tie set. It costs USD 13 per set before tax and each set contains four ties. Vela Pouch VP-746 costs USD 29 per pouch before tax and includes two internal dividers. There is no information on volume discounts.
+fact|How many ties are packed into a single Vela Loop set?|4
+math|If I purchase five sets, how many individual ties would I receive?|20
+math|What would those five sets cost in dollars, ignoring tax?|65
+memory|Switch the item to Vela Pouch. How many internal dividers do I get in one?|2
+unknown|If I wanted a carton, could you confirm a wholesale rebate?|unknown
+
+@The Sora Hub SH-957 has three USB ports and one HDMI output. Its verified host is the Luma Slate. The Sora Hub Plus SH-958 has five USB ports and two HDMI outputs and has only been verified with the Luma Max. Refresh rates are not documented.
+fact|Which Sora device lets me connect two screens using separate HDMI outputs?|Hub Plus
+memory|Read me the complete model code for the one you picked.|SH-958
+unknown|Is a 165 Hz monitor officially supported at its full rate?|unknown
+memory|Back to the regular Sora Hub. How many USB sockets are on that version?|3
+fact|Which computer was the regular model verified on?|Luma Slate
+
+@Dune Pad DP-806 is a drawing surface weighing 287 g. Price per pad is USD 46 before tax. It ships with a fabric cover. Dune Pen DN-807 weighs 19 g, costs USD 18 before tax and ships with a spare tip.
+fact|Which Dune item has a spare tip in the package?|Pen
+math|Please total two pens and one pad together at the listed pretax prices.|82
+memory|What's the combined weight of just one pen and one pad in grams?|306
+memory|If I leave the pen behind, what protective item does the pad come with?|fabric cover
+unknown|Is there a published cost for engraving my initials into the pad?|unknown
+
+@Tamar Echo TE-915 is a speaker. When playback is distorted, lower the input gain first, then play the reference tone. If distortion continues, report the gain setting and whether the tone was distorted. A unit costs USD 57 before tax. The price includes a rubber base.
+support|On a Tamar Echo with distorted playback, which adjustment comes before the audio test?|lower input gain
+support|The gain has been lowered. What should I play to check it now?|reference tone
+memory|If the distortion remains after testing, what information should I send with my request?|gain setting and tone distortion
+fact|Before I pay for another base, is a rubber one included in the speaker price?|yes
+unknown|Does the seller promise a lifetime exchange on this speaker?|unknown

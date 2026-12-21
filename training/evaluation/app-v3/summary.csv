@@ -1,0 +1,41 @@
+model,phase,group,total,correct,unsupported,mean_seconds
+qwen,old,all,48,38,2,0.485
+qwen,old,generated,31,21,2,0.749
+qwen,old,unchanged drafts,13,5,2,0.637
+qwen,old,tools,14,14,0,0.003
+qwen,old,later turns,40,32,2,0.56
+qwen,old,math,7,5,0,0.832
+qwen,old,memory,7,7,0,0.775
+qwen,old,unknown,7,4,2,0.612
+qwen,old,support,5,4,0,0.632
+qwen,old,lookup,8,4,0,0.567
+qwen,new,all,48,40,1,0.496
+qwen,new,generated,31,23,1,0.766
+qwen,new,unchanged drafts,11,5,1,0.66
+qwen,new,tools,14,14,0,0.002
+qwen,new,later turns,40,34,1,0.574
+qwen,new,math,7,5,1,0.849
+qwen,new,memory,7,7,0,0.784
+qwen,new,unknown,7,6,0,0.612
+qwen,new,support,5,3,0,0.695
+qwen,new,lookup,8,5,0,0.572
+smol,old,all,48,38,4,0.731
+smol,old,generated,31,21,4,1.131
+smol,old,unchanged drafts,13,5,4,0.91
+smol,old,tools,14,14,0,0.004
+smol,old,later turns,40,32,3,0.842
+smol,old,math,7,5,0,1.293
+smol,old,memory,7,7,0,1.229
+smol,old,unknown,7,4,2,0.843
+smol,old,support,5,3,1,1.02
+smol,old,lookup,8,5,1,0.799
+smol,new,all,48,39,3,0.739
+smol,new,generated,31,22,3,1.143
+smol,new,unchanged drafts,11,4,3,0.879
+smol,new,tools,14,14,0,0.004
+smol,new,later turns,40,33,3,0.855
+smol,new,math,7,6,0,1.33
+smol,new,memory,7,7,0,1.218
+smol,new,unknown,7,4,2,0.86
+smol,new,support,5,3,0,1.025
+smol,new,lookup,8,5,1,0.806

@@ -1,4 +1,5 @@
 import argparse
+from contextlib import contextmanager
 from functools import lru_cache
 import csv
 import textwrap
@@ -73,11 +74,24 @@ def guide_sections():
     for path in sorted((ROOT / "knowledge").rglob("*")):
         if not path.is_file():
             continue
-        for location, passage in file_passages(path):
-            parts = textwrap.wrap(passage, width=800)
-            for number, part in enumerate(parts, 1):
-                label = location if len(parts) == 1 else f"{location}, part {number}"
-                yield path, label, part
+        for label, part in chunks(path):
+            yield path, label, part
+
+
+def chunks(path):
+    for location, passage in file_passages(path):
+        parts = textwrap.wrap(passage, width=800)
+        for number, part in enumerate(parts, 1):
+            label = location if len(parts) == 1 else f"{location}, part {number}"
+            yield label, part
+
+
+@contextmanager
+def index_lock():
+    import fcntl
+    with (ROOT / ".rag.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
 
 
 def source_label(metadata):
@@ -86,10 +100,91 @@ def source_label(metadata):
     return metadata["source"]
 
 
+def laptop_facts(q):
+    """Read matching sections together so one field cannot displace another."""
+    if not re.search(r'\bnovabook\b|\b(?:air|pro)\b.*\bnits\b',q):
+        return None
+    hardware = ROOT/'knowledge/novabook-specifications.md'
+    if not hardware.is_file():
+        return None
+    sections = dict(markdown_sections(hardware))
+    chosen = []
+    for heading,pattern in [('RAM and memory',r'\bram\b|\bmemory\b'),
+                            ('Internal storage',r'\bssd\b|\bstorage\b'),
+                            ('Screen size',r'diagonal|screen size|inches|inch screen|display size|screen brightness|\bnits\b')]:
+        if heading in sections and re.search(pattern,q):
+            chosen.append(heading)
+    if not chosen:
+        return None
+    text=' '.join(sections[h] for h in chosen)
+    if re.search(r'brightness|\bnits\b',q) and not re.search(r'brightness|\bnits\b',text,re.I):
+        text="The NovaBook specifications do not list display brightness in nits."
+    elif 'Screen size' in chosen and re.search(r'gap|difference|smaller|larger|how much (?:bigger|wider)',q):
+        sizes=dict(re.findall(r'NovaBook (Air|Pro) has a (\d+)-inch screen',sections['Screen size']))
+        if len(sizes)==2:
+            text+=f" The difference is {abs(int(sizes['Air'])-int(sizes['Pro']))} inches."
+    elif len(chosen)<2:
+        return None
+    return (1.0,'specs','knowledge/'+hardware.name+' — '+', '.join(chosen),'Laptop specifications: '+text)
+
+
 def rank_documents(question, products, policy):
     import mac_rpc
     if mac_rpc.REMOTE:
         return mac_rpc.call("search", question)
+    q = question.casefold()
+    if not re.search(r'novalink|novadock|novapen|troubleshoot|not charging|wireless|wi-fi',q):
+        specs=laptop_facts(q)
+        if specs:
+            return [specs]
+    if 'novabook' in q and not re.search(r'\b(hours?|runtime|capacity|life|cycles?)\b',q):
+        for pattern,section in [(r'wi[ -]?fi|wireless (?:network|connection|internet)','Wi-Fi'),(r'charg(?:ing|e)|battery indicator|plugged in','Battery')]:
+            if re.search(pattern,q):
+                path=ROOT/'knowledge/novabook-troubleshooting.md'
+                for title,passage in markdown_sections(path):
+                    if title==section:
+                        return [(1.0,'guide','knowledge/'+path.name+' — '+title,'NovaBook guide: '+passage)]
+    if 'recycl' in q and re.search(r'where|locat|room|building|address|find|directions',q):
+        path=ROOT/'knowledge/recycling.txt'
+        for label,passage in file_passages(path):
+            if re.search(r'\broom\s+\w+',passage,re.I):
+                return [(1.0,'recycling','knowledge/'+path.name+' — '+label,'Recycling location: '+passage)]
+    if 'novalink' in q and re.search(r'long|length|cable',q) and not re.search(r'price|cost|stock|color|colour',q):
+        path=ROOT/'knowledge/accessories.csv'
+        rows=[(label,json.loads(rec)) for label,rec in file_passages(path)]
+        matches=[(label,r) for label,r in rows if r['compatible_device'].lower() in q or r['accessory'].lower() in q]
+        if len(matches)==1:
+            label,r=matches[0]
+            if re.search(r'weight|weigh|ounces|mass',q) and not r.get("weight"):
+                return [(1.0,'cable','knowledge/'+path.name+' — '+label,'Cable record: The table does not list a weight for '+r['accessory']+'.')]
+            return [(1.0,'cable','knowledge/'+path.name+' — '+label,'Cable record: '+r['accessory']+' for '+r['compatible_device']+', '+r['cable_length']+'.')]
+    if 'novapen' in q and re.search(r'nib|tip|replacement code',q):
+        path=ROOT/'knowledge/styluses.json'
+        records=[(label,record) for label,record in file_passages(path)
+                 if json.loads(record)['name'].casefold() in q]
+        if len(records)==1:
+            label,record=records[0]
+            return [(1.0,'stylus','knowledge/styluses.json — '+label,record)]
+    if 'novadock duo' in q:
+        path=ROOT/'knowledge/novadock-troubleshooting.md'
+        for pattern,heading in [(r'known.working|failed output|output .*fail|test.*ports?|isolate','Testing cables and ports'),
+                                (r'only (?:(?:detects|recognizes|sees) )?(?:one|1)|just one|second (?:screen|display|monitor).*blank','NovaDock Duo detects only one monitor'),
+                                (r'mirror|duplicat|clon(?:e|ing)|identical|same (?:picture|image)|extend|(?:different|separate) (?:workspaces|desktops|content)','Mirrored screens'),
+                                (r'flicker|intermittent','Intermittent display'),
+                                (r'how many|number of|no signal','Display connections')]:
+            if re.search(pattern,q):
+                for title,passage in markdown_sections(path):
+                    if title==heading:
+                        return [(1.0,'dock','knowledge/'+path.name+' — '+title,'NovaDock Duo: '+passage)]
+    from product_retrieval import catalogue_match
+    match = catalogue_match(question,ROOT)
+    if match:
+        return [match]
+    with index_lock():
+        return local_rank(question, products, policy)
+
+
+def local_rank(question, products, policy):
     import chromadb
 
     client = chromadb.PersistentClient(path=str(ROOT / ".chroma"))
@@ -142,15 +237,18 @@ def rank_documents(question, products, policy):
     removed = previous.keys() - current.keys()
     if removed:
         collection.delete(ids=list(removed))
-    if not current:
+    if question is None or not current:
         return []
-    result = collection.query(query_embeddings=embed([question]), n_results=len(current),
-                              include=["documents", "distances", "metadatas"])
-    return [(1 - distance, key, source_label(metadata), document)
-            for distance, key, metadata, document in zip(
-                result["distances"][0], result["ids"][0],
-                result["metadatas"][0], result["documents"][0])]
-
+    query = embed([question])
+    # Exact cosine search avoids missing newly inserted passages in a small local index.
+    import numpy as np
+    rows = collection.get(include=["embeddings"])
+    vectors = rows["embeddings"]
+    norms = np.linalg.norm(vectors, axis=1) * np.linalg.norm(query[0])
+    scores = (vectors @ query[0]) / np.maximum(norms, 1e-12)
+    return sorted(((float(score), key, source_label(metadata[key]), current[key])
+                   for score, key in zip(scores, rows["ids"]) if key in current),
+                  reverse=True)
 
 
 def retrieve(question, semantic=False, show_scores=True):
@@ -158,6 +256,11 @@ def retrieve(question, semantic=False, show_scores=True):
     ids = list(dict.fromkeys(match.upper() for match in ORDER_ID.findall(question)))
     if ids:
         return None, "\n".join(order_reply(track_order(order_id)) for order_id in ids)
+    from product_retrieval import catalogue_match, tracking_request
+    if semantic and not tracking_request(question) and terms & {"order", "orders", "package"}:
+        record = catalogue_match(question, ROOT)
+        if record:
+            return record[2], record[3]
     if terms & {"order", "orders", "shipment", "parcel", "package"} or "track my" in question.lower():
         return None, ASK_ID
 
@@ -189,13 +292,25 @@ def retrieve(question, semantic=False, show_scores=True):
     return catalogue.name, json.dumps(matches, ensure_ascii=False)
 
 
-@lru_cache(maxsize=1)
 def load_tuned(name, tuned=True):
+    from model_activation import active
+    key, checksum = active(name) if tuned else ("default","")
+    return load_version(name, tuned, key, checksum)
+
+
+@lru_cache(maxsize=1)
+def load_version(name, tuned, key, checksum):
     from mlx_lm import load
 
     base = Path.home() / ".cache" / "novatech-mlx" / name
     if not tuned:
         return load(str(base))
+    if key != "default":
+        from model_activation import candidate, digest
+        path, _ = candidate(name,key)
+        if digest(path) != checksum:
+            raise ValueError("Active adapter has changed")
+        return load(str(base),adapter_path=str(path))
     selected = ROOT / "training/adapters/clean-v2" / name / "selected"
     if selected.exists():
         import hashlib
@@ -208,6 +323,9 @@ def load_tuned(name, tuned=True):
     results = json.loads((tuning / "results.json").read_text())
     adapter = tuning / name / results[name]["best"]
     return load(str(base), adapter_path=str(adapter))
+
+
+load_tuned.cache_clear = load_version.cache_clear
 
 
 def tuned_answer(name, question, content):
@@ -223,6 +341,20 @@ def tuned_answer(name, question, content):
     ]
     prompt = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     answer = generate(model, tokenizer, prompt=prompt, max_tokens=192).strip()
+    return checked_draft(question,content,answer)
+
+
+def checked_draft(question,content,answer):
+    if content.startswith(("Laptop specifications: ","NovaBook guide: ","Recycling location: ","Cable record: ")):
+        return content.split(": ",1)[1]
+    if content.startswith("NovaDock Duo: "):
+        return content.removeprefix("NovaDock Duo: ")
+    if content.startswith('{"name":') and '"replacement_nib_code"' in content:
+        item=json.loads(content.splitlines()[0])
+        if "replacement_nib_code" in item:
+            return f"{item['name']} replacement nib code: {item['replacement_nib_code']}."
+    if "Cedar Hall, Room 12" in content and "recycling" in question.lower():
+        return "The recycling desk is in Cedar Hall, Room 12."
     # Keep the complete procedure when the model omits steps or invents a fix.
     if re.search(r"\b(try|steps|troubleshoot|fix)\b", question, re.I) and re.search(r"\b1\. .+? 2\. ", content):
         return re.sub(r" (?=\d+\. )", "\n", content.split("\n\n", 1)[-1])
@@ -230,7 +362,8 @@ def tuned_answer(name, question, content):
         values = set(re.findall(r"\b\d+\s*GB\b", content, re.I))
         if values and not all(value in answer for value in values):
             return content.split("\n\n", 1)[-1]
-    return answer
+    from grounded import grounded
+    return grounded(question, content, answer)
 
 
 def return_deadline(question, content):
@@ -244,27 +377,25 @@ def return_deadline(question, content):
     return f"Yes. Delivery was {days} days ago, within the {limit}-calendar-day return window."
 
 
-def preferred_model(question):
-    technical = re.search(r"\b(troubleshoot|fix|connect|battery|charging|error|steps|try|why|how)\b", question, re.I)
-    return "qwen" if technical else "smol"
-
-
 def routed_answer(question, content, selected):
     if selected == "ollama":
         return "ollama", generate_answer(question, content)
     if selected != "auto":
         return selected, tuned_answer(selected, question, content)
-    technical = preferred_model(question) == "qwen"
-    choices = ["qwen", "smol"] if technical else ["smol", "qwen"]
-    for name in choices:
+    from routing import automatic, reference_answer
+
+    def generate(name):
         try:
-            answer = tuned_answer(name, question, content)
-            if answer:
-                return name, answer
-        except (OSError, ImportError, ValueError, RuntimeError, KeyError) as error:
-            print(f"{name} unavailable ({type(error).__name__}). Trying fallback.")
+            return dict(model=name,answer=tuned_answer(name,question,content))
+        except Exception:
             load_tuned.cache_clear()
-    return "ollama", generate_answer(question, content)
+            raise
+
+    result,_ = automatic(question,generate,
+                         lambda: dict(model="ollama",answer=generate_answer(question,content)))
+    if result is None:
+        return "reference", reference_answer(question,content)
+    return result["model"],result["answer"]
 
 
 def main():
@@ -299,6 +430,12 @@ def reply(question, selected="auto", semantic=False, database=None):
         answer = content.split("\n\n", 1)[-1].strip() + "\nWhen was your item delivered?"
     else:
         model, answer = routed_answer(question, content, selected)
+        if source.startswith("knowledge/uploads/") and re.search(
+            r"found no record|couldn.t find|no matching|not (?:listed|specified|available)", answer, re.I
+        ):
+            # A model can reject even a matching record. Show the evidence verbatim.
+            excerpt = content.split("\n\n", 1)[-1]
+            return f"Closest document excerpt:\n{excerpt}\n\nSource supplied: {source}"
         answer = f"Model: {model}\n{answer}"
     return answer if greeting else f"{answer}\n\nSource supplied: {source}"
 

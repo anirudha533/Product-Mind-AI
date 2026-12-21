@@ -1,0 +1,53 @@
+search_products|Find Grove Flex in your product list for a conference. What's its identifier?|AX17-4
+math|What would eleven of those set us back before tax?|594
+math|Revise the quote to 14 units please.|756
+memory|How heavy is one of them in grams?|177
+unknown|Does it carry an IP68 rating for rain?|unknown
+math|Back to the price, can you give me the subtotal for 8?|432
+memory|Which laptop models have been verified with this remote?|both
+unknown|Will the supplier throw in a spare battery for free?|unknown
+
+compare_products|Compare Juniper Go with Juniper Flex on cost and weight for a school.|42/158 and 60/198
+memory|Which of those is lighter for a student backpack?|Go
+math|Give me a pretax total for five of the cheaper one.|210
+math|How much more per unit is the other one?|18
+memory|What is bundled with the Flex version?|cable pouch
+unknown|Is the pen insured against theft?|unknown
+math|Quote 12 Juniper Flex tablets before taxes.|720
+math|Actually make that nine instead.|540
+
+search_products|Look up Harbor Studio and tell me its part number for a service form.|AX18-3
+support|Every time I digitize receipts with Harbor Studio my scans show a streak. Where do I start?|clean glass supplied cloth
+support|I cleaned the glass as instructed. What's step two?|blank sheet
+support|Both attempts failed. What evidence should I send support?|AX18-3 and location of streak
+unknown|Can you guarantee pickup by noon tomorrow?|unknown
+memory|How long is the warranty on that scanner?|24 months
+check_warranty|Harbor Studio warranty question. We notified you about a confirmed factory fault 28 months after delivery. Are we too late?|outside
+unknown|Is a loaner scanner guaranteed during repairs?|unknown
+
+lookup|Where exactly is the recycling desk for old electronics on campus?|Cedar Hall Room 12
+unknown|Can I drop things off there on Sunday evening?|unknown
+lookup|My two NovaDock Duo displays show identical pictures. How do I get different desktops?|Extend
+support|If Extend isn't offered what should I tell support about my screens?|detected displays
+unknown|Is 120 Hz certified for each output?|unknown
+lookup|How many HDMI outputs are built into the NovaDock Duo?|2
+unknown|Can that dock charge a laptop at 100 watts?|unknown
+lookup|Switching topics, what nib number goes with a NovaPen Studio stylus?|NS-42
+
+check_inventory|How many NovaBook Air units are in stock for our lab today?|8
+memory|And the Pro version, is there any stock left?|zero
+unknown|Will the next shipment definitely arrive this Wednesday?|unknown
+track_order|Please check the delivery record for NT-2103 for purchasing.|delivered
+track_order|New parcel instead, the number is NT-2102. What's its status?|shipped
+memory|Which order did you just check and has it shipped?|NT-2102 shipped
+create_ticket|Please file a ticket for missing foam padding inside our lab parcel.|created
+unknown|Who is the technician assigned to this issue?|unknown
+
+lookup|What does the label AX19-2 identify in your accessories range?|Iris Desk
+math|What's the total for a dozen of these headsets?|612
+unknown|Is there a campus coupon that takes twenty percent off?|unknown
+math|Skip the discount and price 3 at list price.|153
+memory|What comes in the box with it?|desk stand
+math|New item now. How much for 6 Kestrel Studio printers?|420
+memory|What is the weight of this printer alone?|345
+unknown|Could you confirm it works with Linux Mint?|unknown

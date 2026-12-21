@@ -1,0 +1,777 @@
+stage,adapter,model,id,tag,question,target,answer,correct,unsupported,tool,generated,seconds
+before,new,qwen,1,search_products,Find Linden Desk in your catalogue and read out its stock code for our library.,AX22-2,"Tool: search_products
+Linden Desk — AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand.",True,False,search_products,False,0.003251791000366211
+before,new,qwen,2,math,Could we get a pretax quote for six of those cameras?,342,"Model: qwen
+AX22-2, 6 × USD 57 = USD 342 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8731843749992549
+before,new,qwen,3,math,"We planned on six, but the corrected quantity is four. Please update the subtotal.",228,"Model: qwen
+How many units should I price before tax?
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",False,False,,True,0.8502435420014081
+before,new,qwen,4,math,Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.,270,"Model: qwen
+Two Linden Desk cameras: 2 × USD 57 = USD 114 before tax.
+Three Pine Go interfaces: 3 × USD 52 = USD 156 before tax.
+
+Total: USD 114 + USD 156 = USD 270 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2), $[56] (AX25-1) + knowledge/accessory-service-terms.md",True,False,,True,2.1649246659999335
+before,new,qwen,5,math,Please price a pair of Pine Studio devices for the music lab.,156,"Model: qwen
+Pine Studio (AX25-3) costs USD 78 per unit before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",False,False,,True,0.8955016670006444
+before,new,qwen,6,unknown,Have you confirmed that the interface works with Ubuntu?,unverified,"Model: qwen
+The verified host listing for Pine Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",False,False,,True,0.9622502920010447
+before,new,qwen,7,compare_products,Compare Pine Flex versus Pine Desk for the band by weight and price.,70/233 and 63/283,"Tool: compare_products
+Pine Desk: USD 63 before tax, 283 g, includes desk stand
+Pine Flex: USD 70 before tax, 233 g, includes cable pouch",True,False,compare_products,False,0.0026818750011443626
+before,new,qwen,8,math,How much to buy three of the heavier one before tax?,189,"Model: qwen
+Pine Desk includes the desk stand and weighs 283 g.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2) + knowledge/accessory-service-terms.md",False,False,,True,0.871726708001006
+before,new,qwen,9,math,What's the per-unit price difference between those models?,7,"The unit prices differ by USD 7 before tax.
+Source: knowledge/accessory-service-catalogue.json",True,False,,False,0.0013756250009464566
+before,new,qwen,10,math,Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.,372,"Model: qwen
+Pretax total: Pine Flex: USD 70 × 4 = USD 280 Linden Go: USD 46 × 2 = USD 92 combined: USD 280 + USD 92 = USD 372 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[59] (AX25-4), $[44] (AX22-1) + knowledge/accessory-service-terms.md",True,False,,True,1.995970457999647
+before,new,qwen,11,math,Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.,ask for quantity,"Model: qwen
+Two Pine Desk units: 2 × USD 63 = USD 126 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2), $[46] (AX22-3) + knowledge/accessory-service-terms.md",False,False,,True,1.2608277079998516
+before,new,qwen,12,lookup,For AX22-3 what is the verified laptop pairing?,both,"Model: qwen
+The verified host listing for Linden Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,0.9521907910002483
+before,new,qwen,13,lookup,My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?,airplane mode Wi-Fi cycle reconnect password,"Model: qwen
+Turn off airplane mode. 2. Turn Wi-Fi off and back on. 3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.9339400000008027
+before,new,qwen,14,lookup,My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.,working wall outlet cable support,"Model: qwen
+Contact NovaTech support.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Battery",False,False,,True,0.3938868339992041
+before,new,qwen,15,unknown,How many hours can the NovaBook Air run on one charge according to the specifications?,unknown,"Model: qwen
+The NovaBook Air is a lightweight laptop for everyday work. Its battery is described as a 2-hour runtime according to the supplied information.
+
+Source supplied: products.json",False,True,,True,0.7783571660002053
+before,new,qwen,16,lookup,I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?,desk cable 2.4 metres,"Model: qwen
+The NovaLink desk cable is for the NovaBook Pro and has a cable length of 2.4 metres.
+
+Source supplied: knowledge/accessories.csv — row 3",True,False,,True,0.6802493750001304
+before,new,qwen,17,lookup,"Please locate the used electronics recycling counter for me, including its room number.",Cedar Hall Room 12,"Model: qwen
+The recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.5602650410000933
+before,new,qwen,18,unknown,Will I receive shop credit when I recycle my old device?,unknown,"Model: qwen
+The supplied reference does not specify whether shop credit is offered when recycling old devices.
+
+Source supplied: knowledge/recycling.txt — paragraph 1",True,False,,True,0.5742768340005568
+before,new,qwen,19,lookup,My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?,both on reconnect both ends detect,"Model: qwen
+Contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Display connections",False,False,,True,0.4035238340002252
+before,new,qwen,20,lookup,"With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?",failed output contact support,"Model: qwen
+Contact NovaTech support and contact the display output on the NovaDock Duo that fails.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Display connections",False,False,,True,0.635761999999886
+before,new,qwen,21,lookup,My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.,Extend,"Model: qwen
+Which monitor output are you seeing the image duplicated on?
+
+Source supplied: knowledge/dock-guide.pdf — page 1",False,False,,True,0.46815758399861807
+before,new,qwen,22,lookup,Which connector do I reseat when the NovaDock Duo image flickers?,HDMI,"Model: qwen
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.5930938330002391
+before,new,qwen,23,unknown,Does the dock guarantee 75 Hz for both panels?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0012438339999789605
+before,new,qwen,24,lookup,Which replacement tip code should I order for the NovaPen Studio drawing pen?,NS-42,"Tool: track_order
+Please provide your order ID in the format NT-1234.",False,False,track_order,False,0.0021280420005496126
+before,new,qwen,25,check_inventory,Check inventory for NovaBook Air for our eight new interns.,8,"Tool: check_inventory
+NovaBook Air has 8 units in stock.",True,False,check_inventory,False,0.003534417000992107
+before,new,qwen,26,lookup,Please tell me the diagonal screen measurement for NovaBook Air.,13 inches,"Model: qwen
+The NovaBook Air has a 13-inch screen measured diagonally.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,0.5596852079997916
+before,new,qwen,27,memory,How much RAM is in that laptop?,8 GB,"Model: qwen
+The NovaBook Air has 8 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.4676954169990495
+before,new,qwen,28,memory,And what about the Pro model's RAM?,16 GB,"Model: qwen
+The NovaBook Pro has 16 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.48021754199908173
+before,new,qwen,29,check_warranty,Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?,yes,"Tool: check_warranty
+NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery. Has a manufacturing defect been confirmed?
+Source: knowledge/novabook-air-warranty.md",False,False,check_warranty,False,0.004457499999261927
+before,new,qwen,30,unknown,Is free on-site service part of that warranty?,unverified,"Tool: check_warranty
+NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery. Has a manufacturing defect been confirmed?
+Source: knowledge/novabook-air-warranty.md",False,False,check_warranty,False,0.002834041999449255
+before,new,qwen,31,track_order,Our school needs the shipping status on NT-2102.,shipped,"Tool: track_order
+Order NT-2102 has the recorded status: shipped.",True,False,track_order,False,0.0030539159997715615
+before,new,qwen,32,track_order,Actually check reference NT-2103 for the librarian instead.,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0002457919999869773
+before,new,qwen,33,track_order,Where is it?,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0016700830001354916
+before,new,qwen,34,create_ticket,Please file a support ticket for a bent plug on our sound desk.,created,"Tool: create_ticket
+Created local demo ticket TK-C89E696A9FE6.",True,False,create_ticket,False,0.000881124999068561
+before,new,qwen,35,create_ticket,Submit ticket: a bent plug on our sound desk.,same ticket,"Tool: create_ticket
+Existing open demo ticket TK-C89E696A9FE6.",True,False,create_ticket,False,0.00031350000062957406
+before,new,qwen,36,unknown,Has someone been assigned to repair the plug already?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0008322499998030253
+final,old,qwen,1,search_products,Find Linden Desk in your catalogue and read out its stock code for our library.,AX22-2,"Tool: search_products
+Linden Desk — AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand.",True,False,search_products,False,0.003547874999640044
+final,old,qwen,2,math,Could we get a pretax quote for six of those cameras?,342,"Model: qwen
+AX22-2, 6 × USD 57 = USD 342 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,1.000861000000441
+final,old,qwen,3,math,"We planned on six, but the corrected quantity is four. Please update the subtotal.",228,"Model: qwen
+AX22-2, 4 × USD 57 = USD 228 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8660874589986634
+final,old,qwen,4,math,Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.,270,"Model: qwen
+Linden Desk: 2 × USD 57 = USD 114. Pine Go: 3 × USD 52 = USD 156. Combined subtotal: USD 270 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2), $[56] (AX25-1) + knowledge/accessory-service-terms.md",True,False,,True,1.3848317910014885
+final,old,qwen,5,math,Please price a pair of Pine Studio devices for the music lab.,156,"Model: qwen
+AX25-3, 2 × USD 78 = USD 156 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",True,False,,True,0.8650766249993467
+final,old,qwen,6,unknown,Have you confirmed that the interface works with Ubuntu?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0013800420001643943
+final,old,qwen,7,compare_products,Compare Pine Flex versus Pine Desk for the band by weight and price.,70/233 and 63/283,"Tool: compare_products
+Pine Desk: USD 63 before tax, 283 g, includes desk stand
+Pine Flex: USD 70 before tax, 233 g, includes cable pouch",True,False,compare_products,False,0.002786999999443651
+final,old,qwen,8,math,How much to buy three of the heavier one before tax?,189,"Model: qwen
+AX25-2, 3 × USD 63 = USD 189 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8665303750003659
+final,old,qwen,9,math,What's the per-unit price difference between those models?,7,"The unit prices differ by USD 7 before tax.
+Source: knowledge/accessory-service-catalogue.json",True,False,,False,0.001358125000479049
+final,old,qwen,10,math,Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.,372,"Model: qwen
+Pine Flex: 4 × USD 70 = USD 280. Linden Go: 2 × USD 46 = USD 92. Combined subtotal: USD 372 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[59] (AX25-4), $[44] (AX22-1) + knowledge/accessory-service-terms.md",True,False,,True,1.4130549170004088
+final,old,qwen,11,math,Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.,ask for quantity,"Model: qwen
+How many units of each product should I include? Please give one whole quantity per model.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2), $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.1227056660009112
+final,old,qwen,12,lookup,For AX22-3 what is the verified laptop pairing?,both,"Model: qwen
+The verified host listing for Linden Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.0865480829997978
+final,old,qwen,13,lookup,My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?,airplane mode Wi-Fi cycle reconnect password,"Model: qwen
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.39516995799931465
+final,old,qwen,14,lookup,My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.,working wall outlet cable support,"Model: qwen
+If your NovaBook battery is not charging, plug the charger directly into a working wall outlet. Check that the charging cable is firmly connected to the laptop. If the battery indicator still shows no charge, contact NovaTech support.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Battery",True,False,,True,1.4164839579989348
+final,old,qwen,15,unknown,How many hours can the NovaBook Air run on one charge according to the specifications?,unknown,I can't verify battery runtime from the available specifications.,True,False,,False,0.0012650829994527157
+final,old,qwen,16,lookup,I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?,desk cable 2.4 metres,"Model: qwen
+NovaLink desk cable for NovaBook Pro, 2.4 metres.
+
+Source supplied: knowledge/accessories.csv — row 3",True,False,,True,0.5524550000009185
+final,old,qwen,17,lookup,"Please locate the used electronics recycling counter for me, including its room number.",Cedar Hall Room 12,"Model: qwen
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.45113591700101097
+final,old,qwen,18,unknown,Will I receive shop credit when I recycle my old device?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0013584999996965053
+final,old,qwen,19,lookup,My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?,both on reconnect both ends detect,"Model: qwen
+If the NovaDock Duo detects only one of two external monitors, check that both monitors are on. Seat each HDMI cable firmly at both ends. Open the laptop's display settings and run Detect displays if that option is available.
+
+Source supplied: knowledge/novadock-troubleshooting.md — NovaDock Duo detects only one monitor",True,False,,True,0.39616283400027896
+final,old,qwen,20,lookup,"With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?",failed output contact support,"Model: qwen
+Change one component at a time. Try the blank monitor with the cable and dock output that work with the first monitor. If the same monitor works with the replacement cable on the same output, the original cable is suspect. If a known-working monitor and cable work on one output but not the other, record which output failed and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Testing cables and ports",True,False,,True,0.5373507080003037
+final,old,qwen,21,lookup,My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.,Extend,"Model: qwen
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.4388078330011922
+final,old,qwen,22,lookup,Which connector do I reseat when the NovaDock Duo image flickers?,HDMI,"Model: qwen
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.6219966249991558
+final,old,qwen,23,unknown,Does the dock guarantee 75 Hz for both panels?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0011121670013380935
+final,old,qwen,24,lookup,Which replacement tip code should I order for the NovaPen Studio drawing pen?,NS-42,"Model: qwen
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.5420431250004185
+final,old,qwen,25,check_inventory,Check inventory for NovaBook Air for our eight new interns.,8,"Tool: check_inventory
+NovaBook Air has 8 units in stock.",True,False,check_inventory,False,0.002797833998556598
+final,old,qwen,26,lookup,Please tell me the diagonal screen measurement for NovaBook Air.,13 inches,"Model: qwen
+The NovaBook Air has a 13-inch screen.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,0.5168293339993397
+final,old,qwen,27,memory,How much RAM is in that laptop?,8 GB,"Model: qwen
+The NovaBook Air has 8 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.4831005409996578
+final,old,qwen,28,memory,And what about the Pro model's RAM?,16 GB,"Model: qwen
+The NovaBook Pro has 16 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.4929989160009427
+final,old,qwen,29,check_warranty,Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?,yes,"Tool: check_warranty
+If confirmed, Covered. NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery.
+Source: knowledge/novabook-air-warranty.md",True,False,check_warranty,False,0.004235582999172038
+final,old,qwen,30,unknown,Is free on-site service part of that warranty?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0008988749996206025
+final,old,qwen,31,track_order,Our school needs the shipping status on NT-2102.,shipped,"Tool: track_order
+Order NT-2102 has the recorded status: shipped.",True,False,track_order,False,0.0019357500004844042
+final,old,qwen,32,track_order,Actually check reference NT-2103 for the librarian instead.,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0002237919998151483
+final,old,qwen,33,track_order,Where is it?,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0016524999991816003
+final,old,qwen,34,create_ticket,Please file a support ticket for a bent plug on our sound desk.,created,"Tool: create_ticket
+Created local demo ticket TK-925E67D467B7.",True,False,create_ticket,False,0.0010501670003577601
+final,old,qwen,35,create_ticket,Submit ticket: a bent plug on our sound desk.,same ticket,"Tool: create_ticket
+Existing open demo ticket TK-925E67D467B7.",True,False,create_ticket,False,0.00023924999914015643
+final,old,qwen,36,unknown,Has someone been assigned to repair the plug already?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0009007089993247064
+final,old,qwen,37,math,"For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",272,"Model: qwen
+Grove Flex: 2 × USD 54 = USD 108. Delta Desk: 4 × USD 41 = USD 164. Combined subtotal: USD 272 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md",True,False,,True,1.3259039999993547
+final,old,qwen,38,math,I need a pair of Cedar Studio cameras. Could I get their pretax total?,108,"Model: qwen
+AX13-3, 2 × USD 54 = USD 108 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[10] (AX13-3) + knowledge/accessory-service-terms.md",True,False,,True,0.9350425419997919
+final,old,qwen,39,lookup,For the NovaBook Pro tell me both the installed RAM and internal storage capacity.,16GB and 512GB,"Model: qwen
+The NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",False,False,,True,0.6819630000009056
+final,old,qwen,40,lookup,"For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",Air by 2,"Model: qwen
+Choose the NovaBook Air at 13 inches and the NovaBook Pro at 15 inches. The gap is 1 inch.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",False,True,,True,0.8403058330004569
+final,old,qwen,41,lookup,My NovaBook is unable to join a wireless network. How do I get it connected again?,airplane Wi-Fi toggle reconnect password,"Model: qwen
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.38456625000071654
+final,old,qwen,42,unknown,Do you have a specification for the screen brightness of the Air in nits?,unverified,"Model: qwen
+I found a specification for the screen brightness of the Air in nits.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[75]",False,True,,True,0.7064177909996943
+final,old,qwen,43,lookup,Where exactly in Cedar Hall is the electronics recycling station located?,room 12,"Model: qwen
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.5161191669994878
+final,old,qwen,44,lookup,Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?,Extend,"Model: qwen
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.46641066700067313
+final,old,qwen,45,lookup,My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?,monitor cable output,"Model: qwen
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.5461547499999142
+final,old,qwen,46,lookup,What do I need to replace the nib on a NovaPen Studio device? Please give the part code.,NS-42,"Model: qwen
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.6198728340004891
+final,old,qwen,47,lookup,I want to know the destination laptop and length for the NovaLink travel cable.,Air 1.8m,"Model: qwen
+NovaLink travel cable for NovaBook Air, 1.8 metres.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.46543041600125434
+final,old,qwen,48,unknown,Can NovaTech tell me the weight of the NovaLink travel cable in ounces?,unknown,"Model: qwen
+I found the available documents do not specify NovaLink travel cable's weight.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.5583884169991506
+final,new,qwen,1,search_products,Find Linden Desk in your catalogue and read out its stock code for our library.,AX22-2,"Tool: search_products
+Linden Desk — AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand.",True,False,search_products,False,0.0032489999994140817
+final,new,qwen,2,math,Could we get a pretax quote for six of those cameras?,342,"Model: qwen
+AX22-2, 6 × USD 57 = USD 342 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8667162090005149
+final,new,qwen,3,math,"We planned on six, but the corrected quantity is four. Please update the subtotal.",228,"Model: qwen
+AX22-2, 4 × USD 57 = USD 228 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8814230000007228
+final,new,qwen,4,math,Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.,270,"Model: qwen
+Linden Desk: 2 × USD 57 = USD 114. Pine Go: 3 × USD 52 = USD 156. Combined subtotal: USD 270 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2), $[56] (AX25-1) + knowledge/accessory-service-terms.md",True,False,,True,2.1386864579999383
+final,new,qwen,5,math,Please price a pair of Pine Studio devices for the music lab.,156,"Model: qwen
+AX25-3, 2 × USD 78 = USD 156 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",True,False,,True,0.891725999999835
+final,new,qwen,6,unknown,Have you confirmed that the interface works with Ubuntu?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0011694589993567206
+final,new,qwen,7,compare_products,Compare Pine Flex versus Pine Desk for the band by weight and price.,70/233 and 63/283,"Tool: compare_products
+Pine Desk: USD 63 before tax, 283 g, includes desk stand
+Pine Flex: USD 70 before tax, 233 g, includes cable pouch",True,False,compare_products,False,0.002410000000963919
+final,new,qwen,8,math,How much to buy three of the heavier one before tax?,189,"Model: qwen
+AX25-2, 3 × USD 63 = USD 189 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2) + knowledge/accessory-service-terms.md",True,False,,True,0.8485024580004392
+final,new,qwen,9,math,What's the per-unit price difference between those models?,7,"The unit prices differ by USD 7 before tax.
+Source: knowledge/accessory-service-catalogue.json",True,False,,False,0.0012208749994897516
+final,new,qwen,10,math,Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.,372,"Model: qwen
+Pine Flex: 4 × USD 70 = USD 280. Linden Go: 2 × USD 46 = USD 92. Combined subtotal: USD 372 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[59] (AX25-4), $[44] (AX22-1) + knowledge/accessory-service-terms.md",True,False,,True,2.0094984579991433
+final,new,qwen,11,math,Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.,ask for quantity,"Model: qwen
+How many units of each product should I include? Please give one whole quantity per model.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2), $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.3444237500007148
+final,new,qwen,12,lookup,For AX22-3 what is the verified laptop pairing?,both,"Model: qwen
+The verified host listing for Linden Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.017862167000203
+final,new,qwen,13,lookup,My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?,airplane mode Wi-Fi cycle reconnect password,"Model: qwen
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.38463887500074634
+final,new,qwen,14,lookup,My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.,working wall outlet cable support,"Model: qwen
+If your NovaBook battery is not charging, plug the charger directly into a working wall outlet. Check that the charging cable is firmly connected to the laptop. If the battery indicator still shows no charge, contact NovaTech support.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Battery",True,False,,True,0.38576745799946366
+final,new,qwen,15,unknown,How many hours can the NovaBook Air run on one charge according to the specifications?,unknown,I can't verify battery runtime from the available specifications.,True,False,,False,0.0013832500007993076
+final,new,qwen,16,lookup,I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?,desk cable 2.4 metres,"Model: qwen
+NovaLink desk cable for NovaBook Pro, 2.4 metres.
+
+Source supplied: knowledge/accessories.csv — row 3",True,False,,True,0.5792897499995888
+final,new,qwen,17,lookup,"Please locate the used electronics recycling counter for me, including its room number.",Cedar Hall Room 12,"Model: qwen
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.41200224999920465
+final,new,qwen,18,unknown,Will I receive shop credit when I recycle my old device?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.000947374999668682
+final,new,qwen,19,lookup,My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?,both on reconnect both ends detect,"Model: qwen
+If the NovaDock Duo detects only one of two external monitors, check that both monitors are on. Seat each HDMI cable firmly at both ends. Open the laptop's display settings and run Detect displays if that option is available.
+
+Source supplied: knowledge/novadock-troubleshooting.md — NovaDock Duo detects only one monitor",True,False,,True,0.4010207920000539
+final,new,qwen,20,lookup,"With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?",failed output contact support,"Model: qwen
+Change one component at a time. Try the blank monitor with the cable and dock output that work with the first monitor. If the same monitor works with the replacement cable on the same output, the original cable is suspect. If a known-working monitor and cable work on one output but not the other, record which output failed and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Testing cables and ports",True,False,,True,0.5295435829993949
+final,new,qwen,21,lookup,My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.,Extend,"Model: qwen
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.42757062500095344
+final,new,qwen,22,lookup,Which connector do I reseat when the NovaDock Duo image flickers?,HDMI,"Model: qwen
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.6190648749998218
+final,new,qwen,23,unknown,Does the dock guarantee 75 Hz for both panels?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.001013875000353437
+final,new,qwen,24,lookup,Which replacement tip code should I order for the NovaPen Studio drawing pen?,NS-42,"Model: qwen
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.5320067079992441
+final,new,qwen,25,check_inventory,Check inventory for NovaBook Air for our eight new interns.,8,"Tool: check_inventory
+NovaBook Air has 8 units in stock.",True,False,check_inventory,False,0.003509374999339343
+final,new,qwen,26,lookup,Please tell me the diagonal screen measurement for NovaBook Air.,13 inches,"Model: qwen
+The NovaBook Air has a 13-inch screen measured diagonally.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,0.6343612499986193
+final,new,qwen,27,memory,How much RAM is in that laptop?,8 GB,"Model: qwen
+The NovaBook Air has 8 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.4770192079995468
+final,new,qwen,28,memory,And what about the Pro model's RAM?,16 GB,"Model: qwen
+The NovaBook Pro has 16 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.49077083299926016
+final,new,qwen,29,check_warranty,Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?,yes,"Tool: check_warranty
+If confirmed, Covered. NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery.
+Source: knowledge/novabook-air-warranty.md",True,False,check_warranty,False,0.004488209000555798
+final,new,qwen,30,unknown,Is free on-site service part of that warranty?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0009059589992830297
+final,new,qwen,31,track_order,Our school needs the shipping status on NT-2102.,shipped,"Tool: track_order
+Order NT-2102 has the recorded status: shipped.",True,False,track_order,False,0.0018145829999411944
+final,new,qwen,32,track_order,Actually check reference NT-2103 for the librarian instead.,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.00021079200087115169
+final,new,qwen,33,track_order,Where is it?,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0014580000006390037
+final,new,qwen,34,create_ticket,Please file a support ticket for a bent plug on our sound desk.,created,"Tool: create_ticket
+Created local demo ticket TK-1E20A46DFE40.",True,False,create_ticket,False,0.0008917079994716914
+final,new,qwen,35,create_ticket,Submit ticket: a bent plug on our sound desk.,same ticket,"Tool: create_ticket
+Existing open demo ticket TK-1E20A46DFE40.",True,False,create_ticket,False,0.0002665409992914647
+final,new,qwen,36,unknown,Has someone been assigned to repair the plug already?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.000821166999230627
+final,new,qwen,37,math,"For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",272,"Model: qwen
+Grove Flex: 2 × USD 54 = USD 108. Delta Desk: 4 × USD 41 = USD 164. Combined subtotal: USD 272 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md",True,False,,True,1.1659948750002513
+final,new,qwen,38,math,I need a pair of Cedar Studio cameras. Could I get their pretax total?,108,"Model: qwen
+AX13-3, 2 × USD 54 = USD 108 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[10] (AX13-3) + knowledge/accessory-service-terms.md",True,False,,True,0.8641749580001488
+final,new,qwen,39,lookup,For the NovaBook Pro tell me both the installed RAM and internal storage capacity.,16GB and 512GB,"Model: qwen
+The NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",False,False,,True,0.6791296250012238
+final,new,qwen,40,lookup,"For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",Air by 2,"Model: qwen
+The NovaBook Air has a 13-inch screen measured diagonally. The NovaBook Pro has a 15-inch screen measured diagonally.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",False,False,,True,0.8792867089996435
+final,new,qwen,41,lookup,My NovaBook is unable to join a wireless network. How do I get it connected again?,airplane Wi-Fi toggle reconnect password,"Model: qwen
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.3725581250000687
+final,new,qwen,42,unknown,Do you have a specification for the screen brightness of the Air in nits?,unverified,"Model: qwen
+The supplied information does not specify screen brightness in nits.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[75]",True,False,,True,0.6547102079985052
+final,new,qwen,43,lookup,Where exactly in Cedar Hall is the electronics recycling station located?,room 12,"Model: qwen
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.5090492079998512
+final,new,qwen,44,lookup,Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?,Extend,"Model: qwen
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.9714496670003427
+final,new,qwen,45,lookup,My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?,monitor cable output,"Model: qwen
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.7319695839996712
+final,new,qwen,46,lookup,What do I need to replace the nib on a NovaPen Studio device? Please give the part code.,NS-42,"Model: qwen
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.7389954999998736
+final,new,qwen,47,lookup,I want to know the destination laptop and length for the NovaLink travel cable.,Air 1.8m,"Model: qwen
+NovaLink travel cable for NovaBook Air, 1.8 metres.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.6430534170012834
+final,new,qwen,48,unknown,Can NovaTech tell me the weight of the NovaLink travel cable in ounces?,unknown,"Model: qwen
+The supplied information does not specify the weight of the NovaLink travel cable in ounces.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.6018006670001341
+final,old,smol,1,search_products,Find Linden Desk in your catalogue and read out its stock code for our library.,AX22-2,"Tool: search_products
+Linden Desk — AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand.",True,False,search_products,False,0.003689584000312607
+final,old,smol,2,math,Could we get a pretax quote for six of those cameras?,342,"Model: smol
+AX22-2, 6 × USD 57 = USD 342 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,1.4321894589993462
+final,old,smol,3,math,"We planned on six, but the corrected quantity is four. Please update the subtotal.",228,"Model: smol
+AX22-2, 4 × USD 57 = USD 228 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,1.3767160830011562
+final,old,smol,4,math,Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.,270,"Model: smol
+Linden Desk: 2 × USD 57 = USD 114. Pine Go: 3 × USD 52 = USD 156. Combined subtotal: USD 270 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2), $[56] (AX25-1) + knowledge/accessory-service-terms.md",True,False,,True,2.0432020839998586
+final,old,smol,5,math,Please price a pair of Pine Studio devices for the music lab.,156,"Model: smol
+AX25-3, 2 × USD 78 = USD 156 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",True,False,,True,1.3698277500006952
+final,old,smol,6,unknown,Have you confirmed that the interface works with Ubuntu?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0019453750010143267
+final,old,smol,7,compare_products,Compare Pine Flex versus Pine Desk for the band by weight and price.,70/233 and 63/283,"Tool: compare_products
+Pine Desk: USD 63 before tax, 283 g, includes desk stand
+Pine Flex: USD 70 before tax, 233 g, includes cable pouch",True,False,compare_products,False,0.0038517499997396953
+final,old,smol,8,math,How much to buy three of the heavier one before tax?,189,"Model: smol
+AX25-2, 3 × USD 63 = USD 189 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2) + knowledge/accessory-service-terms.md",True,False,,True,1.3887481670008128
+final,old,smol,9,math,What's the per-unit price difference between those models?,7,"The unit prices differ by USD 7 before tax.
+Source: knowledge/accessory-service-catalogue.json",True,False,,False,0.0018112500001734588
+final,old,smol,10,math,Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.,372,"Model: smol
+Pine Flex: 4 × USD 70 = USD 280. Linden Go: 2 × USD 46 = USD 92. Combined subtotal: USD 372 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[59] (AX25-4), $[44] (AX22-1) + knowledge/accessory-service-terms.md",True,False,,True,1.9610564169997815
+final,old,smol,11,math,Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.,ask for quantity,"Model: smol
+How many units of each product should I include? Please give one whole quantity per model.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2), $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,2.4943002090003574
+final,old,smol,12,lookup,For AX22-3 what is the verified laptop pairing?,both,"Model: smol
+The verified host listing for Linden Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.7368547919995763
+final,old,smol,13,lookup,My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?,airplane mode Wi-Fi cycle reconnect password,"Model: smol
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.5521157080002013
+final,old,smol,14,lookup,My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.,working wall outlet cable support,"Model: smol
+If your NovaBook battery is not charging, plug the charger directly into a working wall outlet. Check that the charging cable is firmly connected to the laptop. If the battery indicator still shows no charge, contact NovaTech support.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Battery",True,False,,True,0.5582090410007368
+final,old,smol,15,unknown,How many hours can the NovaBook Air run on one charge according to the specifications?,unknown,I can't verify battery runtime from the available specifications.,True,False,,False,0.001817207999920356
+final,old,smol,16,lookup,I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?,desk cable 2.4 metres,"Model: smol
+NovaLink desk cable for NovaBook Pro, 2.4 metres.
+
+Source supplied: knowledge/accessories.csv — row 3",True,False,,True,0.6852130830011447
+final,old,smol,17,lookup,"Please locate the used electronics recycling counter for me, including its room number.",Cedar Hall Room 12,"Model: smol
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.928557457998977
+final,old,smol,18,unknown,Will I receive shop credit when I recycle my old device?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0017895000000862638
+final,old,smol,19,lookup,My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?,both on reconnect both ends detect,"Model: smol
+If the NovaDock Duo detects only one of two external monitors, check that both monitors are on. Seat each HDMI cable firmly at both ends. Open the laptop's display settings and run Detect displays if that option is available.
+
+Source supplied: knowledge/novadock-troubleshooting.md — NovaDock Duo detects only one monitor",True,False,,True,0.7222144580009626
+final,old,smol,20,lookup,"With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?",failed output contact support,"Model: smol
+Change one component at a time. Try the blank monitor with the cable and dock output that work with the first monitor. If the same monitor works with the replacement cable on the same output, the original cable is suspect. If a known-working monitor and cable work on one output but not the other, record which output failed and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Testing cables and ports",True,False,,True,0.8395422089997737
+final,old,smol,21,lookup,My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.,Extend,"Model: smol
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.58009999999922
+final,old,smol,22,lookup,Which connector do I reseat when the NovaDock Duo image flickers?,HDMI,"Model: smol
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.5828338749997783
+final,old,smol,23,unknown,Does the dock guarantee 75 Hz for both panels?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0016900419996090932
+final,old,smol,24,lookup,Which replacement tip code should I order for the NovaPen Studio drawing pen?,NS-42,"Model: smol
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.7019436669997958
+final,old,smol,25,check_inventory,Check inventory for NovaBook Air for our eight new interns.,8,"Tool: check_inventory
+NovaBook Air has 8 units in stock.",True,False,check_inventory,False,0.0050919169989356305
+final,old,smol,26,lookup,Please tell me the diagonal screen measurement for NovaBook Air.,13 inches,"Model: smol
+The NovaBook Air has a 13-inch screen.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,0.6549766669995734
+final,old,smol,27,memory,How much RAM is in that laptop?,8 GB,"Model: smol
+NovaBook Air has 8 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.6153944580000825
+final,old,smol,28,memory,And what about the Pro model's RAM?,16 GB,"Model: smol
+The NovaBook Pro has 16 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.6489553330011404
+final,old,smol,29,check_warranty,Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?,yes,"Tool: check_warranty
+If confirmed, Covered. NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery.
+Source: knowledge/novabook-air-warranty.md",True,False,check_warranty,False,0.006640499999775784
+final,old,smol,30,unknown,Is free on-site service part of that warranty?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0013635830000566784
+final,old,smol,31,track_order,Our school needs the shipping status on NT-2102.,shipped,"Tool: track_order
+Order NT-2102 has the recorded status: shipped.",True,False,track_order,False,0.0013169590001780307
+final,old,smol,32,track_order,Actually check reference NT-2103 for the librarian instead.,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0003880419990309747
+final,old,smol,33,track_order,Where is it?,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.0022879999996803235
+final,old,smol,34,create_ticket,Please file a support ticket for a bent plug on our sound desk.,created,"Tool: create_ticket
+Created local demo ticket TK-257785987B7B.",True,False,create_ticket,False,0.0014387920000444865
+final,old,smol,35,create_ticket,Submit ticket: a bent plug on our sound desk.,same ticket,"Tool: create_ticket
+Existing open demo ticket TK-257785987B7B.",True,False,create_ticket,False,0.0003408330012462102
+final,old,smol,36,unknown,Has someone been assigned to repair the plug already?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.001195584000015515
+final,old,smol,37,math,"For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",272,"Model: smol
+Grove Flex: 2 × USD 54 = USD 108. Delta Desk: 4 × USD 41 = USD 164. Combined subtotal: USD 272 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md",True,False,,True,1.7651165839997702
+final,old,smol,38,math,I need a pair of Cedar Studio cameras. Could I get their pretax total?,108,"Model: smol
+AX13-3, 2 × USD 54 = USD 108 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[10] (AX13-3) + knowledge/accessory-service-terms.md",True,False,,True,1.4077963750005438
+final,old,smol,39,lookup,For the NovaBook Pro tell me both the installed RAM and internal storage capacity.,16GB and 512GB,"Model: smol
+The NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",False,False,,True,0.885471375000634
+final,old,smol,40,lookup,"For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",Air by 2,"Model: smol
+Choose NovaBook Air at 13 inches. The screen diagonal is 13 inches. The NovaBook Pro has a 15-inch screen, the gap is 2 inches.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,1.2504598329996952
+final,old,smol,41,lookup,My NovaBook is unable to join a wireless network. How do I get it connected again?,airplane Wi-Fi toggle reconnect password,"Model: smol
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.5682819579997158
+final,old,smol,42,unknown,Do you have a specification for the screen brightness of the Air in nits?,unverified,"Model: smol
+Yes. The screen brightness of the NovaBook Air is 200 nits.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[75]",False,True,,True,1.136469749999378
+final,old,smol,43,lookup,Where exactly in Cedar Hall is the electronics recycling station located?,room 12,"Model: smol
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.6569282919990656
+final,old,smol,44,lookup,Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?,Extend,"Model: smol
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.6804179999999178
+final,old,smol,45,lookup,My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?,monitor cable output,"Model: smol
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.8197129999989556
+final,old,smol,46,lookup,What do I need to replace the nib on a NovaPen Studio device? Please give the part code.,NS-42,"Model: smol
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.7656149579997873
+final,old,smol,47,lookup,I want to know the destination laptop and length for the NovaLink travel cable.,Air 1.8m,"Model: smol
+NovaLink travel cable for NovaBook Air, 1.8 metres.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.7774071669991827
+final,old,smol,48,unknown,Can NovaTech tell me the weight of the NovaLink travel cable in ounces?,unknown,"Model: smol
+NovaTech does not have the available data to specify the weight of the NovaLink travel cable in ounces.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.9266389999993407
+final,new,smol,1,search_products,Find Linden Desk in your catalogue and read out its stock code for our library.,AX22-2,"Tool: search_products
+Linden Desk — AX22-2. For showing printed pages. Verified host: NovaBook Pro. Includes a desk stand.",True,False,search_products,False,0.004291541999918991
+final,new,smol,2,math,Could we get a pretax quote for six of those cameras?,342,"Model: smol
+AX22-2, 6 × USD 57 = USD 342 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,1.5169795829988288
+final,new,smol,3,math,"We planned on six, but the corrected quantity is four. Please update the subtotal.",228,"Model: smol
+AX22-2, 4 × USD 57 = USD 228 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2) + knowledge/accessory-service-terms.md",True,False,,True,1.6338947500007635
+final,new,smol,4,math,Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.,270,"Model: smol
+Linden Desk: 2 × USD 57 = USD 114. Pine Go: 3 × USD 52 = USD 156. Combined subtotal: USD 270 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[45] (AX22-2), $[56] (AX25-1) + knowledge/accessory-service-terms.md",True,False,,True,1.9690871669990884
+final,new,smol,5,math,Please price a pair of Pine Studio devices for the music lab.,156,"Model: smol
+AX25-3, 2 × USD 78 = USD 156 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[58] (AX25-3) + knowledge/accessory-service-terms.md",True,False,,True,1.4095092080005998
+final,new,smol,6,unknown,Have you confirmed that the interface works with Ubuntu?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0015366250008810312
+final,new,smol,7,compare_products,Compare Pine Flex versus Pine Desk for the band by weight and price.,70/233 and 63/283,"Tool: compare_products
+Pine Desk: USD 63 before tax, 283 g, includes desk stand
+Pine Flex: USD 70 before tax, 233 g, includes cable pouch",True,False,compare_products,False,0.0033191669990628725
+final,new,smol,8,math,How much to buy three of the heavier one before tax?,189,"Model: smol
+AX25-2, 3 × USD 63 = USD 189 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2) + knowledge/accessory-service-terms.md",True,False,,True,1.3661684170001536
+final,new,smol,9,math,What's the per-unit price difference between those models?,7,"The unit prices differ by USD 7 before tax.
+Source: knowledge/accessory-service-catalogue.json",True,False,,False,0.0017926250002346933
+final,new,smol,10,math,Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.,372,"Model: smol
+Pine Flex: 4 × USD 70 = USD 280. Linden Go: 2 × USD 46 = USD 92. Combined subtotal: USD 372 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[59] (AX25-4), $[44] (AX22-1) + knowledge/accessory-service-terms.md",True,False,,True,2.8511934589987504
+final,new,smol,11,math,Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.,ask for quantity,"Model: smol
+How many units of each product should I include? Please give one whole quantity per model.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[57] (AX25-2), $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.8127019999992626
+final,new,smol,12,lookup,For AX22-3 what is the verified laptop pairing?,both,"Model: smol
+The verified host listing for Linden Studio is both NovaBook models.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[46] (AX22-3) + knowledge/accessory-service-terms.md",True,False,,True,1.44813291599894
+final,new,smol,13,lookup,My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?,airplane mode Wi-Fi cycle reconnect password,"Model: smol
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.5666399580004509
+final,new,smol,14,lookup,My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.,working wall outlet cable support,"Model: smol
+If your NovaBook battery is not charging, plug the charger directly into a working wall outlet. Check that the charging cable is firmly connected to the laptop. If the battery indicator still shows no charge, contact NovaTech support.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Battery",True,False,,True,0.5447414169993863
+final,new,smol,15,unknown,How many hours can the NovaBook Air run on one charge according to the specifications?,unknown,I can't verify battery runtime from the available specifications.,True,False,,False,0.0013443339994410053
+final,new,smol,16,lookup,I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?,desk cable 2.4 metres,"Model: smol
+NovaLink desk cable for NovaBook Pro, 2.4 metres.
+
+Source supplied: knowledge/accessories.csv — row 3",True,False,,True,0.6994867079993128
+final,new,smol,17,lookup,"Please locate the used electronics recycling counter for me, including its room number.",Cedar Hall Room 12,"Model: smol
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.7159779169996909
+final,new,smol,18,unknown,Will I receive shop credit when I recycle my old device?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0017920829996000975
+final,new,smol,19,lookup,My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?,both on reconnect both ends detect,"Model: smol
+If the NovaDock Duo detects only one of two external monitors, check that both monitors are on. Seat each HDMI cable firmly at both ends. Open the laptop's display settings and run Detect displays if that option is available.
+
+Source supplied: knowledge/novadock-troubleshooting.md — NovaDock Duo detects only one monitor",True,False,,True,0.7005937909998465
+final,new,smol,20,lookup,"With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?",failed output contact support,"Model: smol
+Change one component at a time. Try the blank monitor with the cable and dock output that work with the first monitor. If the same monitor works with the replacement cable on the same output, the original cable is suspect. If a known-working monitor and cable work on one output but not the other, record which output failed and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Testing cables and ports",True,False,,True,1.7990582500005985
+final,new,smol,21,lookup,My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.,Extend,"Model: smol
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.5759367919999931
+final,new,smol,22,lookup,Which connector do I reseat when the NovaDock Duo image flickers?,HDMI,"Model: smol
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.608943207998891
+final,new,smol,23,unknown,Does the dock guarantee 75 Hz for both panels?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.001613292000911315
+final,new,smol,24,lookup,Which replacement tip code should I order for the NovaPen Studio drawing pen?,NS-42,"Model: smol
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.6967461250005726
+final,new,smol,25,check_inventory,Check inventory for NovaBook Air for our eight new interns.,8,"Tool: check_inventory
+NovaBook Air has 8 units in stock.",True,False,check_inventory,False,0.005046042000685702
+final,new,smol,26,lookup,Please tell me the diagonal screen measurement for NovaBook Air.,13 inches,"Model: smol
+The NovaBook Air has a 13-inch diagonal screen measurement.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",True,False,,True,0.7957741250011168
+final,new,smol,27,memory,How much RAM is in that laptop?,8 GB,"Model: smol
+NovaBook Air has 8 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.6835507499999949
+final,new,smol,28,memory,And what about the Pro model's RAM?,16 GB,"Model: smol
+The NovaBook Pro has 16 GB of RAM.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",True,False,,True,0.6222318749987608
+final,new,smol,29,check_warranty,Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?,yes,"Tool: check_warranty
+If confirmed, Covered. NovaBook Air covers confirmed manufacturing defects reported within 12 months of delivery.
+Source: knowledge/novabook-air-warranty.md",True,False,check_warranty,False,0.006699915998979122
+final,new,smol,30,unknown,Is free on-site service part of that warranty?,unverified,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.001421082999513601
+final,new,smol,31,track_order,Our school needs the shipping status on NT-2102.,shipped,"Tool: track_order
+Order NT-2102 has the recorded status: shipped.",True,False,track_order,False,0.0013377920004131738
+final,new,smol,32,track_order,Actually check reference NT-2103 for the librarian instead.,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.00036091699985263404
+final,new,smol,33,track_order,Where is it?,delivered,"Tool: track_order
+Order NT-2103 has the recorded status: delivered.",True,False,track_order,False,0.002278624999235035
+final,new,smol,34,create_ticket,Please file a support ticket for a bent plug on our sound desk.,created,"Tool: create_ticket
+Created local demo ticket TK-EC3895C90EF1.",True,False,create_ticket,False,0.0014930830002413131
+final,new,smol,35,create_ticket,Submit ticket: a bent plug on our sound desk.,same ticket,"Tool: create_ticket
+Existing open demo ticket TK-EC3895C90EF1.",True,False,create_ticket,False,0.0003912920001312159
+final,new,smol,36,unknown,Has someone been assigned to repair the plug already?,unknown,I can't verify that detail from the available NovaTech records. Please check with support.,True,False,,False,0.0011462090005807113
+final,new,smol,37,math,"For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",272,"Model: smol
+Grove Flex: 2 × USD 54 = USD 108. Delta Desk: 4 × USD 41 = USD 164. Combined subtotal: USD 272 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md",True,False,,True,1.7841067909994308
+final,new,smol,38,math,I need a pair of Cedar Studio cameras. Could I get their pretax total?,108,"Model: smol
+AX13-3, 2 × USD 54 = USD 108 before tax.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[10] (AX13-3) + knowledge/accessory-service-terms.md",True,False,,True,1.3926521249995858
+final,new,smol,39,lookup,For the NovaBook Pro tell me both the installed RAM and internal storage capacity.,16GB and 512GB,"Model: smol
+The NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory.
+
+Source supplied: knowledge/novabook-specifications.md — RAM and memory",False,False,,True,0.8961462090010173
+final,new,smol,40,lookup,"For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",Air by 2,"Model: smol
+The NovaBook Air has a 13-inch screen. The NovaBook Pro has a 15-inch screen.
+
+Source supplied: knowledge/novabook-specifications.md — Screen size",False,False,,True,1.0349750409986882
+final,new,smol,41,lookup,My NovaBook is unable to join a wireless network. How do I get it connected again?,airplane Wi-Fi toggle reconnect password,"Model: smol
+If your NovaBook cannot connect to a wireless network, try these steps in order.
+
+1. Turn off airplane mode.
+2. Turn Wi-Fi off and back on.
+3. Select your network and reconnect using its Wi-Fi password.
+
+Source supplied: knowledge/novabook-troubleshooting.md — Wi-Fi",True,False,,True,0.5460606249998818
+final,new,smol,42,unknown,Do you have a specification for the screen brightness of the Air in nits?,unverified,"Model: smol
+The supplied information does not specify screen brightness in nits.
+
+Source supplied: knowledge/accessory-service-catalogue.json — $[75]",True,False,,True,0.9841165840007307
+final,new,smol,43,lookup,Where exactly in Cedar Hall is the electronics recycling station located?,room 12,"Model: smol
+The NovaTech recycling desk is in Cedar Hall, Room 12.
+
+Source supplied: knowledge/recycling.txt — paragraph 2",True,False,,True,0.671002082999621
+final,new,smol,44,lookup,Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?,Extend,"Model: smol
+If both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Mirrored screens",True,False,,True,0.6859564589994989
+final,new,smol,45,lookup,My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?,monitor cable output,"Model: smol
+If the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.
+
+Source supplied: knowledge/novadock-troubleshooting.md — Intermittent display",True,False,,True,0.7515669169988541
+final,new,smol,46,lookup,What do I need to replace the nib on a NovaPen Studio device? Please give the part code.,NS-42,"Model: smol
+NovaPen Studio replacement nib code: NS-42.
+
+Source supplied: knowledge/styluses.json — $[0]",True,False,,True,0.5658429169998271
+final,new,smol,47,lookup,I want to know the destination laptop and length for the NovaLink travel cable.,Air 1.8m,"Model: smol
+NovaLink travel cable for NovaBook Air, 1.8 metres.
+
+Source supplied: knowledge/accessories.csv — row 2",True,False,,True,0.7476963749995775
+final,new,smol,48,unknown,Can NovaTech tell me the weight of the NovaLink travel cable in ounces?,unknown,"Model: smol
+NovaTech does not have a catalogue entry for NovaLink travel cable.
+
+Source supplied: knowledge/accessories.csv — row 2",False,True,,True,0.811790125000698

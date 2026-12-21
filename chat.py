@@ -7,8 +7,10 @@ from pathlib import Path
 
 from conversation import chat_turn
 import playground
+import document_upload
 import mac_rpc
 import training_control
+import model_activation
 
 # Keep MLX inference and document indexing on one worker.
 worker = ThreadPoolExecutor(max_workers=1)
@@ -25,14 +27,23 @@ class Chat(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
+        if self.path == "/release":
+            return self.send_body((Path(__file__).parent/"final_release.json").read_bytes(), "application/json")
+        if self.path == "/adapters":
+            return self.send_body(json.dumps(model_activation.inventory()).encode(), "application/json")
+        if self.path == "/sample-en.jsonl":
+            sample = Path(__file__).parent/"training/sample-en.jsonl"
+            return self.send_body(sample.read_bytes(), "application/x-ndjson")
         if self.path == "/health":
             try:
                 state = mac_rpc.call("ready") if mac_rpc.REMOTE else "ready"
             except OSError:
                 return self.send_error(503)
             return self.send_body(state.encode(), "text/plain")
-        if self.path in ("/training-status", "/benchmark", "/clean-scores"):
-            if self.path == "/training-status":
+        if self.path in ("/training-status", "/benchmark", "/clean-scores", "/datasets"):
+            if self.path == "/datasets":
+                result = training_control.datasets()
+            elif self.path == "/training-status":
                 result = training_control.status()
             else:
                 filename = "clean-v2/scores.json" if self.path == "/clean-scores" else "benchmark.json"
@@ -45,15 +56,35 @@ class Chat(BaseHTTPRequestHandler):
 
     def do_POST(self):
         port = self.server.server_port
-        if self.path not in ("/chat", "/run", "/train") or self.headers.get("Origin") not in (
+        if self.path not in ("/chat", "/run", "/train", "/upload", "/dataset", "/activate") or self.headers.get("Origin") not in (
             f"http://127.0.0.1:{port}", f"http://localhost:{port}"
         ) or self.headers.get_content_type() != "application/json":
             return self.send_error(403)
         try:
             size = int(self.headers.get("Content-Length", 0))
-            if not 0 < size <= 16384:
+            if not 0 < size <= (document_upload.REQUEST_LIMIT if self.path in ("/upload","/dataset") else (49152 if self.path == "/run" else 16384)):
                 raise ValueError
             payload = json.loads(self.rfile.read(size))
+            if self.path == "/activate":
+                try:
+                    result = worker.submit(model_activation.activate,payload).result()
+                except RuntimeError:
+                    return self.send_error(409)
+                except OSError:
+                    return self.send_error(503)
+                return self.send_body(json.dumps(result).encode(),"application/json")
+            if self.path == "/dataset":
+                try:
+                    result = training_control.upload_dataset(payload)
+                except OSError:
+                    return self.send_error(503)
+                return self.send_body(json.dumps(result).encode(), "application/json", 400 if "error" in result else 200)
+            if self.path == "/upload":
+                try:
+                    result = worker.submit(document_upload.upload, payload).result()
+                except Exception:
+                    return self.send_body(b'{"error":"Indexing failed. Check Ollama and try again."}', "application/json", 503)
+                return self.send_body(json.dumps(result).encode(), "application/json", 400 if "error" in result else 200)
             if self.path == "/train":
                 try:
                     job = training_control.start(payload)

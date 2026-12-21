@@ -1,0 +1,26 @@
+{
+  "qwen": {
+    "stage": "final",
+    "adapter": "new",
+    "model": "qwen",
+    "group": "all",
+    "count": 48,
+    "correct": 46,
+    "unsupported": 0,
+    "avg_seconds": 0.515,
+    "id": "qwen-dashboard-85e29dbe145d",
+    "sha256": "85e29dbe145d4e42f1c0e960d5c0ccfc051f2205f1a42a0619ce51aebb91a299"
+  },
+  "smol": {
+    "stage": "final",
+    "adapter": "old",
+    "model": "smol",
+    "group": "all",
+    "count": 48,
+    "correct": 46,
+    "unsupported": 1,
+    "avg_seconds": 0.699,
+    "id": "default",
+    "sha256": "06ec6a7f6206df99b2c830e4e3ed46351c17382fa35a2f4937fe53a4ca4bf5ef"
+  }
+}

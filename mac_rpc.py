@@ -16,6 +16,10 @@ def call(action, *args):
         with urlopen(request, timeout=180) as response:
             return json.load(response)
     except HTTPError as exc:
+        if exc.code == 507:
+            raise MemoryError from exc
+        if exc.code == 400:
+            raise ValueError from exc
         if exc.code == 409:
             raise RuntimeError("Training already running") from exc
         raise
@@ -25,8 +29,17 @@ def dispatch(action, args):
     import ask_novatech as app
     import playground
     import training_control
+    if action in ("/adapters","/activate"):
+        import model_activation
+        return model_activation.inventory() if action == "/adapters" else model_activation.activate(*args)
+    if action == "/resources":
+        from routing import resources
+        return resources()
     if action == "/ready":
         return "ready"
+    if action == "/upload":
+        from document_upload import upload
+        return upload(*args)
     if action == "/search":
         products = json.loads((app.ROOT/"products.json").read_text())
         return app.rank_documents(args[0], products, app.ROOT/"return-policy.md")[:5]
@@ -40,6 +53,10 @@ def dispatch(action, args):
         return app.tuned_answer(*args)
     if action == "/fallback":
         return app.generate_answer(*args)
+    if action == "/datasets":
+        return training_control.datasets()
+    if action == "/dataset":
+        return training_control.upload_dataset(*args)
     if action == "/status":
         return training_control.status()
     if action == "/train":
@@ -53,12 +70,17 @@ class Worker(BaseHTTPRequestHandler):
             return self.send_error(403)
         try:
             size = int(self.headers.get("Content-Length",0))
-            if not 0 < size <= 1000000:
+            if not 0 < size <= (2800000 if self.path in ("/upload","/dataset") else 1000000):
                 raise ValueError
             result = dispatch(self.path,json.loads(self.rfile.read(size)))
             body = json.dumps(result).encode()
-        except RuntimeError:
-            return self.send_error(409 if self.path=="/train" else 503)
+        except ValueError:
+            return self.send_error(400)
+        except (MemoryError, RuntimeError) as exc:
+            from routing import memory_failure
+            if memory_failure(exc):
+                return self.send_error(507)
+            return self.send_error(409 if self.path in ("/train","/activate") else 503)
         except Exception:
             import traceback
             traceback.print_exc()

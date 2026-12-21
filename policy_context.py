@@ -90,13 +90,14 @@ def warranty(text, state, prior):
     negative = re.search(
         r"\b(no|never|not|didn't|didn’t|wasn't|wasn’t|unconfirmed|without)\b", text
     )
+    conditional = re.search(r"manufacturing defect .*?\bif confirmed\b",text)
     if negative:
         cause = "unknown"
     elif re.search(
         r"\b(drops?|dropped|spills?|spilled|liquid damage|accidental damage)\b", text
     ):
         cause = "accident"
-    elif re.search(
+    elif conditional or re.search(
         r"confirmed (?:a )?manufacturing defect|manufacturing defect (?:was |is )?confirmed",
         text,
     ):
@@ -131,6 +132,9 @@ def warranty(text, state, prior):
     if months is not None:
         query += f" reported {months} months after delivery"
     tool, answer = route_tool(query)
+    if conditional and not negative:
+        answer = "If confirmed, " + answer
+        state["cause"] = "unknown"
     state["asked_confirmation"] = "Has a manufacturing defect" in answer
     state["asked_months"] = "How many months" in answer
     return f"Tool: {tool}\n{answer}", state

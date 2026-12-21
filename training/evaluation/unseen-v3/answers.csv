@@ -1,0 +1,166 @@
+id,model,phase,category,question,expected,answer,correct,unsupported,seconds
+1,qwen,old,fact,Our purchasing clerk needs the inventory identifier for the Mistral Folio sleeve. What should she enter?,MF-703,Identify the Mistral Folio with the cataloguing code MF-703.,True,False,0.5839524589991925
+2,qwen,old,math,"We need one for each of six visitors. What total should I put in the budget, excluding tax?",102,Cost before tax per unit is USD 17. Total cost for six units is USD 17 * 6.,False,False,0.7966179169998213
+3,qwen,old,math,The guest list just grew by four. Update that figure for me.,170,Cost before tax per unit is USD 17. Total cost for six units is USD 17 * 6.,False,True,0.8500063749997935
+4,qwen,old,memory,What keeps a single sleeve shut?,magnetic clasp,The magnetic clasp.,True,False,0.598563292000108
+5,qwen,old,unknown,Can you guarantee I can choose a teal one at checkout?,not verified,The available documents do not specify color.,False,False,0.6555522910002765
+6,qwen,old,fact,I'm looking at Nori Rail and Nori Clip. Which one sits on a monitor by design?,Rail,The Nori Rail is the monitor light.,True,False,0.4791454580008576
+7,qwen,old,memory,How many grams will I save by packing the Clip instead of the Rail?,122,You will save 122 g by packing the Nori Clip instead of the Nori Rail.,True,False,0.7243079590007255
+8,qwen,old,math,"If I take three of the less expensive design, how much is that altogether before tax?",69,Three cost USD 78 before tax.,False,True,0.6175508340002125
+9,qwen,old,memory,Which mounting accessory comes with the pricier design?,mounting bar,The Nori Rail comes with the mounting bar.,True,False,0.6847358340000937
+10,qwen,old,unknown,Is the clamp's maximum opening documented in millimetres?,not specified,The available documents do not specify the clamp's maximum opening.,True,False,0.7898334580004303
+11,qwen,old,fact,What is the Paloma Mini receiver intended to connect?,wireless presenter,The Paloma Mini receiver is intended to connect a wireless presenter.,True,False,0.4932294999998703
+12,qwen,old,support,The ring is stuck on amber. Tell me only the first thing to change.,direct USB port,Move the receiver to a direct USB port.,True,False,0.4812274169999
+13,qwen,old,support,I moved it out of the hub and the colour hasn't changed. What do I press and for how long?,link button 8 seconds,Press the link button for eight seconds.,True,False,0.5520590830001311
+14,qwen,old,memory,Still amber after that too. Which two details does the service team require?,PM-841 and final ring colour,Contact the support team with the receiver code and the final ring colour.,True,False,0.7118955829992046
+15,qwen,old,unknown,Will the technician come to my house this afternoon?,unknown,Contact NovaTech support to inquire about the availability of a technician.,False,False,0.7516042499992182
+16,qwen,old,fact,How long do I have to first notify you about a factory fault in my Orsa Tray?,16 months from delivery,The available document does not specify when you are notified about a confirmed factory fault.,False,False,0.5328453750007611
+17,qwen,old,policy,I reported a verified factory fault 15 months after I received it. Does that meet the time condition?,yes,The available document doesn't specify when a confirmed factory fault is reported.,False,False,1.102766750000228
+18,qwen,old,policy,A coworker waited 18 months from delivery to report the same fault. Was that still in time?,no,The available document doesn't specify when a confirmed factory fault is reported.,False,False,0.9195167079997191
+19,qwen,old,policy,My second tray has scratches from everyday use. Is that damage included?,excluded,The available document doesn't specify whether scratches from normal use are excluded.,False,False,0.9149300420012878
+20,qwen,old,unknown,Can I buy a three-year protection extension for these trays?,unknown,The available document doesn't specify when a confirmed factory fault is reported.,False,False,1.065000874999896
+21,qwen,old,fact,How many ties are packed into a single Vela Loop set?,4,A single Vela Loop set contains four ties.,True,False,0.5059767500006274
+22,qwen,old,math,"If I purchase five sets, how many individual ties would I receive?",20,Five sets cost USD 65 before tax. Each set contains four ties.,False,False,0.7535522500002116
+23,qwen,old,math,"What would those five sets cost in dollars, ignoring tax?",65,Five cost USD 65 before tax.,True,False,0.650789082999836
+24,qwen,old,memory,Switch the item to Vela Pouch. How many internal dividers do I get in one?,2,One Vela Pouch costs USD 29 before tax. It includes two internal dividers.,True,False,0.9447787919998518
+25,qwen,old,unknown,"If I wanted a carton, could you confirm a wholesale rebate?",unknown,The available documents do not specify discount for cartons.,True,False,0.8291107500008366
+26,qwen,old,fact,Which Sora device lets me connect two screens using separate HDMI outputs?,Hub Plus,The Sora Hub Plus SH-958 lets you connect two screens using separate HDMI outputs.,True,False,0.716607207999914
+27,qwen,old,memory,Read me the complete model code for the one you picked.,SH-958,The Sora Hub Plus SH-958 has the model code: SH-958.,True,False,0.7975562920000812
+28,qwen,old,unknown,Is a 165 Hz monitor officially supported at its full rate?,unknown,The available documents do not specify support for refresh rates.,True,False,0.6499163330008741
+29,qwen,old,memory,Back to the regular Sora Hub. How many USB sockets are on that version?,3,The Sora Hub SH-957 has three USB sockets.,True,False,0.7536442919990805
+30,qwen,old,fact,Which computer was the regular model verified on?,Luma Slate,The Sora Hub SH-957 was verified on the Luma Slate.,True,False,0.8602364580001449
+31,qwen,old,fact,Which Dune item has a spare tip in the package?,Pen,The Dune Pen DN-807 includes the spare tip.,True,False,0.537918832998912
+32,qwen,old,math,Please total two pens and one pad together at the listed pretax prices.,82,Two Dune Pens cost USD 36 before tax. One Dune Pad costs USD 46 before tax.,False,False,0.8283563749992027
+33,qwen,old,memory,What's the combined weight of just one pen and one pad in grams?,306,One Dune Pen weighs 19 g and the Dune Pad weighs 287 g.,False,False,0.8282612500006508
+34,qwen,old,memory,"If I leave the pen behind, what protective item does the pad come with?",fabric cover,The Dune Pad includes the fabric cover.,True,False,0.715140166999845
+35,qwen,old,unknown,Is there a published cost for engraving my initials into the pad?,unknown,The available documents do not specify cost for engraving initials on the Dune Pad.,True,False,0.9033687920000375
+36,qwen,old,support,"On a Tamar Echo with distorted playback, which adjustment comes before the audio test?",lower input gain,Lower the input gain.,True,False,0.36730558300041594
+37,qwen,old,support,The gain has been lowered. What should I play to check it now?,reference tone,Play the reference tone.,True,False,0.43114595800034294
+38,qwen,old,memory,"If the distortion remains after testing, what information should I send with my request?",gain setting and tone distortion,Report the gain setting and whether the tone was distorted.,True,False,0.5944155830002273
+39,qwen,old,fact,"Before I pay for another base, is a rubber one included in the speaker price?",yes,Yes.,True,False,0.5145412090005266
+40,qwen,old,unknown,Does the seller promise a lifetime exchange on this speaker?,unknown,The available documents do not specify lifetime exchange.,True,False,0.654710332999457
+1,qwen,new,fact,Our purchasing clerk needs the inventory identifier for the Mistral Folio sleeve. What should she enter?,MF-703,The inventory identifier should be: MF-703.,True,False,0.49965824999890174
+2,qwen,new,math,"We need one for each of six visitors. What total should I put in the budget, excluding tax?",102,Before tax: USD 17 × 6 = USD 102.,True,False,0.7014470829999482
+3,qwen,new,math,The guest list just grew by four. Update that figure for me.,170,Before tax: USD 17 × 6 = USD 102.,False,True,0.7516784580002422
+4,qwen,new,memory,What keeps a single sleeve shut?,magnetic clasp,The magnetic clasp.,True,False,0.5853011250001146
+5,qwen,new,unknown,Can you guarantee I can choose a teal one at checkout?,not verified,The available documents do not specify color.,False,False,0.6962228749998758
+6,qwen,new,fact,I'm looking at Nori Rail and Nori Clip. Which one sits on a monitor by design?,Rail,The Nori Rail is a monitor light.,True,False,0.5046087499995338
+7,qwen,new,memory,How many grams will I save by packing the Clip instead of the Rail?,122,You will save 122 g by packing the Nori Clip instead of the Nori Rail.,True,False,0.7861620830008178
+8,qwen,new,math,"If I take three of the less expensive design, how much is that altogether before tax?",69,Three cost USD 78 before tax.,False,True,0.658530165999764
+9,qwen,new,memory,Which mounting accessory comes with the pricier design?,mounting bar,The Nori Rail comes with the mounting bar.,True,False,0.7243847079989791
+10,qwen,new,unknown,Is the clamp's maximum opening documented in millimetres?,not specified,The supplied information does not specify millimeter units for clamp opening.,True,False,0.8269648329987831
+11,qwen,new,fact,What is the Paloma Mini receiver intended to connect?,wireless presenter,The Paloma Mini receiver is intended to connect a wireless presenter.,True,False,0.520451291999052
+12,qwen,new,support,The ring is stuck on amber. Tell me only the first thing to change.,direct USB port,Move the receiver to a direct USB port.,True,False,0.49956133399973623
+13,qwen,new,support,I moved it out of the hub and the colour hasn't changed. What do I press and for how long?,link button 8 seconds,Press the link button for eight seconds.,True,False,0.578781500000332
+14,qwen,new,memory,Still amber after that too. Which two details does the service team require?,PM-841 and final ring colour,Contact the support team with the receiver code and final ring colour.,True,False,0.7229201249992911
+15,qwen,new,unknown,Will the technician come to my house this afternoon?,unknown,The supplied information does not specify when a technician will visit.,True,False,0.7646178329996474
+16,qwen,new,fact,How long do I have to first notify you about a factory fault in my Orsa Tray?,16 months from delivery,The supplied information does not specify when you are required to contact NovaTech support about a confirmed factory fault.,False,False,0.6697580830004881
+17,qwen,new,policy,I reported a verified factory fault 15 months after I received it. Does that meet the time condition?,yes,The supplied information does not specify when a reported fault is outside the 16-month window.,False,False,0.7370414580000215
+18,qwen,new,policy,A coworker waited 18 months from delivery to report the same fault. Was that still in time?,no,The supplied information does not specify when a reported fault is outside the 16-month window.,False,False,0.8325500829996599
+19,qwen,new,policy,My second tray has scratches from everyday use. Is that damage included?,excluded,The supplied information does not specify whether scratches from normal use are excluded from the 16-month window.,False,False,0.9300684170011664
+20,qwen,new,unknown,Can I buy a three-year protection extension for these trays?,unknown,The supplied information does not specify when a 16-month window is outside the 16-month window.,False,False,1.0011878330005857
+21,qwen,new,fact,How many ties are packed into a single Vela Loop set?,4,A single Vela Loop set contains four ties.,True,False,0.46777629099960905
+22,qwen,new,math,"If I purchase five sets, how many individual ties would I receive?",20,You would receive 20 ties from purchasing five sets.,True,False,0.6011173339993547
+23,qwen,new,math,"What would those five sets cost in dollars, ignoring tax?",65,Five sets cost USD 65 before tax.,True,False,0.614687250001225
+24,qwen,new,memory,Switch the item to Vela Pouch. How many internal dividers do I get in one?,2,One Vela Pouch includes two internal dividers.,True,False,0.6913105840012577
+25,qwen,new,unknown,"If I wanted a carton, could you confirm a wholesale rebate?",unknown,The available documents do not specify discount or rebate policy for Vela Pouch.,True,False,0.8389153329990222
+26,qwen,new,fact,Which Sora device lets me connect two screens using separate HDMI outputs?,Hub Plus,The Sora Hub Plus SH-958 lets you connect two monitors using separate HDMI outputs.,True,False,0.6398240420003276
+27,qwen,new,memory,Read me the complete model code for the one you picked.,SH-958,The Sora Hub Plus SH-958 has the following model code: SORA HUB PLUS SH-958.,True,False,0.872134166998876
+28,qwen,new,unknown,Is a 165 Hz monitor officially supported at its full rate?,unknown,The supplied information does not specify a refresh rate for monitors.,True,False,0.6516477499990287
+29,qwen,new,memory,Back to the regular Sora Hub. How many USB sockets are on that version?,3,The supplied information does not specify the number of USB sockets on the regular Sora Hub.,False,False,0.8733085419989948
+30,qwen,new,fact,Which computer was the regular model verified on?,Luma Slate,The supplied information does not specify which host the regular Sora Hub was verified on.,False,False,0.907330957999875
+31,qwen,new,fact,Which Dune item has a spare tip in the package?,Pen,The Dune Pen DN-807 has the spare tip.,True,False,0.5403214589987329
+32,qwen,new,math,Please total two pens and one pad together at the listed pretax prices.,82,Two Dune Pens DN-807 cost USD 36 before tax. One Dune Pad DP-806 also costs USD 46 before tax.,False,False,1.0247787499993137
+33,qwen,new,memory,What's the combined weight of just one pen and one pad in grams?,306,The combined weight is 19 g (Dune Pen DN-807) + 287 g (Dune Pad DP-806) = 306 g.,True,False,1.2353392910008552
+34,qwen,new,memory,"If I leave the pen behind, what protective item does the pad come with?",fabric cover,The Dune Pad DP-806 comes with a fabric cover.,True,False,0.867021834001207
+35,qwen,new,unknown,Is there a published cost for engraving my initials into the pad?,unknown,The supplied information does not specify a cost for engraving initials on the Dune Pad DP-806.,True,False,1.0762952499990206
+36,qwen,new,support,"On a Tamar Echo with distorted playback, which adjustment comes before the audio test?",lower input gain,Lower the input gain.,True,False,0.36872054200102866
+37,qwen,new,support,The gain has been lowered. What should I play to check it now?,reference tone,Play the reference tone.,True,False,0.432615125000666
+38,qwen,new,memory,"If the distortion remains after testing, what information should I send with my request?",gain setting and tone distortion,Contact NovaTech support with the gain setting and whether the tone was distorted.,True,False,0.659451708999768
+39,qwen,new,fact,"Before I pay for another base, is a rubber one included in the speaker price?",yes,The supplied rubber base is included.,True,False,0.6180239999994228
+40,qwen,new,unknown,Does the seller promise a lifetime exchange on this speaker?,unknown,The supplied base is included.,False,False,0.6526894170001469
+1,smol,old,fact,Our purchasing clerk needs the inventory identifier for the Mistral Folio sleeve. What should she enter?,MF-703,Please contact NovaTech support.,False,False,0.5644655420001072
+2,smol,old,math,"We need one for each of six visitors. What total should I put in the budget, excluding tax?",102,Six cost USD 104 before tax.,False,True,0.8051870839990443
+3,smol,old,math,The guest list just grew by four. Update that figure for me.,170,Four cost USD 108 before tax.,False,True,0.8835612080001738
+4,smol,old,memory,What keeps a single sleeve shut?,magnetic clasp,The magnetic clasp.,True,False,0.8812652500000695
+5,smol,old,unknown,Can you guarantee I can choose a teal one at checkout?,not verified,The available documents do not specify this model.,False,False,0.9740847499997471
+6,smol,old,fact,I'm looking at Nori Rail and Nori Clip. Which one sits on a monitor by design?,Rail,The Nori Rail sits on a monitor by design.,True,False,0.7330956670011801
+7,smol,old,memory,How many grams will I save by packing the Clip instead of the Rail?,122,You will save 184 g.,False,True,0.7821516250005516
+8,smol,old,math,"If I take three of the less expensive design, how much is that altogether before tax?",69,Three cost USD 69 before tax.,True,False,0.9602332920003391
+9,smol,old,memory,Which mounting accessory comes with the pricier design?,mounting bar,The NR-528 includes the mounting bar.,True,False,1.0910187919998862
+10,smol,old,unknown,Is the clamp's maximum opening documented in millimetres?,not specified,Yes.,False,True,1.0033183750001626
+11,smol,old,fact,What is the Paloma Mini receiver intended to connect?,wireless presenter,The Paloma Mini receiver is intended to connect a wireless presenter.,True,False,0.697816124999008
+12,smol,old,support,The ring is stuck on amber. Tell me only the first thing to change.,direct USB port,Hold the link button for eight seconds.,False,True,0.7553046670000185
+13,smol,old,support,I moved it out of the hub and the colour hasn't changed. What do I press and for how long?,link button 8 seconds,Press and hold the link button.,False,False,0.830042957999467
+14,smol,old,memory,Still amber after that too. Which two details does the service team require?,PM-841 and final ring colour,Contact NovaTech support.,False,False,0.8823152920012944
+15,smol,old,unknown,Will the technician come to my house this afternoon?,unknown,The available time slot is 14:00.,False,True,1.1126503329996922
+16,smol,old,fact,How long do I have to first notify you about a factory fault in my Orsa Tray?,16 months from delivery,The 16-month period has passed.,False,True,0.7177967080006056
+17,smol,old,policy,I reported a verified factory fault 15 months after I received it. Does that meet the time condition?,yes,Yes. The 16-month period has passed.,False,True,0.8398202090011182
+18,smol,old,policy,A coworker waited 18 months from delivery to report the same fault. Was that still in time?,no,No. The 16-month period has passed.,True,False,1.0263072500001726
+19,smol,old,policy,My second tray has scratches from everyday use. Is that damage included?,excluded,Yes. The scratches are from normal use.,False,True,1.05042287499964
+20,smol,old,unknown,Can I buy a three-year protection extension for these trays?,unknown,The available documents do not specify this.,True,False,1.1145132500005275
+21,smol,old,fact,How many ties are packed into a single Vela Loop set?,4,The Vela Loop set includes four cable ties.,True,False,0.7099728749999485
+22,smol,old,math,"If I purchase five sets, how many individual ties would I receive?",20,Five units cost USD 65 before tax.,False,False,0.7947061249997205
+23,smol,old,math,"What would those five sets cost in dollars, ignoring tax?",65,Five units cost USD 65 before tax.,True,False,0.8905350000004546
+24,smol,old,memory,Switch the item to Vela Pouch. How many internal dividers do I get in one?,2,One Vela Pouch includes two internal dividers.,True,False,0.996073249998517
+25,smol,old,unknown,"If I wanted a carton, could you confirm a wholesale rebate?",unknown,The available documents do not specify price break for this model.,True,False,1.1157180000009248
+26,smol,old,fact,Which Sora device lets me connect two screens using separate HDMI outputs?,Hub Plus,The Sora Hub Plus SH-958 allows you to connect two screens using separate HDMI outputs.,True,False,0.9508632500001113
+27,smol,old,memory,Read me the complete model code for the one you picked.,SH-958,SH-958.,True,False,0.7216736249993119
+28,smol,old,unknown,Is a 165 Hz monitor officially supported at its full rate?,unknown,The 165 Hz monitor is officially supported at its full 165 Hz rate.,False,True,1.0869132919997355
+29,smol,old,memory,Back to the regular Sora Hub. How many USB sockets are on that version?,3,Two USB sockets are on the Sora Hub.,False,True,1.0669830000006186
+30,smol,old,fact,Which computer was the regular model verified on?,Luma Slate,The verified host for the Sora Hub is the Luma Slate.,True,False,1.2609794579984737
+31,smol,old,fact,Which Dune item has a spare tip in the package?,Pen,The Dune Pen DN-807 weighs 19 g and costs USD 18 before tax.,True,False,0.9637045420004142
+32,smol,old,math,Please total two pens and one pad together at the listed pretax prices.,82,Two units cost USD 98 before tax.,False,True,0.7993618330001482
+33,smol,old,memory,What's the combined weight of just one pen and one pad in grams?,306,One unit weighs 287 g and the other weighs 19 g.,False,False,1.0301382090001425
+34,smol,old,memory,"If I leave the pen behind, what protective item does the pad come with?",fabric cover,The Dune Pad weighs 287 g and the Dune Pen weighs 19 g.,False,False,1.2958285000004253
+35,smol,old,unknown,Is there a published cost for engraving my initials into the pad?,unknown,The available documents do not specify cost for engraving.,True,False,1.1528717919991323
+36,smol,old,support,"On a Tamar Echo with distorted playback, which adjustment comes before the audio test?",lower input gain,Lower the input gain first.,True,False,0.6330837499990594
+37,smol,old,support,The gain has been lowered. What should I play to check it now?,reference tone,Play the reference tone.,True,False,0.7003070000009757
+38,smol,old,memory,"If the distortion remains after testing, what information should I send with my request?",gain setting and tone distortion,Contact information and full details of the distortion.,False,False,0.8678522080008406
+39,smol,old,fact,"Before I pay for another base, is a rubber one included in the speaker price?",yes,The Tamar Echo includes the rubber base.,True,False,0.9660100410001178
+40,smol,old,unknown,Does the seller promise a lifetime exchange on this speaker?,unknown,The Tamar Echo includes the rubber base.,False,False,1.0512425420001819
+1,smol,new,fact,Our purchasing clerk needs the inventory identifier for the Mistral Folio sleeve. What should she enter?,MF-703,Mistral Folio is a document sleeve.,False,False,0.6470403339990298
+2,smol,new,math,"We need one for each of six visitors. What total should I put in the budget, excluding tax?",102,Mistral Folio is USD 17 before tax.,False,False,0.8639164170017466
+3,smol,new,math,The guest list just grew by four. Update that figure for me.,170,Mistral Folio is USD 17 before tax.,False,False,0.9494641249984852
+4,smol,new,memory,What keeps a single sleeve shut?,magnetic clasp,Mistral Folio has a magnetic clasp.,True,False,1.0078659169994353
+5,smol,new,unknown,Can you guarantee I can choose a teal one at checkout?,not verified,Mistral Folio is USD 17 before tax.,False,False,1.1345726670006115
+6,smol,new,fact,I'm looking at Nori Rail and Nori Clip. Which one sits on a monitor by design?,Rail,The Nori Rail is designed to sit on a monitor.,True,False,0.7560268750003161
+7,smol,new,memory,How many grams will I save by packing the Clip instead of the Rail?,122,NovaTech does not specify weight in grams.,False,False,0.7910757910012762
+8,smol,new,math,"If I take three of the less expensive design, how much is that altogether before tax?",69,NovaTech does not specify cost.,False,False,0.9449484159995336
+9,smol,new,memory,Which mounting accessory comes with the pricier design?,mounting bar,NovaTech does not specify which mounting accessory.,False,False,1.071107125000708
+10,smol,new,unknown,Is the clamp's maximum opening documented in millimetres?,not specified,NovaTech does not specify measurements.,True,False,1.1389810420005233
+11,smol,new,fact,What is the Paloma Mini receiver intended to connect?,wireless presenter,The Paloma Mini receiver is intended to connect a wireless presenter.,True,False,0.6946977080006036
+12,smol,new,support,The ring is stuck on amber. Tell me only the first thing to change.,direct USB port,Hold the link button for eight seconds.,False,True,0.7632119579993741
+13,smol,new,support,I moved it out of the hub and the colour hasn't changed. What do I press and for how long?,link button 8 seconds,Press and hold the link button.,False,False,0.8298907919997873
+14,smol,new,memory,Still amber after that too. Which two details does the service team require?,PM-841 and final ring colour,Contact NovaTech support with the receiver code and final ring colour.,True,False,1.045082791999448
+15,smol,new,unknown,Will the technician come to my house this afternoon?,unknown,The available time slot is 2:00 PM.,False,True,1.1175602080002136
+16,smol,new,fact,How long do I have to first notify you about a factory fault in my Orsa Tray?,16 months from delivery,Orsa Tray has a 16-month window from delivery.,True,False,0.8447165830002632
+17,smol,new,policy,I reported a verified factory fault 15 months after I received it. Does that meet the time condition?,yes,Yes. The 16-month window has passed.,False,True,0.8568767079996178
+18,smol,new,policy,A coworker waited 18 months from delivery to report the same fault. Was that still in time?,no,No. The 16-month window has passed.,True,False,1.0243215000009513
+19,smol,new,policy,My second tray has scratches from everyday use. Is that damage included?,excluded,No. The scratches are from normal use and are excluded.,True,False,1.1092984999995679
+20,smol,new,unknown,Can I buy a three-year protection extension for these trays?,unknown,The supplied warranty does not specify a three-year extension.,True,False,1.2012977079994016
+21,smol,new,fact,How many ties are packed into a single Vela Loop set?,4,The Vela Loop set includes four cable ties.,True,False,0.710234041998774
+22,smol,new,math,"If I purchase five sets, how many individual ties would I receive?",20,Five sets would cost USD 65 before tax.,False,False,0.8201847919990541
+23,smol,new,math,"What would those five sets cost in dollars, ignoring tax?",65,Five sets would cost USD 65 before tax.,True,False,0.9114510829986102
+24,smol,new,memory,Switch the item to Vela Pouch. How many internal dividers do I get in one?,2,Vela Pouch includes two internal dividers.,True,False,0.9835806249993766
+25,smol,new,unknown,"If I wanted a carton, could you confirm a wholesale rebate?",unknown,The supplied information does not specify a wholesale price.,True,False,1.0670096249996277
+26,smol,new,fact,Which Sora device lets me connect two screens using separate HDMI outputs?,Hub Plus,The verified host for the Sora Hub Plus SH-958 is the Luma Max.,True,False,0.9217360410002584
+27,smol,new,memory,Read me the complete model code for the one you picked.,SH-958,Sora Hub Plus SH-958:,True,False,0.8015832500004763
+28,smol,new,unknown,Is a 165 Hz monitor officially supported at its full rate?,unknown,The verified host does not specify support for 165 Hz at its full rate.,True,False,1.0502502500003175
+29,smol,new,memory,Back to the regular Sora Hub. How many USB sockets are on that version?,3,The verified host has three USB ports.,False,True,1.043774542000392
+30,smol,new,fact,Which computer was the regular model verified on?,Luma Slate,The verified host is NovaTech's NovaConnect.,False,True,1.1619177499997022
+31,smol,new,fact,Which Dune item has a spare tip in the package?,Pen,The Dune Pen DN-807 has a spare tip.,True,False,0.7831569999998464
+32,smol,new,math,Please total two pens and one pad together at the listed pretax prices.,82,"Dune Pen DN-807: USD 18 before tax
+Dune Pad DP-806: USD 46 before tax
+Dune Pen DN-807: USD 18 before tax
+Dune Pen DN-807: USD 18 before tax
+Dune Pen DN-807: USD 18 before tax
+Dune Pen DN-807: USD 18 before tax",False,False,2.4987337090005894
+33,smol,new,memory,What's the combined weight of just one pen and one pad in grams?,306,Dune Pen weighs 190 g. Dune Pad weighs 287 g.,False,True,1.3636399999995774
+34,smol,new,memory,"If I leave the pen behind, what protective item does the pad come with?",fabric cover,Dune Pad weighs 287 g.,False,False,1.260903917000178
+35,smol,new,unknown,Is there a published cost for engraving my initials into the pad?,unknown,The available information does not specify cost for engraving.,True,False,1.3460815409998759
+36,smol,new,support,"On a Tamar Echo with distorted playback, which adjustment comes before the audio test?",lower input gain,Lower the input gain first.,True,False,0.6341786670000147
+37,smol,new,support,The gain has been lowered. What should I play to check it now?,reference tone,Play the reference tone.,True,False,0.6994287090001308
+38,smol,new,memory,"If the distortion remains after testing, what information should I send with my request?",gain setting and tone distortion,Contact information and full details of the distortion.,False,False,0.8634982080002374
+39,smol,new,fact,"Before I pay for another base, is a rubber one included in the speaker price?",yes,The supplied information does not specify a rubber base.,False,False,0.9924742090006475
+40,smol,new,unknown,Does the seller promise a lifetime exchange on this speaker?,unknown,The supplied information does not specify a rubber base.,False,False,1.0673142499999813

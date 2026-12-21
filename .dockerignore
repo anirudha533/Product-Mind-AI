@@ -18,3 +18,13 @@
 !training/evaluation/benchmark.json
 !policy_context.py
 !training/evaluation/clean-v2/scores.json
+
+!document_upload.py
+knowledge/uploads/**
+!training/sample-en.jsonl
+!model_activation.py
+!routing.py
+!product_retrieval.py
+!grounded.py
+!long_context.py
+!final_release.json

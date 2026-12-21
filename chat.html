@@ -65,7 +65,7 @@ form.onsubmit=async e=>{
  item.textContent=answer.slice(route?.[0].length||0).replace('Source supplied:', 'Source:')
  const label=document.createElement('small')
  const name=route?.[2]
- label.textContent='NovaTech  ·  '+({smol:'SmolLM2',qwen:'Qwen',ollama:'Ollama'}[name]||name?.replaceAll('_',' ')||'Help desk')
+ label.textContent='NovaTech  ·  '+({smol:'SmolLM2',qwen:'Qwen',ollama:'Ollama',reference:'Help desk'}[name]||name?.replaceAll('_',' ')||'Help desk')
  item.prepend(label)
  }catch{item.textContent='We couldn’t get an answer. Check the local server and Ollama, then try again.';box.value=question}
  busy(false);box.focus();item.scrollIntoView({block:'end'})

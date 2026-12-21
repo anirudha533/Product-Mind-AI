@@ -1,0 +1,55 @@
+search_products|Please find Quartz Flex in your catalogue for the purchasing department. What SKU belongs on the requisition?|AX26-4
+math|Send me a quote for eight of those excluding sales tax.|576
+math|We only have five workstations now. Revise the subtotal to five units.|360
+memory|Which extra is bundled with that trackball?|cable pouch
+unknown|Is it certified to work on Ubuntu 24.04?|unknown
+math|For an alternative, price 3 Quartz Go trackballs before tax.|162
+
+compare_products|Compare the mass and price of Quartz Go versus Quartz Flex for our field staff.|54 and 200g vs 72 and 240g
+memory|Of these two which one is the lighter option for commuting?|Go
+math|What is the difference in price between those two per device?|18
+math|Quote four of the cheaper one for a separate team.|216
+lookup|Which item does code AX27-3 refer to in your range?|Reed Studio
+math|Give our warehouse a quote for a dozen of those readers.|984
+
+check_inventory|Tell me the number of NovaDock Duo devices in stock for a new branch.|3
+check_inventory|Do you have NovaWatch Fit in stock for twelve trainees?|12
+compare_products|Compare NovaBook Air and NovaBook Pro on memory and screen size for my budget sheet.|8/13 and 16/15
+lookup|For NovaBook Air alone, what capacity does its internal SSD have?|256 GB
+memory|What is the corresponding SSD capacity on the Pro?|512 GB
+unknown|Is there a published battery runtime in hours for the Pro laptop?|unknown
+
+track_order|Purchasing wants the recorded status for order NT-2101 please.|processing
+track_order|Please switch the lookup to our other reference NT-2104.|cancelled
+track_order|What is its status?|cancelled
+create_ticket|Please create a support ticket for a torn keyboard carton at reception.|created
+create_ticket|Open a ticket for a torn keyboard carton at reception.|same ticket
+unknown|Has a specific repair technician been assigned already?|unknown
+
+check_warranty|Would a confirmed manufacturing defect reported 11 months after delivery qualify for the NovaBook Air warranty?|covered
+check_warranty|Separate laptop, same model. Is a cracked screen after a drop covered by the NovaBook Air warranty?|excluded
+check_warranty|Can you check warranty coverage for a confirmed manufacturing defect reported 21 months after delivery on Spruce Desk?|outside 18
+support|When using Spruce Desk a press triggers the wrong action. What should I inspect first?|assigned shortcut
+memory|What is the second check once the assignment is verified?|test shortcut in empty document
+unknown|Can I get an exact repair fee for this pedal today?|unknown
+
+lookup|My NovaBook battery shows zero charge even when plugged in. What checks does the charging guide recommend?|working wall outlet and cable
+lookup|How should I reconnect a NovaBook to Wi-Fi if the wireless connection fails?|airplane off Wi-Fi toggle reconnect password
+lookup|Which NovaLink cable is documented as compatible with NovaBook Air and what is its length?|travel 1.8m
+lookup|What replacement nib identifier should our office buy for a NovaPen Mini?|NM-18
+lookup|Which building and room take used electronics for recycling at NovaTech?|Cedar Hall room 12
+unknown|Do they issue store credit for recycled hardware?|unknown
+
+support|My NovaDock Duo only detects one monitor. What do I check before replacing anything?|power and cable seats
+support|A known-working cable and monitor work on only one NovaDock Duo output. What do I report?|failed output to support
+support|The external image flickers on NovaDock Duo. What's my first move?|reseat HDMI
+memory|The two pictures are mirrored now. Which setting gives me separate workspaces?|Extend
+unknown|Can I run the second screen at 240 Hz?|unknown
+lookup|How many external screens can the NovaDock Duo support simultaneously?|two
+
+search_products|Look up Reed Studio in your catalogue and tell me which computers were verified.|both NovaBooks
+support|With Reed Studio the scan lands in the wrong field. What comes first?|place cursor in intended field
+memory|What should I scan for the second step?|known readable test label
+memory|Both attempts failed. What should I send support for this barcode reader?|AX27-3 active field and test label result
+unknown|Is a free on-site engineer visit included in the service terms?|unknown
+math|If I buy two Reed Studio readers and one Quartz Go, what is the combined subtotal?|218

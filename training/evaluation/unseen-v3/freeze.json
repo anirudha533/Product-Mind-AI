@@ -1,0 +1,13 @@
+{
+  "cases": "9a59d6d9891e3cf7d3ef4836b9c912a88ef9df28cbeadb18b60873a8dadb3949",
+  "previous_questions": 1927,
+  "files": {
+    "data/splits/train.jsonl": "33c284f61f2b9151be69fc4795e878dd76bdb2fd67114121a096a32e94dd2c61",
+    "data/splits/test.jsonl": "b7772ffa5f2b0e14bdb1449cf038fc66627c0abe93a0da6d51a8ac893d2f631a",
+    "data/splits/validation.jsonl": "daa388258299b4a0f9d7e7b95aa7404683d6e77b569a18cf7d1748eaac8a7067",
+    "data/splits/provenance.jsonl": "3c5e7a01e42bfc7ac455ac8d34d888c9c02d9c7f3359830cf76e3726c1a734d8",
+    "data/expanded-v3/train.jsonl": "0f7a56b3c9b951ea4ead87f2ac9d1b7312c807885c8b7bc008f3c8c6f1e923b8",
+    "training/prepared-v3/train.jsonl": "b6d03bc7819f7ab43acc6fdcf70c4dc4d6b69b314cb91a8e381e227935473d99",
+    "training/prepared-v3/valid.jsonl": "bc25d8b874df8a37c862b537beea25e92a767d8e5c411d4ec0dd8f50fd859e76"
+  }
+}

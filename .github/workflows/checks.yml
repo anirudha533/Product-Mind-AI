@@ -13,5 +13,5 @@ jobs:
         with:
           python-version: '3.13'
       - run: python setup_demo.py --orders-only
-      - run: python -m unittest -v test_demo test_policy_memory
+      - run: python -m unittest discover -v
       - run: python training/prepare.py

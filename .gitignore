@@ -18,3 +18,9 @@ training/prepared/
 training/tuning/
 training/evaluation/*.jsonl
 data/novatech-training-*
+
+knowledge/uploads/
+.rag.lock
+training/custom/
+
+training/prepared-v3/

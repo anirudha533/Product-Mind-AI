@@ -23,33 +23,43 @@ def install():
     from huggingface_hub import snapshot_download
     from training.publish_adapters import BASES
     from urllib.request import urlopen
-    release = "https://github.com/anirudha533/Product-Mind-AI/releases/download/clean-v2"
-    checks = json.loads((ROOT/'training/evaluation/clean-v2/assets.json').read_text())
+    import model_activation
+
+    release = json.loads((ROOT/'final_release.json').read_text())
+    adapters = ROOT/'training/adapters'
     for name, (base, rev) in BASES.items():
         weights = Path.home()/'.cache/novatech-mlx'/name
         if not (weights/'model.safetensors').exists():
             snapshot_download(base, revision=rev, local_dir=weights)
-        path = ROOT/'training/adapters/clean-v2'/name/'selected'
-        path.mkdir(parents=True,exist_ok=True)
-        for filename in ('adapters.safetensors','adapter_config.json'):
-            asset = f'{name}-{filename}'
-            target = path/filename
-            if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest()==checks[asset]:
-                continue
-            if target.exists() and filename == 'adapter_config.json':
-                # Training stores additional run metadata in the original config.
-                config = json.loads(target.read_text())
-                clean = {k: config[k] for k in ('fine_tune_type','lora_parameters','num_layers')}
-                clean['model'] = base
-                if hashlib.sha256((json.dumps(clean,indent=2)+'\n').encode()).hexdigest()==checks[asset]:
-                    continue
-            if target.exists():
-                raise ValueError(f'Preserving existing local file at {target}. Move it before reinstalling.')
-            with urlopen(f'{release}/{asset}', timeout=90) as response:
-                content = response.read()
-            if hashlib.sha256(content).hexdigest()!=checks[asset]:
-                raise ValueError(f'Unexpected checksum for {asset}')
-            target.write_bytes(content)
+        info = release[name]
+        # Keep the original Clean v2 Qwen available for rollback.
+        versions = [(info['revision'], info['id'], info['sha256'])]
+        if name == 'qwen':
+            legacy = json.loads((ROOT/'training/evaluation/clean-v2/selection.json').read_text())
+            versions.append(('a28a36bcafb3bd9820ad771072530a78d7214848','default',legacy[name]['sha256']))
+        for revision, key, checksum in versions:
+            path = adapters/'clean-v2'/name/'selected' if key=='default' else adapters/key
+            path.mkdir(parents=True,exist_ok=True)
+            for filename, expected in [('adapters.safetensors',checksum),('adapter_config.json',info['config_sha256'])]:
+                target = path/filename
+                if target.exists():
+                    content = target.read_bytes()
+                    if filename=='adapter_config.json':
+                        cfg=json.loads(content)
+                        clean={k:cfg[k] for k in ('fine_tune_type','lora_parameters','num_layers')}
+                        clean['model']=base
+                        content=(json.dumps(clean,indent=2)+'\n').encode()
+                else:
+                    url=f"https://huggingface.co/{info['repo']}/resolve/{revision}/{filename}"
+                    with urlopen(url,timeout=120) as response:
+                        content=response.read()
+                if hashlib.sha256(content).hexdigest()!=expected:
+                    raise ValueError(f"Unexpected checksum for {target}. Existing files preserved.")
+                if not target.exists():
+                    with target.open('xb') as stream:
+                        stream.write(content)
+        if not (adapters/(name+'-active.json')).exists():
+            model_activation.activate(dict(model=name,id=info['id']))
 
 
 if __name__ == '__main__':

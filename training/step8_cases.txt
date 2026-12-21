@@ -1,0 +1,41 @@
+search_products|Find Linden Desk in your catalogue and read out its stock code for our library.|AX22-2
+math|Could we get a pretax quote for six of those cameras?|342
+math|We planned on six, but the corrected quantity is four. Please update the subtotal.|228
+math|Now give me the total for two Linden Desk cameras plus three Pine Go interfaces.|270
+math|Please price a pair of Pine Studio devices for the music lab.|156
+unknown|Have you confirmed that the interface works with Ubuntu?|unverified
+
+compare_products|Compare Pine Flex versus Pine Desk for the band by weight and price.|70/233 and 63/283
+math|How much to buy three of the heavier one before tax?|189
+math|What's the per-unit price difference between those models?|7
+math|Calculate a combined pretax total for 4 Pine Flex and 2 Linden Go.|372
+math|Calculate the subtotal for 2 Pine Desk units plus some Linden Studio cameras.|ask for quantity
+lookup|For AX22-3 what is the verified laptop pairing?|both
+
+lookup|My NovaBook won't join the office Wi-Fi this morning. Could I have the complete checklist?|airplane mode Wi-Fi cycle reconnect password
+lookup|My NovaBook is plugged in but the battery indicator stays empty. Walk me through the charging checks.|working wall outlet cable support
+unknown|How many hours can the NovaBook Air run on one charge according to the specifications?|unknown
+lookup|I'm sorting NovaLink cables. Which one is for NovaBook Pro and what is the length?|desk cable 2.4 metres
+lookup|Please locate the used electronics recycling counter for me, including its room number.|Cedar Hall Room 12
+unknown|Will I receive shop credit when I recycle my old device?|unknown
+
+lookup|My NovaDock Duo recognizes only one of my two displays. What should I try before buying a cable?|both on reconnect both ends detect
+lookup|With a working cable and screen, one HDMI output on my NovaDock Duo fails. What should I note for support?|failed output contact support
+lookup|My NovaDock Duo is duplicating the image. I want separate workspaces on each panel.|Extend
+lookup|Which connector do I reseat when the NovaDock Duo image flickers?|HDMI
+unknown|Does the dock guarantee 75 Hz for both panels?|unverified
+lookup|Which replacement tip code should I order for the NovaPen Studio drawing pen?|NS-42
+
+check_inventory|Check inventory for NovaBook Air for our eight new interns.|8
+lookup|Please tell me the diagonal screen measurement for NovaBook Air.|13 inches
+memory|How much RAM is in that laptop?|8 GB
+memory|And what about the Pro model's RAM?|16 GB
+check_warranty|Is a NovaBook Air manufacturing defect covered if confirmed and reported 8 months after delivery?|yes
+unknown|Is free on-site service part of that warranty?|unverified
+
+track_order|Our school needs the shipping status on NT-2102.|shipped
+track_order|Actually check reference NT-2103 for the librarian instead.|delivered
+track_order|Where is it?|delivered
+create_ticket|Please file a support ticket for a bent plug on our sound desk.|created
+create_ticket|Submit ticket: a bent plug on our sound desk.|same ticket
+unknown|Has someone been assigned to repair the plug already?|unknown

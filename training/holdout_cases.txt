@@ -1,0 +1,17 @@
+search_products|Find Maple Go for me in the shop and tell me the SKU on the keypad.|AX23-1
+math|For our bookkeeping room, could I get a price for thirteen of those?|624
+memory|What's the mass of just one in grams?|179
+unknown|Is that keypad officially compatible with Android tablets?|unknown
+math|We have reduced the quantity to 4. Can I see the revised subtotal?|192
+support|On Maple Go the keys move the cursor. Which setting should I change?|Num Lock
+support|Num Lock is on now. What do I test next?|number entry empty cell
+unknown|Do I get free courier collection if it still fails?|unknown
+
+compare_products|Compare Maple Go and Maple Flex by weight and price for staff who travel.|48/179 and 66/219
+memory|Of that pair which model is heavier?|Flex
+math|Price ten of the heavier one please.|660
+memory|Would I get a sleeve or a pouch in the box?|cable pouch
+lookup|I'm moving on to Orchid Studio. What job does that product do?|conference camera group calls
+math|How much to buy a pair of them before tax?|152
+unknown|Has this camera been certified for use underwater?|unknown
+lookup|Switch to NovaPen Mini. I need the code for ordering another nib.|NM-18

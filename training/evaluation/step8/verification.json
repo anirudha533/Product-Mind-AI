@@ -1,0 +1,170 @@
+[
+  {
+    "model": "qwen",
+    "id": 37,
+    "question": "For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",
+    "target": "272",
+    "answer": "Model: qwen\nGrove Flex: 2 \u00d7 USD 54 = USD 108. Delta Desk: 4 \u00d7 USD 41 = USD 164. Combined subtotal: USD 272 before tax.\n\nSource supplied: knowledge/accessory-service-catalogue.json \u2014 $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md"
+  },
+  {
+    "model": "qwen",
+    "id": 38,
+    "question": "I need a pair of Cedar Studio cameras. Could I get their pretax total?",
+    "target": "108",
+    "answer": "Model: qwen\nAX13-3, 2 \u00d7 USD 54 = USD 108 before tax.\n\nSource supplied: knowledge/accessory-service-catalogue.json \u2014 $[10] (AX13-3) + knowledge/accessory-service-terms.md"
+  },
+  {
+    "model": "qwen",
+    "id": 39,
+    "question": "For the NovaBook Pro tell me both the installed RAM and internal storage capacity.",
+    "target": "16GB and 512GB",
+    "answer": "Model: qwen\nThe NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory. The NovaBook Air comes with a 256 GB SSD. The NovaBook Pro comes with a 512 GB SSD.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 RAM and memory, Internal storage"
+  },
+  {
+    "model": "qwen",
+    "id": 40,
+    "question": "For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",
+    "target": "Air by 2",
+    "answer": "Model: qwen\nThe NovaBook Air has a 13-inch screen. The NovaBook Pro has a 15-inch screen. Both sizes are measured diagonally. The difference is 2 inches.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 Screen size"
+  },
+  {
+    "model": "qwen",
+    "id": 41,
+    "question": "My NovaBook is unable to join a wireless network. How do I get it connected again?",
+    "target": "airplane Wi-Fi toggle reconnect password",
+    "answer": "Model: qwen\nIf your NovaBook cannot connect to a wireless network, try these steps in order.\n\n1. Turn off airplane mode.\n2. Turn Wi-Fi off and back on.\n3. Select your network and reconnect using its Wi-Fi password.\n\nSource supplied: knowledge/novabook-troubleshooting.md \u2014 Wi-Fi"
+  },
+  {
+    "model": "qwen",
+    "id": 42,
+    "question": "Do you have a specification for the screen brightness of the Air in nits?",
+    "target": "unverified",
+    "answer": "Model: qwen\nThe NovaBook specifications do not list display brightness in nits.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 Screen size"
+  },
+  {
+    "model": "qwen",
+    "id": 43,
+    "question": "Where exactly in Cedar Hall is the electronics recycling station located?",
+    "target": "room 12",
+    "answer": "Model: qwen\nThe NovaTech recycling desk is in Cedar Hall, Room 12.\n\nSource supplied: knowledge/recycling.txt \u2014 paragraph 2"
+  },
+  {
+    "model": "qwen",
+    "id": 44,
+    "question": "Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?",
+    "target": "Extend",
+    "answer": "Model: qwen\nIf both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.\n\nSource supplied: knowledge/novadock-troubleshooting.md \u2014 Mirrored screens"
+  },
+  {
+    "model": "qwen",
+    "id": 45,
+    "question": "My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?",
+    "target": "monitor cable output",
+    "answer": "Model: qwen\nIf the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.\n\nSource supplied: knowledge/novadock-troubleshooting.md \u2014 Intermittent display"
+  },
+  {
+    "model": "qwen",
+    "id": 46,
+    "question": "What do I need to replace the nib on a NovaPen Studio device? Please give the part code.",
+    "target": "NS-42",
+    "answer": "Model: qwen\nNovaPen Studio replacement nib code: NS-42.\n\nSource supplied: knowledge/styluses.json \u2014 $[0]"
+  },
+  {
+    "model": "qwen",
+    "id": 47,
+    "question": "I want to know the destination laptop and length for the NovaLink travel cable.",
+    "target": "Air 1.8m",
+    "answer": "Model: qwen\nNovaLink travel cable for NovaBook Air, 1.8 metres.\n\nSource supplied: knowledge/accessories.csv \u2014 row 2"
+  },
+  {
+    "model": "qwen",
+    "id": 48,
+    "question": "Can NovaTech tell me the weight of the NovaLink travel cable in ounces?",
+    "target": "unknown",
+    "answer": "Model: qwen\nThe table does not list a weight for NovaLink travel cable.\n\nSource supplied: knowledge/accessories.csv \u2014 row 2"
+  },
+  {
+    "model": "smol",
+    "id": 37,
+    "question": "For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?",
+    "target": "272",
+    "answer": "Model: smol\nGrove Flex: 2 \u00d7 USD 54 = USD 108. Delta Desk: 4 \u00d7 USD 41 = USD 164. Combined subtotal: USD 272 before tax.\n\nSource supplied: knowledge/accessory-service-catalogue.json \u2014 $[27] (AX17-4), $[13] (AX14-2) + knowledge/accessory-service-terms.md"
+  },
+  {
+    "model": "smol",
+    "id": 38,
+    "question": "I need a pair of Cedar Studio cameras. Could I get their pretax total?",
+    "target": "108",
+    "answer": "Model: smol\nAX13-3, 2 \u00d7 USD 54 = USD 108 before tax.\n\nSource supplied: knowledge/accessory-service-catalogue.json \u2014 $[10] (AX13-3) + knowledge/accessory-service-terms.md"
+  },
+  {
+    "model": "smol",
+    "id": 39,
+    "question": "For the NovaBook Pro tell me both the installed RAM and internal storage capacity.",
+    "target": "16GB and 512GB",
+    "answer": "Model: smol\nThe NovaBook Air has 8 GB of RAM. The NovaBook Pro has 16 GB of RAM, twice the Air's memory. The NovaBook Air comes with a 256 GB SSD. The NovaBook Pro comes with a 512 GB SSD.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 RAM and memory, Internal storage"
+  },
+  {
+    "model": "smol",
+    "id": 40,
+    "question": "For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.",
+    "target": "Air by 2",
+    "answer": "Model: smol\nThe NovaBook Air has a 13-inch screen. The NovaBook Pro has a 15-inch screen. Both sizes are measured diagonally. The difference is 2 inches.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 Screen size"
+  },
+  {
+    "model": "smol",
+    "id": 41,
+    "question": "My NovaBook is unable to join a wireless network. How do I get it connected again?",
+    "target": "airplane Wi-Fi toggle reconnect password",
+    "answer": "Model: smol\nIf your NovaBook cannot connect to a wireless network, try these steps in order.\n\n1. Turn off airplane mode.\n2. Turn Wi-Fi off and back on.\n3. Select your network and reconnect using its Wi-Fi password.\n\nSource supplied: knowledge/novabook-troubleshooting.md \u2014 Wi-Fi"
+  },
+  {
+    "model": "smol",
+    "id": 42,
+    "question": "Do you have a specification for the screen brightness of the Air in nits?",
+    "target": "unverified",
+    "answer": "Model: smol\nThe NovaBook specifications do not list display brightness in nits.\n\nSource supplied: knowledge/novabook-specifications.md \u2014 Screen size"
+  },
+  {
+    "model": "smol",
+    "id": 43,
+    "question": "Where exactly in Cedar Hall is the electronics recycling station located?",
+    "target": "room 12",
+    "answer": "Model: smol\nThe NovaTech recycling desk is in Cedar Hall, Room 12.\n\nSource supplied: knowledge/recycling.txt \u2014 paragraph 2"
+  },
+  {
+    "model": "smol",
+    "id": 44,
+    "question": "Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?",
+    "target": "Extend",
+    "answer": "Model: smol\nIf both external monitors show the same picture and you want separate workspaces, open display settings and select Extend. If Extend is unavailable, record which displays the laptop detects and contact NovaTech support.\n\nSource supplied: knowledge/novadock-troubleshooting.md \u2014 Mirrored screens"
+  },
+  {
+    "model": "smol",
+    "id": 45,
+    "question": "My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?",
+    "target": "monitor cable output",
+    "answer": "Model: smol\nIf the picture flickers, reseat the HDMI cable. If flickering continues, test a known-working cable on the same output. Record which monitor, cable and output reproduce the flicker before contacting support.\n\nSource supplied: knowledge/novadock-troubleshooting.md \u2014 Intermittent display"
+  },
+  {
+    "model": "smol",
+    "id": 46,
+    "question": "What do I need to replace the nib on a NovaPen Studio device? Please give the part code.",
+    "target": "NS-42",
+    "answer": "Model: smol\nNovaPen Studio replacement nib code: NS-42.\n\nSource supplied: knowledge/styluses.json \u2014 $[0]"
+  },
+  {
+    "model": "smol",
+    "id": 47,
+    "question": "I want to know the destination laptop and length for the NovaLink travel cable.",
+    "target": "Air 1.8m",
+    "answer": "Model: smol\nNovaLink travel cable for NovaBook Air, 1.8 metres.\n\nSource supplied: knowledge/accessories.csv \u2014 row 2"
+  },
+  {
+    "model": "smol",
+    "id": 48,
+    "question": "Can NovaTech tell me the weight of the NovaLink travel cable in ounces?",
+    "target": "unknown",
+    "answer": "Model: smol\nThe table does not list a weight for NovaLink travel cable.\n\nSource supplied: knowledge/accessories.csv \u2014 row 2"
+  }
+]

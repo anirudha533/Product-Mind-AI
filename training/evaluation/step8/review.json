@@ -1,0 +1,64 @@
+{
+  "before-new-qwen": {
+    "sha": "2c98b19e8723be06ec38c42764b7440cb54b791abe79d1e0eec36a9e68d579fc",
+    "errors": [
+      3,
+      5,
+      6,
+      8,
+      11,
+      14,
+      15,
+      19,
+      20,
+      21,
+      24,
+      29,
+      30
+    ],
+    "unsupported": [
+      15
+    ]
+  },
+  "final-old-qwen": {
+    "sha": "47ff3547efa8ca2e59f98ab38d6bb5ed78c8d850d34874072fd871af816e7f8b",
+    "errors": [
+      39,
+      40,
+      42
+    ],
+    "unsupported": [
+      40,
+      42
+    ]
+  },
+  "final-new-qwen": {
+    "sha": "6c353414cca7d78f239b81ded7f5facc3068d0f57886c3f66c69d1ded04d963f",
+    "errors": [
+      39,
+      40
+    ],
+    "unsupported": []
+  },
+  "final-old-smol": {
+    "sha": "2121b8429d69717b80cdcb4620658792169ba08fb4e598ae7af499bcd8ad2a54",
+    "errors": [
+      39,
+      42
+    ],
+    "unsupported": [
+      42
+    ]
+  },
+  "final-new-smol": {
+    "sha": "a1e67a9ecaadaff9a4a65a0ef04f1c23e8d83cc3028798ead9b9aed074d2820b",
+    "errors": [
+      39,
+      40,
+      48
+    ],
+    "unsupported": [
+      48
+    ]
+  }
+}

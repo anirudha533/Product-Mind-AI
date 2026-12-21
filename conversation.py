@@ -21,6 +21,33 @@ TOPICS = {
 
 
 def chat_turn(question, memory, database=None):
+    from long_context import resolve
+    return resolve(question,memory,database,_dispatch)
+
+
+def _dispatch(question, memory, database=None):
+    from product_retrieval import accessory_context, tracking_request
+    # Store a validated name and topic only. Never replay a user instruction.
+    if not ORDER_ID.search(question.upper()) and not tracking_request(question) and not re.search(r"\bticket\b", question, re.I):
+        context = accessory_context(question, ROOT)
+        prior = memory.get("accessory")
+        if not context and isinstance(prior, str) and prior in NAMES and not re.search(r"\bnova\w+|\b(?:returns?|orders?|phone|laptop|refund)\b",question,re.I):
+            topic = memory.get("accessory_topic")
+            if topic == "quote" and re.search(r"\b(\d+|one|two|three|four|five|six|seven|eight|nine|ten|dozen)\b",question,re.I):
+                question = f"Subtotal for {prior}. {question}"
+            elif re.search(r"\b(it|its|that one|this one|price|weight|sku|warranty|compatible|stock)\b",question,re.I) or (
+                topic == "support" and re.search(r"tried|step|attempt|check|alarm|dim|instruction|symptom|happening|problem|trouble|seeing",question,re.I)
+            ):
+                question = f"{prior}. {question}"
+            context = accessory_context(question, ROOT)
+        if context:
+            name, query = context
+            state = {"accessory": name} if name else {}
+            if name and re.search(r"price|subtotal|total|cost|buying|estimate|set me back|how much",question,re.I):
+                state["accessory_topic"] = "quote"
+            elif name and re.search(r"trouble|wrong|fix|working|check|attempt|alarm|dim|issue",question,re.I):
+                state["accessory_topic"] = "support"
+            return reply("Search for "+query if query else question, database=database), state
     previous = memory.get("product")
     previous = previous if isinstance(previous, str) and previous in NAMES else None
     last = memory.get("topic")

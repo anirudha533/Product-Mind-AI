@@ -1,0 +1,71 @@
+search_products|Could you look up Birch Flex for my purchasing team and give its code?|AX12-4
+-|How much would seven of those cost before tax?|308 USD
+-|We changed our minds. Quote four Birch Go mice instead. What is the subtotal?|104 USD
+-|Can you tell me its weight for our shipping form?|102 g
+-|Does that price include overnight freight to Peru?|shipping unknown
+
+search_products|Find Cedar Studio in the product list and tell me the verified computers.|both NovaBooks
+-|My Cedar Studio camera preview is blank during meetings. How do I troubleshoot it?|open shutter then select camera
+-|I already opened the privacy shutter. What comes next?|select camera in calling app
+-|Neither action helped. What detail should go in the escalation?|AX13-3 and selected camera
+create_ticket|Please open a ticket for Cedar Studio blank preview after shutter and app checks.|created with correct issue
+
+track_order|Could you check the warehouse status of NT-2104 for our office?|cancelled
+track_order|Has it shipped?|cancelled
+track_order|Switch to NT-2101 and read its status for me.|processing
+track_order|What's its status?|processing
+track_order|My other order is NT-9827. Can you locate it?|not found
+
+compare_products|Compare NovaBook Air versus NovaBook Pro for a design class. List RAM and SSD sizes.|8/256 Air 16/512 Pro
+-|What is the diagonal screen size of NovaBook Pro for a sleeve?|15 inches
+-|And how much RAM does it come with?|16 GB
+-|What about the Air?|8 GB
+check_inventory|Can we buy NovaBook Air from stock for a class of eight?|8 units
+
+check_inventory|Please check inventory for NovaWatch Fit before I drive over.|12
+check_inventory|What about NovaDock Duo?|3
+check_inventory|Is NovaBook Pro currently in stock at your end?|zero
+-|Can you promise that laptop will be restocked on Friday?|no verified date
+check_inventory|Do you have any inventory figures for Elm Flex speakers?|unknown
+
+check_warranty|Does the warranty cover a NovaBook Air keyboard fault with no diagnosis yet?|ask cause or confirmation
+check_warranty|The repair centre confirmed a manufacturing defect. Is it covered?|ask reporting time
+check_warranty|I reported it 9 months after delivery.|covered
+check_warranty|New case. Is liquid damage to the NovaBook Air covered under warranty?|excluded
+check_warranty|Would a confirmed manufacturing defect reported 25 months after delivery be covered on Fern Studio?|outside 24 months
+
+create_ticket|Could you submit a support ticket for intermittent left channel on Elm Go?|create
+create_ticket|Please open a ticket for intermittent left channel on Elm Go.|reuse existing
+-|Can you tell me if an engineer has already called about that ticket?|unknown
+create_ticket|Please raise a ticket for a damaged Delta Desk microphone stand.|create separate
+-|Did anyone promise a repair completion date for that second case?|unknown
+
+search_products|Search for Delta Desk and identify the bundled item for my recording booth.|desk stand
+-|Is it compatible with the NovaBook Pro?|verified Pro
+-|I want six Delta Desk microphones. What is the pretax cost?|246 USD
+-|Could you give me a voucher code for that microphone?|unknown
+-|My Delta Desk recordings are silent. What should I try first?|release mute
+
+compare_products|Compare the price and mass of Birch Go versus Birch Flex for my travel bag.|26/102 and 44/142
+-|Which of those two is easier to carry by weight?|Birch Go
+-|How much would two Birch Flex mice cost before sales tax?|88 USD
+-|Does that model come with a carrying pouch?|cable pouch
+search_products|Could you find Birch Flex Ultra in the catalogue for me?|no exact match
+
+-|Which room accepts obsolete computers at the NovaTech recycling desk?|Cedar Hall room 12
+-|What are the Saturday opening hours for that desk?|unknown
+-|I am on day eleven since delivery of a NovaWatch Fit gift. How much time does your return policy allow?|14 days
+-|Suppose it was delivered 19 days ago instead. Could I still return it?|outside
+-|Would NovaTech reimburse a taxi ride to make that return?|unknown
+
+-|My NovaDock Duo screens are mirrored. I need independent workspaces. Which setting should I choose?|Extend
+-|What should I record if Extend is unavailable on this laptop?|detected displays
+-|My NovaDock Duo has a flickering display. Which cable check comes first?|reseat HDMI
+-|How many external monitors can a NovaDock Duo run at once?|two
+-|Will it drive both at 144 Hz over HDMI?|unknown
+
+-|I misplaced my NovaPen Mini tip. Which replacement nib code should I request?|NM-18
+-|What is the corresponding code for NovaPen Studio instead?|NS-42
+-|How long is the NovaLink travel cable supplied for NovaBook Air?|1.8 metres
+-|And the NovaLink desk cable for NovaBook Pro, how long is that one?|2.4 metres
+-|Is a braided red version of that desk cable available?|unknown

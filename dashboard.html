@@ -22,15 +22,29 @@ article{min-height:175px;overflow-wrap:anywhere}article h2:before{content:"";dis
 .answer,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}article small{margin-top:15px}#status{margin-top:18px;color:#52458f;font-size:14px}
 details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-size:14px;overflow-wrap:anywhere}summary{cursor:pointer}
 @media(max-width:800px){.grid{grid-template-columns:1fr}main{margin:20px auto}header strong{font-size:16px}a{font-size:13px}.row{flex-wrap:wrap}#run{width:100%}}
+#releaseCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin:16px 0}
+#releaseCards article{background:#f8f8ff;min-height:auto}
+#releaseCards strong{display:block;font-size:31px;letter-spacing:-1px;color:#382d8c}
+#releaseCards h3{font-size:16px;margin:5px 0}
+#releaseCards p{color:#39415a}
+#scores{overflow:auto}
 </style>
 <header><strong><span class="logo">P</span>ProductMind AI</strong><a href="/">Customer chat ↗</a></header>
-<main><b>NOVATECH &nbsp; / &nbsp; LOCAL WORKSPACE</b><h1>Model playground</h1><nav><a href="#training" onclick="document.querySelector('#training').open=true">Training settings ↓</a> · <a href="#scores">Benchmark ↓</a></nav>
+<main><b>NOVATECH &nbsp; / &nbsp; LOCAL WORKSPACE</b><h1>Model playground</h1><nav><a href="#history">History ↓</a> · <a href="#activation">Active models ↓</a> · <a href="#training" onclick="document.querySelector('#training').open=true">Training settings ↓</a> · <a href="#scores">Final results ↓</a></nav>
+<form id="uploadForm" style="background:white;padding:18px 22px;border:1px solid #dee1eb;border-radius:16px;margin-bottom:20px;overflow-wrap:anywhere">
+<div class="row">
+<div><label for="documentFile" style="margin:0">Add a knowledge document</label>
+<small>PDF with text, Markdown, TXT, CSV or JSON · Up to 2 MiB and 250 passages</small></div>
+<input style="max-width:100%;min-width:0;font-size:13px" id="documentFile" type="file" required accept=".pdf,.md,.txt,.csv,.json">
+<button id="uploadButton">Upload and index</button></div>
+<small id="uploadStatus" role="status" style="margin-top:10px">Use trusted documents only. Files stay on this Mac and are searchable by everyone using this app.</small>
+</form>
 <form class="grid">
 <fieldset><h2>Configuration</h2>
 <label for="mode">Model selection</label>
 <select id="mode"><option value="both">Compare both models</option><option value="auto">Automatic routing</option><option value="qwen">Qwen2.5 · 1.5B</option><option value="smol">SmolLM2 · 1.7B</option></select>
 <label for="version">Model version</label>
-<select id="version"><option value="tuned">Fine-tuned on NovaTech</option><option value="base">Original instruct model</option></select>
+<select id="version"><option value="tuned">Active fine-tuned adapter</option><option value="base">Original instruct model</option></select>
 <hr>
 <label class="row">Document search (RAG)<input id="rag" type="checkbox" checked></label>
 <label class="row">Agent tools<input id="tools" type="checkbox" checked></label>
@@ -44,23 +58,56 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 </fieldset>
 <div><section><h2><label for="question" style="font:inherit;margin:0">Customer question</label></h2>
 <textarea required maxlength="2000" id="question" rows="3" placeholder="Type an English question or choose an example…">Where is the NovaTech recycling desk located?</textarea>
+<div class="row"><label for="systemPrompt">Custom system prompt · optional</label><button id="clearPrompt" type="button">Use default</button></div>
+<textarea id="systemPrompt" maxlength="1500" rows="2" placeholder="Answer in one short sentence. Include the exact location."></textarea>
+<small>Applies to this playground only. Both models receive the same instructions. Leave blank for the default prompt.</small>
 <nav><button type="button" data-q="Where is the NovaTech recycling desk located?">Recycling</button><button type="button" data-q="My NovaBook won’t connect to wireless internet. What should I try?">Wi-Fi help</button><button type="button" data-q="Is NovaBook Air in stock?">Stock</button><button type="button" data-q="Where is my order NT-2102?">Order status</button></nav>
+<label style="font-size:13px"><input type="checkbox" id="remember" checked> Save this run in this browser</label>
 <div class="row"><small>Each run starts fresh. Models run one at a time.</small><button id="run">Compare answers →</button></div></section>
 <div id="status" role="status"></div>
+<small id="routingInfo" style="overflow-wrap:anywhere"></small>
 <details hidden><summary></summary><pre></pre></details>
 <div id="cards"></div>
 <p>Outputs are unedited. Verify company facts against the reference. Times include model loading and generation.</p>
-</div></form><style>
+</div></form>
+<section id="history" style="margin-top:22px;overflow-wrap:anywhere">
+<div class="row"><h2 style="margin:0">Playground history</h2><button type="button" id="clearHistory">Clear history</button></div>
+<p>Last 20 runs in this browser on this address. Saved runs include prompts, settings, answers and reference text. Open a run to review it without calling models or tools. Running again uses the currently active adapters.</p>
+<small id="historyNotice" role="status"></small><div id="historyList" style="max-height:330px;overflow:auto"></div>
+</section><style>
 #training,#scores{margin:22px 0;padding:24px;background:white;border:1px solid #e0e2ed;border-radius:16px;color:inherit}
 #training summary{font-weight:650;font-size:17px}
 .fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px}
 #steps{width:100%;padding:11px;border:1px solid #d5d8e5;border-radius:10px}
 #job{white-space:pre-wrap;overflow-wrap:anywhere;padding:10px 0}
 #scores{overflow:auto}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #eee}
+#releaseCards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px;margin:16px 0}
+#releaseCards article{background:#f8f8ff;min-height:auto}
+#releaseCards strong{display:block;font-size:31px;letter-spacing:-1px;color:#382d8c}
+#releaseCards h3{font-size:16px;margin:5px 0}
+#releaseCards p{color:#39415a}
+#scores{overflow:auto}
 </style>
+<section id="activation" style="margin-top:22px">
+<h2>Active models</h2>
+<p>Choose a saved adapter for each model. Activation changes upcoming chat and fine-tuned playground replies for everyone on this Mac. Choose NovaTech · Clean v2 to switch back.</p>
+<div id="versions"></div>
+<p id="activationStatus" role="status">Loading saved adapters…</p>
+<button type="button" id="refreshVersions">Refresh adapters</button>
+</section>
 <details id="training"><summary>Training configuration · LoRA</summary>
-<p>Train a new adapter from an original instruct model on 1,526 NovaTech training replies. Existing models stay unchanged. Larger batches and more layers use more memory.</p>
+<p>Train a separate adapter from the original instruct model. Existing models stay unchanged. Larger batches and more layers use more memory.</p>
+<form id="datasetForm">
+<label for="datasetFile">Upload training examples · JSONL</label>
+<small>One conversation per line with a user question and assistant answer. Optional system message first. Use 10 or more unique questions, up to 2 MiB per file and 1,800 UTF-8 bytes of text per example. Use only data approved for local training.</small>
+<p><a href="/sample-en.jsonl" download>Download 20 English examples</a></p>
+<input id="datasetFile" type="file" accept=".jsonl" required style="max-width:100%;font-size:13px">
+<button id="prepareDataset">Upload and prepare</button>
+<p id="datasetStatus" role="status"></p></form>
 <form id="trainForm">
+<label for="dataset">Training dataset</label>
+<select id="dataset"><option value="">NovaTech · 1,526 training replies</option></select>
+<small id="splitInfo"></small>
 <div class="fields">
 <label>Training model<select id="trainModel"><option value="qwen">Qwen2.5</option><option value="smol">SmolLM2</option></select></label>
 <label>Learning rate<select id="rate"><option>0.00001</option><option>0.00002</option><option>0.00005</option><option selected>0.0001</option></select></label>
@@ -73,23 +120,46 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 <button id="launch">Start local training</button>
 <small id="job" role="status"></small>
 </form></details>
-<section id="scores"><h2>Cleaned dataset · v2</h2>
-<p>Both versions answered the same 190 replies across 150 recorded conversations. Reviewed accuracy includes correct answers in different words. This measures model replies without live search or tools.</p>
+<section id="scores"><b>FINAL RELEASE · STEP 9</b>
+<h2>Full chatbot evaluation</h2>
+<p>48 English questions in eight conversations per model. Each run used the same retrieval, memory, calculations and six tools. Times include tool replies and exclude startup.</p>
+<div id="releaseCards" aria-live="polite">Loading release results…</div>
+<p>Both selected versions passed 10/10 calculation checks and 9/9 required tool calls. The first 36 questions helped refine the app. Another 12 helped select the models. These fixed results describe the release, even if you activate a different adapter.</p>
+<a href="https://github.com/anirudha533/Product-Mind-AI/tree/main/training/evaluation/step8" target="_blank" rel="noopener">Review answers and methods ↗</a><hr>
+<h2>Earlier evaluation · Clean v2</h2>
+<p>These fixed results describe the Clean v2 release. Activating a custom adapter does not update them. Both versions answered the same 190 replies across 150 recorded conversations. Reviewed accuracy includes correct answers in different words. This measures model replies without live search or tools.</p>
 <div id="cleanMetrics">Loading comparison…</div>
 <h3>Earlier benchmark · original questions and models</h3><div id="metrics">Checking for results…</div>
 <p>150 test conversations · 190 replies per model. Exact matches require the expected wording or equivalent tool JSON. Unsupported claims are reviewed separately. Times exclude loading and live search. MLX and process peaks overlap. Do not add them.</p>
 </section>
 </main>
 <script>
-const $=s=>document.querySelector(s),form=$('form'),mode=$('#mode'),q=$('#question'),statusLine=$('#status')
-const names={qwen:'Qwen2.5 · 1.5B',smol:'SmolLM2 · 1.7B',auto:'Automatic routing'}
+const $=s=>document.querySelector(s),form=$('form.grid'),mode=$('#mode'),q=$('#question'),statusLine=$('#status')
+const names={qwen:'Qwen2.5 · 1.5B',smol:'SmolLM2 · 1.7B',auto:'Automatic routing',reference:'Help desk'}
 function element(type,text){const el=document.createElement(type);el.textContent=text;return el}
+let releases={}
+function renderRelease(data){
+ releases=data
+ const panel=$('#releaseCards')
+ panel.replaceChildren()
+ for(const [key,r] of Object.entries(data)){
+   const card=element('article','')
+   const link=element('a','Hugging Face · '+r.revision.slice(0,7)+' ↗')
+   link.href='https://huggingface.co/'+r.repo+'/tree/'+r.revision
+   link.target='_blank';link.rel='noopener'
+   card.append(element('b',r.version),element('h3',names[key]),element('strong',(100*r.correct/r.count).toFixed(1)+'%'),
+    element('div',r.correct+' of '+r.count+' correct replies'),element('p',r.unsupported+' unsupported '+(r.unsupported===1?'reply':'replies')+' · '+r.avg_seconds.toFixed(3)+' s average'),link)
+   panel.append(card)
+ }
+}
+fetch('/release').then(r=>r.json()).then(renderRelease).catch(()=>$('#releaseCards').textContent='Release scores unavailable.')
 function cards(rows){
  $('#cards').replaceChildren()
  for(const r of rows){
  const card=element('article',''),body=element('div',r.error||r.answer||'No output returned.')
  body.className='answer'
  card.append(element('h2',names[r.model]),body)
+ if(r.adapter)card.append(element('small',releases[r.model]?.id===r.adapter?releases[r.model].version:r.adapter==='default'?'Clean v2':r.adapter==='base'?'Original instruct model':r.adapter))
  if(r.seconds!=null)card.append(element('small',r.seconds+' s · load + generation'))
  $('#cards').append(card)
  }
@@ -97,33 +167,161 @@ function cards(rows){
 function reset(){
  $('#run').textContent=mode.value==='both'?'Compare answers →':'Generate answer →'
  $('#value').textContent=(+$('#temp').value).toFixed(1)
- $('details').hidden=true;statusLine.textContent=''
+ $('details').hidden=true;statusLine.textContent='';$('#routingInfo').textContent=''
  cards((mode.value==='both'?['qwen','smol']:[mode.value]).map(model=>({model,answer:'Your answer will appear here.'})))
 }
-form.oninput=reset;reset()
+form.oninput=e=>{if(e.target.id!=='remember')reset()};reset()
+$('#clearPrompt').onclick=()=>{$('#systemPrompt').value='';reset()}
+function displayResult(data,result){
+ cards(result.results)
+ if(result.routing){
+  const {category,reason,resources,attempts}=result.routing
+  const route=attempts.map(a=>(names[a.model]||a.model)+' ('+a.status+')').join(' → ')
+  $('#routingInfo').textContent=['Automatic · '+category,reason,'Mac memory pressure '+resources.pressure,
+   resources.load===null?'':'Load per core '+resources.load,route||'Generation skipped'].filter(Boolean).join(' · ')
+ }
+ statusLine.textContent=result.source?'Shared input · '+result.source:(data.rag?'No matching document found.':'No external reference supplied.')
+ $('details').hidden=!result.source
+ $('details').open=true
+ $('summary').textContent=result.source.startsWith('Tool')?'Actual tool result · use this for action status':'Company reference · check outputs against this'
+ $('pre').textContent=result.reference
+}
+const historyKey='productmind.playground.v1',historyNotice=$('#historyNotice')
+let runs=[]
+try{
+ const stored=JSON.parse(localStorage.getItem(historyKey)||'[]')
+ if(Array.isArray(stored))runs=stored.filter(r=>r?.data?.question&&Array.isArray(r.result?.results)).slice(0,20)
+}catch{historyNotice.textContent='Saved history could not be loaded.'}
+function updateRuns(next){
+ runs=next
+ try{
+  if(runs.length)localStorage.setItem(historyKey,JSON.stringify(runs))
+  else localStorage.removeItem(historyKey)
+  historyNotice.textContent=''
+ }catch{historyNotice.textContent='Browser storage unavailable. History changes only apply to this tab.'}
+ renderRuns()
+}
+function saveRun(data,result){
+ updateRuns([{data,result,time:Date.now()},...runs].slice(0,20))
+}
+function openRun({data,result,time}){
+ q.value=data.question
+ $('#systemPrompt').value=data.system_prompt||''
+ mode.value=data.mode
+ $('#version').value=data.tuned?'tuned':'base'
+ for(const key of ['rag','tools'])$('#'+key).checked=data[key]
+ for(const key of ['tokens','temp'])$('#'+key).value=data[key]
+ reset()
+ displayResult(data,result)
+ statusLine.textContent='Saved run · '+new Date(time).toLocaleString()+' · '+statusLine.textContent
+ form.scrollIntoView()
+}
+function renderRuns(){
+ const list=$('#historyList')
+ list.replaceChildren()
+ $('#clearHistory').disabled=!runs.length
+ if(!runs.length)list.append(element('p','No saved runs yet.'))
+ runs.forEach((run,i)=>{
+  const row=element('div',''),info=element('div','')
+  row.className='row'
+  row.style.cssText='padding:12px 0;border-top:1px solid #eee'
+  info.style.cssText='flex:1;min-width:120px'
+  info.append(element('strong',run.data.question),element('small',new Date(run.time).toLocaleString()+' · '+run.result.results.map(r=>names[r.model]).join(' + ')))
+  const open=element('button','Open'),remove=element('button','Delete')
+  open.onclick=()=>openRun(run)
+  remove.onclick=()=>updateRuns(runs.filter((_,j)=>i!==j))
+  row.append(info,open,remove)
+  list.append(row)
+ })
+}
+$('#clearHistory').onclick=()=>{if(confirm('Delete all playground history from this browser?'))updateRuns([])}
+renderRuns()
+$('#uploadForm').onsubmit=async event=>{
+ event.preventDefault()
+ const input=$('#documentFile'),file=input.files[0],message=$('#uploadStatus')
+ if(!file || !file.size || file.size>2097152){message.textContent='Choose a nonempty file up to 2 MiB.';return}
+ input.disabled=$('#uploadButton').disabled=true
+ message.textContent='Reading and indexing '+file.name+'…'
+ try{
+   const reader=new FileReader()
+   const data=await new Promise((resolve,reject)=>{
+     reader.onload=()=>resolve(reader.result.split(',')[1])
+     reader.onerror=reject
+     reader.readAsDataURL(file)
+   })
+   const response=await fetch('/upload',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:file.name,data})})
+   const result=await response.json()
+   if(!response.ok){message.textContent=result.error;return}
+   input.value=''
+   $('#rag').checked=true
+   reset()
+   message.textContent='Ready · '+result.source+' · '+result.passages+' searchable passage'+(result.passages===1?'':'s')+'. Ask a question below.'
+ }catch{message.textContent='Upload failed. Check the local server and try again.'}
+ finally{input.disabled=$('#uploadButton').disabled=false}
+}
 for(const btn of document.querySelectorAll('nav button'))btn.onclick=()=>{q.value=btn.dataset.q;reset();q.focus()}
 form.onsubmit=async e=>{
  e.preventDefault()
  if(!q.value.trim())return
- const data={question:q.value.trim(),mode:mode.value,tuned:$('#version').value==='tuned',rag:$('#rag').checked,tools:$('#tools').checked,temp:+$('#temp').value,tokens:+$('#tokens').value}
+ const data={question:q.value.trim(),system_prompt:$('#systemPrompt').value.trim(),mode:mode.value,tuned:$('#version').value==='tuned',rag:$('#rag').checked,tools:$('#tools').checked,temp:+$('#temp').value,tokens:+$('#tokens').value}
  reset()
  const busy=v=>{for(const el of form.querySelectorAll('select,input,button,textarea'))el.disabled=v}
- busy(true);statusLine.textContent='Running locally… This can take a moment.'
+ $('#history').inert=true;busy(true);statusLine.textContent='Running locally… This can take a moment.'
  try{
  const res=await fetch('/run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
  if(!res.ok)throw Error()
  const result=await res.json()
- cards(result.results)
- statusLine.textContent=result.source?'Shared input · '+result.source:(data.rag?'No matching document found.':'No external reference supplied.')
- $('details').hidden=!result.source
- $('details').open=true
- $('summary').textContent=result.source.startsWith('Tool')?'Actual tool result · use this for action status':'Company reference · check outputs against this' 
- $('pre').textContent=result.reference
+ displayResult(data,result)
+ if($('#remember').checked)saveRun(data,result)
  }catch{statusLine.textContent='Run failed. Check the local server and Ollama. Check existing tickets before retrying.'}
- finally{busy(false)}
+ finally{busy(false);$('#history').inert=false}
 }
 </script><script>
-const config=()=>({model:$('#trainModel').value,rate:$('#rate').value,batch:+$('#batch').value,layers:+$('#layers').value,steps:+$('#steps').value})
+const dataset=$('#dataset')
+function addDataset(d){
+ if(Array.from(dataset.options).some(o=>o.value===d.id))return
+ const option=new Option(d.name+' · '+d.train+' training replies · '+d.id.slice(0,6),d.id)
+ option.dataset.train=d.train
+ option.dataset.valid=d.valid
+ option.dataset.test=d.test
+ dataset.append(option)
+}
+function chooseDataset(){
+ const d=dataset.selectedOptions[0].dataset
+ $('#batch').options[1].disabled=Number(d.valid)<2
+ if($('#batch').options[1].disabled)$('#batch').value='1'
+ $('#splitInfo').textContent=dataset.value?d.train+' training · '+d.valid+' validation · '+d.test+' held out for testing. Uploading does not start training.':''
+}
+function onePass(){
+ const count=Number(dataset.selectedOptions[0].dataset.train||1526)
+ $('#steps').value=Math.min(5000,Math.max(1,Math.floor(count/Number($('#batch').value))))
+ updateEstimate()
+}
+dataset.onchange=()=>{chooseDataset();onePass()}
+$('#batch').onchange=()=>{if(dataset.value)onePass()}
+$('#datasetForm').onsubmit=async event=>{
+ event.preventDefault()
+ const file=$('#datasetFile').files[0],status=$('#datasetStatus')
+ if(!file || !file.size || file.size>2097152){status.textContent='Choose a nonempty file up to 2 MiB.';return}
+ $('#prepareDataset').disabled=true
+ status.textContent='Checking examples…'
+ try{
+ const reader=new FileReader()
+ const data=await new Promise((resolve,reject)=>{
+ reader.onload=()=>resolve(reader.result.split(',')[1])
+ reader.onerror=reject
+ reader.readAsDataURL(file)
+ })
+ const res=await fetch('/dataset',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:file.name,data})})
+ const d=await res.json()
+ if(!res.ok){status.textContent=d.error;return}
+ addDataset(d);dataset.value=d.id;chooseDataset();onePass()
+ status.textContent='Prepared and selected '+d.name+'. Review settings before starting.'
+ $('#datasetFile').value=''
+ }catch{status.textContent='Could not prepare the dataset. Check the local server.'}
+ finally{$('#prepareDataset').disabled=false}
+}
+const config=()=>({...(dataset.value?{dataset:dataset.value}:{}),model:$('#trainModel').value,rate:$('#rate').value,batch:+$('#batch').value,layers:+$('#layers').value,steps:+$('#steps').value})
 function updateEstimate(){
  const c=config()
  $('#estimate').textContent=c.steps*c.batch+' training examples processed across '+c.steps+' updates. Learning rate controls the size of each update.'
@@ -132,15 +330,61 @@ try{
  const saved=JSON.parse(localStorage.getItem('pm-training'))
  if(saved)for(const key of Object.keys(config()))$('#'+(key==='model'?'trainModel':key)).value=saved[key]
 }catch{}
+fetch('/datasets').then(r=>r.json()).then(list=>{
+ for(const d of list)if(!Array.from(dataset.options).some(o=>o.value===d.id))addDataset(d)
+ const saved=JSON.parse(localStorage.getItem('pm-training'))
+ if(saved?.dataset && !dataset.value && list.some(d=>d.id===saved.dataset)){
+ dataset.value=saved.dataset;chooseDataset();updateEstimate()
+ }
+}).catch(()=>{$('#datasetStatus').textContent='Could not load saved datasets.'})
 $('#trainForm').oninput=()=>{updateEstimate();$('#save').textContent='Save settings in browser'};updateEstimate()
 $('#save').onclick=()=>{
  if(!$('#trainForm').reportValidity())return
  try{localStorage.setItem('pm-training',JSON.stringify(config()));$('#save').textContent='Saved in browser'}catch{$('#save').textContent='Storage unavailable'}
 }
-let timer
+const activationStatus=$('#activationStatus')
+function displayAdapters(models){
+ const rows=$('#versions')
+ rows.replaceChildren()
+ for(const [model,data] of Object.entries(models)){
+   const row=element('div',''), label=element('label',names[model])
+   const select=element('select',''), button=element('button','Activate')
+   select.id='adapter-'+model;label.htmlFor=select.id
+   button.id='activate-'+model;button.type='button'
+   for(const item of data.options)select.append(new Option(item.label,item.id))
+   select.value=data.active
+   const current=element('small','Active · '+(select.selectedOptions[0]?.text||'Unavailable — choose another adapter'))
+   current.id='current-'+model
+   current.style.overflowWrap='anywhere'
+   select.onchange=()=>{button.disabled=!select.value||select.value===data.active}
+   select.onchange()
+   button.onclick=()=>changeAdapter({model,id:select.value})
+   row.append(label,select,current,button)
+   rows.append(row)
+ }
+}
+async function changeAdapter(choice){
+ if(choice&&!confirm('Activate '+$('#adapter-'+choice.model).selectedOptions[0].text+' for '+names[choice.model]+' in chat and the playground?'))return
+ const controls=$('#activation').querySelectorAll('button,select')
+ controls.forEach(el=>el.disabled=true)
+ activationStatus.textContent=choice?'Loading and checking weights…':'Checking adapters…'
+ try{
+  const res=choice?await fetch('/activate',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(choice)}):await fetch('/adapters')
+  if(!res.ok)throw Error(res.status===409?'Wait for training to finish.':'Could not verify the adapter. Refresh to check the active version.')
+  displayAdapters(await res.json())
+  activationStatus.textContent=choice?names[choice.model]+' activated. Ask a new question.':''
+  if(choice)reset()
+ }catch(err){activationStatus.textContent=err.message}
+ finally{$('#refreshVersions').disabled=false}
+}
+$('#refreshVersions').onclick=()=>changeAdapter()
+changeAdapter()
+let timer,priorJob
 async function showJob(job){
  clearTimeout(timer)
  if(!job)job=await (await fetch('/training-status')).json()
+ if(job.state==='Completed' && priorJob==='Running')changeAdapter()
+ priorJob=job.state
  $('#launch').disabled=job.state==='Running'
  $('#job').textContent=[job.state,job.path,job.last].filter(Boolean).join('\n')
  if($('#launch').disabled)timer=setTimeout(()=>showJob(),3000)
@@ -149,7 +393,7 @@ showJob()
 $('#trainForm').onsubmit=async event=>{
  event.preventDefault()
  const c=config()
- if(!confirm('Start '+c.steps+' training steps for '+c.model+' on this Mac? This can take a long time. Keep the server running.'))return
+ if(!confirm('Start '+c.steps+' training steps for '+c.model+' using '+dataset.selectedOptions[0].text+' on this Mac? This can take a long time. Keep the server running.'))return
  $('#launch').disabled=true
  try{
  const res=await fetch('/train',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(c)})

@@ -1,0 +1,34 @@
+{
+  "qwen": {
+    "stage": "final",
+    "adapter": "new",
+    "model": "qwen",
+    "group": "all",
+    "count": 48,
+    "correct": 46,
+    "unsupported": 0,
+    "avg_seconds": 0.515,
+    "id": "qwen-dashboard-85e29dbe145d",
+    "sha256": "85e29dbe145d4e42f1c0e960d5c0ccfc051f2205f1a42a0619ce51aebb91a299",
+    "repo": "anirudha533/ProductMind-NovaTech-Qwen2.5-1.5B-MLX-LoRA",
+    "revision": "039d4d261d70efa83a644e398aad5c113f7676ba",
+    "version": "Expanded v3",
+    "config_sha256": "44ab0a6c829f1c2aa43809cd5d96581d8c82a2aeb90754bc9f182b8865de7997"
+  },
+  "smol": {
+    "stage": "final",
+    "adapter": "old",
+    "model": "smol",
+    "group": "all",
+    "count": 48,
+    "correct": 46,
+    "unsupported": 1,
+    "avg_seconds": 0.699,
+    "id": "default",
+    "sha256": "06ec6a7f6206df99b2c830e4e3ed46351c17382fa35a2f4937fe53a4ca4bf5ef",
+    "repo": "anirudha533/ProductMind-NovaTech-SmolLM2-1.7B-MLX-LoRA",
+    "revision": "67dbb0a4b4dc0187e0110f23e7485bb502884338",
+    "version": "Clean v2",
+    "config_sha256": "f6a517677da8ed8f5bf5509b0aba9481abebc55e7f7b0caadab9768547243c70"
+  }
+}

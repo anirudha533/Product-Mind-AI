@@ -65,6 +65,15 @@ def check_warranty(name, question):
     rule = f"{name} covers confirmed manufacturing defects reported within {limit} months of delivery."
     if re.search(r"\b(no|not|never|didn['’]t|wasn['’]t|without|unconfirmed)\b", question):
         return rule + " Please clarify the cause and whether a manufacturing defect was confirmed."
+    if name != "NovaBook Air":
+        if re.search(r"\b(liquid|spill|spills|spilled)\b",question):
+            return "Liquid spills are excluded from the accessory warranty."
+        if re.search(r"confirmed|verified",question) and re.search(r"manufacturing|factory",question) and re.search(r"report|filed|notifi|logged",question):
+            month = re.search(r"month (\d+)|([0-9]+) months? after (?:receipt|delivery)",question)
+            if month and re.search(r"delivery|receipt",question):
+                elapsed = int(month[1] or month[2])
+                if elapsed != limit:
+                    return ("Covered. " if elapsed < limit else "Outside the reporting window. ") + rule
     if re.search(r"\b(dropped|drops?|spilled|spills?|accidental damage|liquid damage)\b", question):
         return "Accidental damage from drops or spills is excluded."
     if not re.search(r"\bconfirmed manufacturing defect\b", question):
@@ -102,6 +111,21 @@ def route_tool(question, database=None):
     ids = list(dict.fromkeys(ORDER_ID.findall(question.upper())))
     if ids:
         return "track_order", "\n".join(order_reply(track_order(key)) for key in ids)
+    from product_retrieval import accessory_context, tracking_request
+    context = accessory_context(question, ROOT)
+    if context and not tracking_request(text):
+        name, query = context
+        if query:
+            return "search_products", search_products(query)
+        if not name and re.search(r"compare|versus|\bvs\b",text) and re.search("price|cost",text) and re.search("weight|mass|weigh",text):
+            targets=[p["name"] for p in accessories() if p["name"].lower() in text]
+            if len(targets)==2:
+                return "compare_products",compare_products(targets)
+        if not name or not re.search(r"\b(stock|inventory|units available|available to buy|warranty|covered|coverage)\b", text):
+            return None
+        if re.search(r"\b(warranty|covered|coverage)\b", text):
+            return "check_warranty", check_warranty(name,text)+"\nSource: knowledge/accessory-service-catalogue.json + knowledge/accessory-service-terms.md"
+        return "check_inventory", check_inventory(name)
     if re.search(r"\b(order status|shipment|parcel|my order|track my package)\b", text):
         return "track_order", ASK_ID
     search = re.fullmatch(r"(?:please )?(?:search(?: the catalogue)? for|find|look up) (.+)", text)

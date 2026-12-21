@@ -1,0 +1,13 @@
+math|For a departmental estimate, what would 2 Grove Flex and 4 Delta Desk cost together before tax?|272
+math|I need a pair of Cedar Studio cameras. Could I get their pretax total?|108
+lookup|For the NovaBook Pro tell me both the installed RAM and internal storage capacity.|16GB and 512GB
+lookup|For a compact bag, would you pick the Air or the Pro based on screen diagonals? Give the gap in inches.|Air by 2
+lookup|My NovaBook is unable to join a wireless network. How do I get it connected again?|airplane Wi-Fi toggle reconnect password
+unknown|Do you have a specification for the screen brightness of the Air in nits?|unverified
+
+lookup|Where exactly in Cedar Hall is the electronics recycling station located?|room 12
+lookup|Does NovaDock Duo have a way to show different content on each monitor rather than cloning the desktop?|Extend
+lookup|My NovaDock Duo connection is unstable and flickers. What three details should I write down before contacting support?|monitor cable output
+lookup|What do I need to replace the nib on a NovaPen Studio device? Please give the part code.|NS-42
+lookup|I want to know the destination laptop and length for the NovaLink travel cable.|Air 1.8m
+unknown|Can NovaTech tell me the weight of the NovaLink travel cable in ounces?|unknown
