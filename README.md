@@ -8,19 +8,11 @@ A local customer support app for Apple Silicon Macs. Chat with **NovaTech**, a f
 
 **Try this conversation** — ask “Search for NovaBook Air”, then “Is it in stock?” The chat remembers the product and checks the demo inventory. Ask “What about the Pro?” to switch products. A new chat or page refresh clears the context.
 
-## What runs where
+## System architecture
 
-```mermaid
-flowchart LR
-  Chat[Customer chat] --> Context[Short-term context]
-  Context --> Router[Rule-based routing]
-  UI[Model playground] --> Router
-  Router --> Tools[Six local tools]
-  Router --> Search[ChromaDB + Ollama embeddings]
-  Search --> Models[Qwen2.5 or SmolLM2 via MLX]
-  Router --> Models
-  Tools --> Data[Demo catalogue, policies and SQLite]
-```
+[![ProductMind AI architecture showing direct tools and document-assisted answers](docs/architecture.png)](docs/architecture.png)
+
+[Read the system guide](docs/README.md) for a customer walkthrough, training and deployment flows, API examples and troubleshooting.
 
 - **Chat** can search products, compare specifications, check inventory, look up warranties, track orders and create local support tickets. Try “Where is my order NT-2102?”.
 - **Document search** retrieves a passage from Markdown, TXT, PDF, CSV or JSON sources. Try “Where is the NovaTech recycling desk located?” and inspect the source.
