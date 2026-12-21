@@ -46,6 +46,12 @@ After the setup steps above, replace `python chat.py` with `./docker-mac.sh`. Op
 
 ## Final release and evaluation
 
+[Final five-way evaluation](training/evaluation/step11/README.md) · [PDF charts](training/evaluation/step11/ProductMind-evaluation.pdf) · [Scores](training/evaluation/step11/scores.csv)
+
+Both full chatbots scored 165/170 (97.1%) on the repeated English accessory benchmark. Qwen averaged 1.05 seconds per reply and SmolLM2 averaged 1.55 seconds. The report covers all 1,700 replies including baselines and five shared misses. These results measure the combined application on familiar questions.
+
+### Earlier model selection
+
 | Selected model | Correct replies | Unsupported replies | Mean time |
 |---|---:|---:|---:|
 | [Qwen2.5 1.5B · Expanded v3](https://huggingface.co/anirudha533/ProductMind-NovaTech-Qwen2.5-1.5B-MLX-LoRA/tree/039d4d261d70efa83a644e398aad5c113f7676ba) | 46/48 (95.8%) | 0 | 0.515 s |

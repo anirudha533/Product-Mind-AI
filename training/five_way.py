@@ -4,8 +4,8 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
-OUT=ROOT/'training/evaluation/five-way'
-OUT.mkdir(exist_ok=True)
+OUT=Path(os.environ.get('PRODUCTMIND_EVAL_DIR', ROOT/'training/evaluation/step11'))
+OUT.mkdir(parents=True,exist_ok=True)
 ARMS=['original','original-rag','tuned','tuned-rag','agent']
 MODELS=['qwen','smol']
 def sha(p):
@@ -19,7 +19,17 @@ def run(name,arm):
     from mlx_lm import generate
     import ask_novatech as app,conversation,policy_context,agent_tools
     tuned=arm in ('tuned','tuned-rag','agent')
-    model,tok=app.load_version(name,tuned,'default','')
+    from model_activation import digest
+    release=json.loads((ROOT/'final_release.json').read_text())[name]
+    key=release['id']
+    path=ROOT/'training/adapters'/key if key!='default' else ROOT/'training/adapters/clean-v2'/name/'selected'
+    assert sha(path/'adapters.safetensors')==release['sha256']
+    from training.publish_adapters import BASES
+    cfg=json.loads((path/'adapter_config.json').read_text())
+    clean={k:cfg[k] for k in ('fine_tune_type','lora_parameters','num_layers')}
+    clean['model']=BASES[name][0]
+    assert hashlib.sha256((json.dumps(clean,indent=2)+'\n').encode()).hexdigest()==release['config_sha256']
+    model,tok=app.load_version(name,tuned,key,digest(path) if key!='default' else '')
     generate(model,tok,prompt='Hello',max_tokens=2)
     products=json.loads((ROOT/'products.json').read_text())
     policy=ROOT/'return-policy.md'
