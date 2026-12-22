@@ -8,6 +8,12 @@ A local customer support app for Apple Silicon Macs. Chat with **NovaTech**, a f
 
 **Try this conversation** — ask “Search for NovaBook Air”, then “Is it in stock?” The chat remembers the product and checks the demo inventory. Ask “What about the Pro?” to switch products. A new chat or page refresh clears the context.
 
+## Explore the training notebooks
+
+[Start with the notebook guide](notebooks/README.md) or open the saved examples on GitHub.
+
+[01 · Dataset preparation](notebooks/01_dataset.ipynb) → [02 · Fine-tuning](notebooks/02_fine_tuning.ipynb) → [03 · Validation](notebooks/03_validation.ipynb) → [04 · Evaluation](notebooks/04_evaluation.ipynb)
+
 ## System architecture
 
 [![ProductMind AI architecture showing direct tools and document-assisted answers](docs/architecture.png)](docs/architecture.png)

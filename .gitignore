@@ -24,3 +24,7 @@ knowledge/uploads/
 training/custom/
 
 training/prepared-v3/
+
+# Isolated notebook experiments
+/notebooks/runs/
+.ipynb_checkpoints/
