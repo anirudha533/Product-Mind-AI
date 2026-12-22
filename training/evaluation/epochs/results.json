@@ -1,0 +1,38 @@
+{
+  "prepared_sha256": {
+    "train.jsonl": "79355a926295142734d3692a66126c8f1f534fbb50638bb57461b314d3bfd110",
+    "valid.jsonl": "bc25d8b874df8a37c862b537beea25e92a767d8e5c411d4ec0dd8f50fd859e76"
+  },
+  "qwen": [
+    {
+      "epoch": 1,
+      "updates": 1526,
+      "sha256": "b0f02c8ab84cf50f01c081c4feaa32522940b80e658953559036f6eb1d1f7879",
+      "loss": 0.10284797847270966,
+      "replies": 190
+    },
+    {
+      "epoch": 2,
+      "updates": 3052,
+      "sha256": "7ab0805ab76308a3da0c0bd3865b6807a8482195cad2a729a751cac0e4513e9e",
+      "loss": 0.07183860242366791,
+      "replies": 190
+    }
+  ],
+  "smol": [
+    {
+      "epoch": 1,
+      "updates": 1526,
+      "sha256": "9d964b2a05b447756a203e89b3e2428ddd1fc353135ebaf0827562cefa445416",
+      "loss": 0.11628227680921555,
+      "replies": 190
+    },
+    {
+      "epoch": 2,
+      "updates": 3052,
+      "sha256": "e0a0118e7eedf1e909ace39f46dfb777999d601e477b516e9d8ccc4e28f7e4ce",
+      "loss": 0.10429121553897858,
+      "replies": 190
+    }
+  ]
+}

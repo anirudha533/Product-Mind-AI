@@ -62,6 +62,12 @@ After the setup steps above, replace `python chat.py` with `./docker-mac.sh`. Op
 
 Both full chatbots scored 165/170 (97.1%) on the repeated English accessory benchmark. Qwen averaged 1.05 seconds per reply and SmolLM2 averaged 1.55 seconds. The report covers all 1,700 replies including baselines and five shared misses. These results measure the combined application on familiar questions.
 
+### Training length experiment
+
+[One versus two epochs](training/evaluation/epochs/README.md) · [Graph](training/evaluation/epochs/validation.png) · [Training script](training/epoch_study.py)
+
+A second pass over the same training data reduced validation loss by 30.2% for Qwen and 10.3% for SmolLM2. These experimental adapters are separate from the chatbot releases above.
+
 ### Earlier model selection
 
 | Selected model | Correct replies | Unsupported replies | Mean time |
