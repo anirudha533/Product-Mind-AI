@@ -12,6 +12,8 @@ The narrated demo follows a customer through a stock check, compares both models
 
 **Try this conversation** — ask “Search for NovaBook Air”, then “Is it in stock?” The chat remembers the product and checks the demo inventory. Ask “What about the Pro?” to switch products. A new chat or page refresh clears the context.
 
+[Roadmap review and remaining experiments](docs/roadmap-review.md) · [Docker deployment](DOCKER.md) · [Final evaluation](training/evaluation/step11/README.md)
+
 ## Explore the training notebooks
 
 [Start with the notebook guide](notebooks/README.md) or open the saved examples on GitHub.
