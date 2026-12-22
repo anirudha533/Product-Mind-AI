@@ -6,6 +6,10 @@
 
 A local customer support app for Apple Silicon Macs. Chat with **NovaTech**, a fictional electronics company, or open the playground to compare two fine-tuned language models on the same question.
 
+[Watch or download the demo · 2 min 37 sec](https://raw.githubusercontent.com/anirudha533/Product-Mind-AI/main/demo/ProductMind-AI.mp4) · [Video on GitHub](demo/ProductMind-AI.mp4) · [English subtitles](demo/ProductMind-AI.srt) · [Transcript and chapters](demo/Transcript.md)
+
+The narrated demo follows a customer through a stock check, compares both models and shows how an uploaded guide becomes a cited answer. The final section covers the five-way benchmark and a shared mistake.
+
 **Try this conversation** — ask “Search for NovaBook Air”, then “Is it in stock?” The chat remembers the product and checks the demo inventory. Ask “What about the Pro?” to switch products. A new chat or page refresh clears the context.
 
 ## Explore the training notebooks

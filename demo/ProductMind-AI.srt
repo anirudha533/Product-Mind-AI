@@ -1,0 +1,105 @@
+1
+00:00:00,000 --> 00:00:06,042
+Can a support chatbot answer a follow-up, check stock, and show where it found an answer?
+
+2
+00:00:06,042 --> 00:00:13,708
+Let's try ProductMind AI with NovaTech, a fictional electronics company. This demo runs locally on a
+Mac.
+
+3
+00:00:13,708 --> 00:00:18,833
+I search for the NovaBook Air. The chatbot looks it up in the company catalogue.
+
+4
+00:00:18,833 --> 00:00:25,625
+Now I ask, “Is it in stock?” The chatbot remembers the Air and checks inventory. Eight are available.
+
+5
+00:00:25,625 --> 00:00:32,833
+What about the Pro? I changed the laptop, but the chatbot kept the stock question. The Pro is sold
+out.
+
+6
+00:00:32,833 --> 00:00:39,375
+The comparison tool shows both laptops together. The Pro has twice the memory and twice the
+storage.
+
+7
+00:00:39,375 --> 00:00:45,917
+When I give an order number, the tracking tool checks the demo order records. This order has
+shipped.
+
+8
+00:00:45,917 --> 00:00:52,417
+I dropped my laptop. Is that covered? The warranty tool says no and shows the policy file.
+
+9
+00:00:52,417 --> 00:00:59,208
+For a broken keyboard, the chatbot creates a local support ticket. The customer gets a ticket number.
+
+10
+00:00:59,208 --> 00:01:06,875
+For a Wi-Fi problem, Qwen gives three steps and cites the troubleshooting guide. You can check the
+instructions yourself.
+
+11
+00:01:06,875 --> 00:01:12,917
+Here's the dashboard. It lets the support team test questions before customers ask them.
+
+12
+00:01:12,917 --> 00:01:20,333
+The two models are Qwen and SmolLM2. Both have been trained on examples of NovaTech support
+conversations.
+
+13
+00:01:20,333 --> 00:01:27,958
+I select both models, leave document search on, and turn off tools. Let's ask where the recycling
+desk is.
+
+14
+00:01:27,958 --> 00:01:34,458
+Both models say Cedar Hall, Room 12. The reference above their answers confirms the location.
+
+15
+00:01:34,458 --> 00:01:41,667
+Now let's add a workshop guide. It says registration closes Friday and the robotics workshop is in
+Maple Hall.
+
+16
+00:01:41,667 --> 00:01:45,042
+I choose the file and click Upload and index.
+
+17
+00:01:45,042 --> 00:01:52,417
+The app splits the guide into two searchable sections. We can use the new information without
+training either model again.
+
+18
+00:01:52,417 --> 00:01:57,458
+With both models selected, I ask, “Where is the robotics workshop?”
+
+19
+00:01:57,458 --> 00:02:04,792
+Both models find Maple Hall. Look above the answers. The source names the uploaded file and its
+Venue section.
+
+20
+00:02:04,792 --> 00:02:12,833
+We tested five setups on the same 170 English questions. Looking up company documents
+improved both models.
+
+21
+00:02:12,833 --> 00:02:21,417
+With memory, tools and answer checks, both versions got 165 questions right. Qwen was faster on
+this Mac.
+
+22
+00:02:21,417 --> 00:02:28,875
+Both missed five questions. For example, a customer asked for a shipping quote and got the product
+price instead.
+
+23
+00:02:28,875 --> 00:02:36,875
+These scores describe a repeat test on accessories. Real customer questions may be different. The
+full report is on GitHub.
