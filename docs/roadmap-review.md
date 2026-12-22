@@ -1,6 +1,6 @@
 # ProductMind AI · Final roadmap review
 
-The [original project brief](https://chatgpt.com/s/t_6b12883a82d081919f7e329238a9852e) lists ten deliverables in section 10. All ten have artifacts. The controlled epoch comparison is complete. A comparable hallucination rate across the five setups remains open.
+The [original project brief](https://chatgpt.com/s/t_6b12883a82d081919f7e329238a9852e) lists ten deliverables in section 10. All ten have artifacts. The controlled epoch comparison is complete. The [five-way hallucination review](../training/evaluation/hallucinations/README.md) now covers both released models.
 
 ## Deliverables
 
@@ -30,10 +30,10 @@ All six example scenarios in section 2 were exercised through the Docker chat in
 | Order tracking | Requested an order ID and reported NT-2102 as shipped. |
 | Screen damage | Requested the model and checked the cause. A dropped Air was excluded under the cited warranty. |
 
-## Outstanding evidence and scope
+## Evidence and limits
 
 - **Week 2 training experiments.** The implementation trains low-rank adapters on 4-bit MLX bases. Learning rates and batch sizes have [recorded trials](../training/evaluation/clean-v2/selection.json). The [controlled one- versus two-epoch study](../training/evaluation/epochs/README.md) found lower validation loss after two passes for both models. The brief names LoRA and QLoRA. This implementation uses quantized LoRA throughout. A separate full-precision LoRA comparison is undocumented, and the brief does not explicitly require that comparison.
-- **Week 5 and section 9 evaluation.** Correctness includes a judgment of whether each reply addressed the request. Retrieval counts target product codes in retrieved passages. Tool success on the five-way set covers product search only. The report includes latency, peak process memory, MLX allocation and loss curves. On Apple Silicon the two memory measures overlap. [Earlier selection tests](../training/evaluation/step8/README.md) counted unsupported replies. The five-way report screens some numbers and product codes only. A comparable hallucination rate still requires checking factual claims against evidence in each setup, counting replies with unsupported claims and reporting the denominator separately from wrong or incomplete answers.
+- **Week 5 and section 9 evaluation.** Correctness includes a judgment of whether each reply addressed the request. Retrieval counts target product codes in retrieved passages. Tool success on the five-way set covers product search only. The report includes latency, peak process memory, MLX allocation and loss curves. On Apple Silicon the two memory measures overlap. [Earlier selection tests](../training/evaluation/step8/README.md) counted unsupported replies. The five-way report screens some numbers and product codes only. The [Step 16 review](../training/evaluation/hallucinations/README.md) assesses unsupported claims separately from other errors across all 1,700 replies. One AI reviewer supplied the labels. Independent review and fresh customer questions would strengthen the evidence.
 - **Interpreting results.** Both full chatbots scored 165/170 on a repeated accessory test. The [five shared misses](../training/evaluation/step11/README.md#five-misses-shared-by-both-chatbots) include a lost quantity, two compatibility lookups, one escalation and a shipping quote. This result includes shared rules and tools. It cannot establish accuracy on new customers.
 - **Deployment.** Docker serves the web application on the Mac and needs the Mac worker and Ollama running. A public hosted chatbot is outside the required Week 6 checklist. NovaTech-specific rules still need adaptation for other companies. Section 5 suggests a technology stack. This implementation uses HTML and JavaScript, Python and MLX.
 

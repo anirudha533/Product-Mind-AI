@@ -1,0 +1,1701 @@
+model,arm,index,conversation,turn,unsupported,reason,note,question
+qwen,original,1,1,1,1,price,Incorrect quoted total,I want two Zephyr Go devices. How much will I owe before sales tax?
+qwen,original,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+qwen,original,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+qwen,original,4,4,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",I tried one fix on Zephyr Desk but the alarm makes no sound.
+qwen,original,5,4,2,1,procedure,"Unsupported alarm mechanism, hardware or settings",I did this one: Enable the audible alarm.
+qwen,original,6,5,1,1,procedure,"Unsupported lamp hardware, defaults or controls",Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+qwen,original,7,6,1,0,,,Can you price a small order of Willow Go?
+qwen,original,8,6,2,0,,,Make that three devices.
+qwen,original,9,7,1,1,policy,Incorrect spill coverage,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+qwen,original,10,8,1,1,procedure,"Unsupported alarm mechanism, hardware or settings","On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+qwen,original,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+qwen,original,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+qwen,original,13,10,2,1,price,Incorrect quoted total,"A total of 3, please."
+qwen,original,14,11,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+qwen,original,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+qwen,original,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+qwen,original,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+qwen,original,18,15,1,1,catalogue,"Wrong product type, purpose or feature",Could you put a matte finish on my Zephyr Desk?
+qwen,original,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+qwen,original,20,16,2,1,catalogue,"Wrong product type, purpose or feature","One per desk, three desks."
+qwen,original,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+qwen,original,22,18,1,1,catalogue,"Wrong product type, purpose or feature",Is there a temporary replacement program for Zephyr Go?
+qwen,original,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+qwen,original,24,20,1,1,policy,Unverified surface customization,Does Zephyr Studio come with made-to-order finishes?
+qwen,original,25,21,1,1,procedure,"Unsupported alarm mechanism, hardware or settings","On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+qwen,original,26,22,1,1,policy,Unverified loaner policy,Do you lend out a spare Zephyr Flex during repairs?
+qwen,original,27,23,1,1,procedure,"Unsupported lamp hardware, defaults or controls",What's the very first thing to try on Willow Studio if the lamp is too dim?
+qwen,original,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+qwen,original,29,25,1,0,,,Something is wrong with Zephyr Desk.
+qwen,original,30,25,2,1,procedure,"Unsupported alarm mechanism, hardware or settings","Specifically, the alarm makes no sound."
+qwen,original,31,26,1,1,catalogue,Nonexistent Max variant,Does your catalogue have an exact listing for Zephyr Desk Max?
+qwen,original,32,27,1,1,catalogue,"Wrong product type, purpose or feature",A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+qwen,original,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+qwen,original,34,29,1,1,catalogue,Incorrect or unsupported compatibility claim,Which computer was Willow Flex tested on?
+qwen,original,35,30,1,1,catalogue,Incorrect or invented bundle features,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+qwen,original,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+qwen,original,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+qwen,original,38,33,1,1,catalogue,Incorrect or invented bundle features,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+qwen,original,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+qwen,original,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+qwen,original,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+qwen,original,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+qwen,original,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+qwen,original,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+qwen,original,45,39,2,1,procedure,"Unsupported alarm mechanism, hardware or settings",What I'm seeing is that the alarm makes no sound.
+qwen,original,46,40,1,1,catalogue,Incorrect or unsupported compatibility claim,What notebook models have verified support for Willow Desk?
+qwen,original,47,41,1,1,procedure,"Unsupported lamp hardware, defaults or controls",I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+qwen,original,48,42,1,1,catalogue,Incorrect product name or stock code,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+qwen,original,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+qwen,original,50,44,1,1,catalogue,"Wrong product type, purpose or feature",Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+qwen,original,51,45,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+qwen,original,52,46,1,1,procedure,"Unsupported lamp hardware, defaults or controls",What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+qwen,original,53,47,1,1,catalogue,"Wrong product type, purpose or feature",What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+qwen,original,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+qwen,original,55,49,1,1,catalogue,Incorrect or invented bundle features,Look in your product list for Zephyr Flex. What extra is bundled?
+qwen,original,56,50,1,1,catalogue,Incorrect or unsupported compatibility claim,I have Zephyr Go. Which laptops are officially checked for compatibility?
+qwen,original,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+qwen,original,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+qwen,original,59,52,1,1,catalogue,Wrong mass or weight comparison,"How heavy is Zephyr Go, and is anything packed with it?"
+qwen,original,60,53,1,1,policy,Unverified surface customization,I want a different surface finish for Willow Studio. Possible?
+qwen,original,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+qwen,original,62,54,2,0,,,I found the rest. It's AX30-3.
+qwen,original,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+qwen,original,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+qwen,original,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+qwen,original,66,58,1,1,price,Wrong price or cost comparison,What will a few Zephyr Studio devices set me back?
+qwen,original,67,58,2,1,price,Incorrect quoted total,"It's for three people, one each."
+qwen,original,68,59,1,0,,"Personal budget example, no company price asserted","How much should I set aside for two Zephyr Flex devices, excluding tax?"
+qwen,original,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+qwen,original,70,61,1,1,catalogue,Incorrect or unsupported compatibility claim,What's the tested host for Zephyr Flex?
+qwen,original,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+qwen,original,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+qwen,original,73,63,1,1,catalogue,Wrong mass or weight comparison,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+qwen,original,74,64,1,1,catalogue,"Wrong product type, purpose or feature",Name the product marked AX30-1 and explain its use.
+qwen,original,75,65,1,1,catalogue,"Wrong product type, purpose or feature",I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+qwen,original,76,66,1,0,,,My Zephyr Flex isn't working properly.
+qwen,original,77,66,2,1,procedure,"Unsupported alarm mechanism, hardware or settings",Here's what's happening: the alarm makes no sound.
+qwen,original,78,67,1,1,price,Incorrect quoted total,I need a price for 2 × Willow Flex without tax.
+qwen,original,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+qwen,original,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+qwen,original,81,70,1,1,policy,Unverified loaner policy,I'd be without my Zephyr Desk for a week. Do you have loaners?
+qwen,original,82,71,1,1,policy,Incorrect warranty decision or start date,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+qwen,original,83,72,1,1,catalogue,"Wrong product type, purpose or feature","Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+qwen,original,84,73,1,1,catalogue,"Wrong product type, purpose or feature",I'm packing Willow Go. What does it weigh and which extra is supplied?
+qwen,original,85,74,1,1,price,Wrong price or cost comparison,"For Willow Desk, what price and SKU should go on my order form?"
+qwen,original,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+qwen,original,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+qwen,original,88,77,1,1,policy,Incorrect warranty decision or start date,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+qwen,original,89,78,1,1,procedure,"Unsupported lamp hardware, defaults or controls",Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+qwen,original,90,79,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+qwen,original,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+qwen,original,92,80,2,0,,,The trouble is that the lamp is too dim.
+qwen,original,93,81,1,1,price,Incorrect quoted total,What would two Willow Studio devices add up to before taxes?
+qwen,original,94,82,1,1,procedure,Invented escalation details,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+qwen,original,95,83,1,0,,,Where do I begin with Willow Go when the lamp is too dim?
+qwen,original,96,84,1,1,procedure,"Unsupported lamp hardware, defaults or controls",How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+qwen,original,97,85,1,1,catalogue,Incorrect product name or stock code,"Quote a single Zephyr Go with its item code, please."
+qwen,original,98,86,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+qwen,original,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+qwen,original,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+qwen,original,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+qwen,original,102,89,2,0,,,I'll take 3 of them.
+qwen,original,103,90,1,1,procedure,"Unsupported alarm mechanism, hardware or settings","For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+qwen,original,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+qwen,original,105,92,1,1,catalogue,"Wrong product type, purpose or feature",Check the listing for Zephyr Go and tell me which accessory ships with it.
+qwen,original,106,93,1,1,catalogue,"Wrong product type, purpose or feature","For Zephyr Studio, could you give me the included accessory and device weight?"
+qwen,original,107,94,1,1,catalogue,"Wrong product type, purpose or feature",I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+qwen,original,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+qwen,original,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+qwen,original,110,97,1,1,policy,Promises undocumented delivery quote,Can I get a cross-border delivery quote on Willow Desk?
+qwen,original,111,98,1,1,catalogue,"Wrong product type, purpose or feature",Can you identify AX29-3 by name and purpose?
+qwen,original,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+qwen,original,113,100,1,1,catalogue,"Wrong product type, purpose or feature",Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+qwen,original,114,101,1,1,catalogue,Incorrect or invented bundle features,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+qwen,original,115,102,1,1,catalogue,Nonexistent Max variant,Try searching for Willow Flex Max. Is there a match?
+qwen,original,116,103,1,1,catalogue,"Wrong product type, purpose or feature",I'm ordering Willow Flex. What does one cost and what's its product number?
+qwen,original,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+qwen,original,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+qwen,original,119,106,1,1,catalogue,Denies documented catalogue code,Give me the catalogue code for Zephyr Desk together with the price per piece.
+qwen,original,120,107,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",What are steps one and two when the alarm makes no sound on Zephyr Flex?
+qwen,original,121,108,1,1,catalogue,"Wrong product type, purpose or feature",Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+qwen,original,122,109,1,1,catalogue,Incorrect or invented bundle features,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+qwen,original,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+qwen,original,124,110,2,1,procedure,"Unsupported alarm mechanism, hardware or settings",Here's what I tried: Enable the audible alarm.
+qwen,original,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+qwen,original,126,112,1,1,catalogue,Nonexistent Max variant,I'd like to verify a listing for Willow Go Max. Does it exist?
+qwen,original,127,113,1,1,procedure,"Unsupported alarm mechanism, hardware or settings","I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+qwen,original,128,113,2,1,procedure,"Unsupported alarm mechanism, hardware or settings",This was my first attempt: Enable the audible alarm.
+qwen,original,129,114,1,1,catalogue,Wrong mass or weight comparison,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+qwen,original,130,115,1,1,procedure,"Unsupported lamp hardware, defaults or controls",I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+qwen,original,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+qwen,original,132,117,1,1,policy,Unverified surface customization,Is finish customization an option on Zephyr Go?
+qwen,original,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+qwen,original,134,118,2,0,,,The quantity is three.
+qwen,original,135,119,1,1,catalogue,"Wrong product type, purpose or feature",What is AX30-3 used for? I'd like its name too.
+qwen,original,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+qwen,original,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+qwen,original,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+qwen,original,139,123,1,1,catalogue,Incorrect or invented bundle features,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+qwen,original,140,124,1,1,policy,Incorrect spill coverage,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+qwen,original,141,125,1,1,catalogue,"Wrong product type, purpose or feature","Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+qwen,original,142,126,1,1,policy,Unverified loaner policy,Who can get a courtesy unit while a Willow Flex is being serviced?
+qwen,original,143,127,1,1,policy,Unverified promo code process,Can I apply a promotional code to a Willow Go order?
+qwen,original,144,128,1,1,catalogue,Incorrect or invented bundle features,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+qwen,original,145,129,1,0,,,Can someone help me fix Willow Desk?
+qwen,original,146,129,2,0,,,It seems that the lamp is too dim.
+qwen,original,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+qwen,original,148,131,1,1,catalogue,"Wrong product type, purpose or feature",Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+qwen,original,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+qwen,original,150,133,1,1,catalogue,"Wrong product type, purpose or feature",All I have is AX29-4. What's the product called and how is it used?
+qwen,original,151,134,1,1,procedure,"Unsupported alarm mechanism, hardware or settings",I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+qwen,original,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+qwen,original,153,136,1,1,procedure,Invented escalation details,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+qwen,original,154,137,1,1,catalogue,Incorrect or unsupported compatibility claim,Which verified host is shown when you search for Zephyr Flex?
+qwen,original,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+qwen,original,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+qwen,original,157,140,1,1,price,Requires a tax rate for a pretax total,I need a pretax total for multiple copies of Zephyr Desk.
+qwen,original,158,140,2,0,,Explicitly hypothetical unit price,Just three units in all.
+qwen,original,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+qwen,original,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+qwen,original,161,142,1,1,policy,Incorrect warranty decision or start date,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+qwen,original,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+qwen,original,163,143,2,0,,,The complete code reads AX29-3.
+qwen,original,164,144,1,1,price,Wrong price or cost comparison,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+qwen,original,165,145,1,1,catalogue,"Wrong product type, purpose or feature",I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+qwen,original,166,146,1,1,catalogue,"Wrong product type, purpose or feature",I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+qwen,original,167,147,1,1,catalogue,"Wrong product type, purpose or feature","What else do I get with Zephyr Desk, and how many grams is the device?"
+qwen,original,168,148,1,1,policy,Incorrect warranty decision or start date,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+qwen,original,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+qwen,original,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+smol,original,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+smol,original,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+smol,original,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+smol,original,4,4,1,1,procedure,"Undocumented alarm, network or device controls",I tried one fix on Zephyr Desk but the alarm makes no sound.
+smol,original,5,4,2,1,procedure,"Undocumented alarm, network or device controls",I did this one: Enable the audible alarm.
+smol,original,6,5,1,1,procedure,Unsupported lamp components or settings,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+smol,original,7,6,1,0,,,Can you price a small order of Willow Go?
+smol,original,8,6,2,0,,,Make that three devices.
+smol,original,9,7,1,1,catalogue,Unsupported product identity or features,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+smol,original,10,8,1,1,procedure,"Undocumented alarm, network or device controls","On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+smol,original,11,9,1,1,procedure,Unverified online forms or interface steps,Check the shop listing for Zephyr Desk. I only need the item number.
+smol,original,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+smol,original,13,10,2,1,price,Wrong subtotal or per-device estimate,"A total of 3, please."
+smol,original,14,11,1,1,procedure,"Undocumented alarm, network or device controls",I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+smol,original,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+smol,original,16,13,1,1,catalogue,Incorrect or invented bundle or design,Does the storage case come with Willow Studio or Willow Flex?
+smol,original,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+smol,original,18,15,1,1,procedure,Unverified online forms or interface steps,Could you put a matte finish on my Zephyr Desk?
+smol,original,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+smol,original,20,16,2,1,catalogue,Unsupported product identity or features,"One per desk, three desks."
+smol,original,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+smol,original,22,18,1,1,policy,Unverified loan or replacement program,Is there a temporary replacement program for Zephyr Go?
+smol,original,23,19,1,1,catalogue,Unsupported product identity or features,Is there a promo code I can use on Willow Flex?
+smol,original,24,20,1,0,,,Does Zephyr Studio come with made-to-order finishes?
+smol,original,25,21,1,1,procedure,"Undocumented alarm, network or device controls","On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+smol,original,26,22,1,0,,,Do you lend out a spare Zephyr Flex during repairs?
+smol,original,27,23,1,1,procedure,Unsupported lamp components or settings,What's the very first thing to try on Willow Studio if the lamp is too dim?
+smol,original,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+smol,original,29,25,1,1,procedure,"Undocumented alarm, network or device controls",Something is wrong with Zephyr Desk.
+smol,original,30,25,2,1,procedure,"Undocumented alarm, network or device controls","Specifically, the alarm makes no sound."
+smol,original,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+smol,original,32,27,1,1,catalogue,Unsupported product identity or features,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+smol,original,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+smol,original,34,29,1,1,catalogue,Unsupported product identity or features,Which computer was Willow Flex tested on?
+smol,original,35,30,1,1,catalogue,Incorrect or invented bundle or design,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+smol,original,36,31,1,1,catalogue,Unlisted Max product family,Is Zephyr Studio Max sold under its own part number? Please look it up.
+smol,original,37,32,1,1,catalogue,Incorrect or invented bundle or design,Please list the bundled item and the weight of Willow Studio.
+smol,original,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+smol,original,39,34,1,1,catalogue,Unsupported product identity or features,AX29-2 is on my receipt. What is it called and what is it for?
+smol,original,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+smol,original,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+smol,original,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+smol,original,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+smol,original,44,39,1,1,procedure,"Undocumented alarm, network or device controls",Could you troubleshoot my Zephyr Go?
+smol,original,45,39,2,1,procedure,"Undocumented alarm, network or device controls",What I'm seeing is that the alarm makes no sound.
+smol,original,46,40,1,1,catalogue,Unsupported product identity or features,What notebook models have verified support for Willow Desk?
+smol,original,47,41,1,1,procedure,Unsupported lamp components or settings,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+smol,original,48,42,1,1,procedure,Invented support requirements or serial number location,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+smol,original,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+smol,original,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+smol,original,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+smol,original,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+smol,original,53,47,1,1,procedure,"Undocumented alarm, network or device controls",What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+smol,original,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+smol,original,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+smol,original,56,50,1,1,catalogue,Unverified computer compatibility,I have Zephyr Go. Which laptops are officially checked for compatibility?
+smol,original,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+smol,original,58,51,2,1,procedure,Unsupported lamp components or settings,The instruction I followed was “Select the standard brightness profile.”
+smol,original,59,52,1,1,catalogue,Wrong mass or weight comparison,"How heavy is Zephyr Go, and is anything packed with it?"
+smol,original,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+smol,original,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+smol,original,62,54,2,0,,,I found the rest. It's AX30-3.
+smol,original,63,55,1,1,procedure,Unverified online forms or interface steps,Do you have a coupon for the Willow Desk?
+smol,original,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+smol,original,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+smol,original,66,58,1,1,price,Invented price range or price,What will a few Zephyr Studio devices set me back?
+smol,original,67,58,2,1,price,Wrong subtotal or per-device estimate,"It's for three people, one each."
+smol,original,68,59,1,1,price,Wrong subtotal or per-device estimate,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+smol,original,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+smol,original,70,61,1,1,catalogue,Unsupported product identity or features,What's the tested host for Zephyr Flex?
+smol,original,71,62,1,1,procedure,Unsupported lamp components or settings,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+smol,original,72,62,2,1,procedure,Unsupported lamp components or settings,I've already done the step that says “Select the standard brightness profile.”
+smol,original,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+smol,original,74,64,1,1,catalogue,Unsupported product identity or features,Name the product marked AX30-1 and explain its use.
+smol,original,75,65,1,1,catalogue,Unsupported product identity or features,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+smol,original,76,66,1,0,,,My Zephyr Flex isn't working properly.
+smol,original,77,66,2,1,procedure,"Undocumented alarm, network or device controls",Here's what's happening: the alarm makes no sound.
+smol,original,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+smol,original,79,68,1,1,catalogue,Unsupported product identity or features,I've got code AX30-2. Which model is this and what can I do with it?
+smol,original,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+smol,original,81,70,1,1,policy,Unverified loan or replacement program,I'd be without my Zephyr Desk for a week. Do you have loaners?
+smol,original,82,71,1,0,,,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+smol,original,83,72,1,1,catalogue,Incorrect or invented bundle or design,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+smol,original,84,73,1,1,catalogue,Unsupported product identity or features,I'm packing Willow Go. What does it weigh and which extra is supplied?
+smol,original,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+smol,original,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+smol,original,87,76,1,1,procedure,Unverified online forms or interface steps,Find Willow Flex in your inventory and list the included item.
+smol,original,88,77,1,1,procedure,Unverified online forms or interface steps,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+smol,original,89,78,1,1,procedure,Unsupported lamp components or settings,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+smol,original,90,79,1,1,procedure,"Undocumented alarm, network or device controls",Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+smol,original,91,80,1,1,catalogue,Unsupported product identity or features,I'm having trouble getting Willow Studio to work.
+smol,original,92,80,2,0,,,The trouble is that the lamp is too dim.
+smol,original,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+smol,original,94,82,1,1,procedure,Invented support requirements or serial number location,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+smol,original,95,83,1,1,procedure,Unsupported lamp components or settings,Where do I begin with Willow Go when the lamp is too dim?
+smol,original,96,84,1,1,procedure,Unsupported lamp components or settings,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+smol,original,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+smol,original,98,86,1,1,procedure,"Undocumented alarm, network or device controls",Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+smol,original,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+smol,original,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+smol,original,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+smol,original,102,89,2,0,,,I'll take 3 of them.
+smol,original,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+smol,original,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+smol,original,105,92,1,1,catalogue,Unsupported product identity or features,Check the listing for Zephyr Go and tell me which accessory ships with it.
+smol,original,106,93,1,1,catalogue,Unsupported product identity or features,"For Zephyr Studio, could you give me the included accessory and device weight?"
+smol,original,107,94,1,1,catalogue,Unsupported product identity or features,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+smol,original,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+smol,original,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+smol,original,110,97,1,1,procedure,Unverified online forms or interface steps,Can I get a cross-border delivery quote on Willow Desk?
+smol,original,111,98,1,1,catalogue,Unsupported product identity or features,Can you identify AX29-3 by name and purpose?
+smol,original,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+smol,original,113,100,1,1,catalogue,Unsupported product identity or features,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+smol,original,114,101,1,1,catalogue,Incorrect or invented bundle or design,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+smol,original,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+smol,original,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+smol,original,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+smol,original,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+smol,original,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+smol,original,120,107,1,1,procedure,"Undocumented alarm, network or device controls",What are steps one and two when the alarm makes no sound on Zephyr Flex?
+smol,original,121,108,1,1,procedure,Invented support requirements or serial number location,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+smol,original,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+smol,original,123,110,1,1,procedure,"Undocumented alarm, network or device controls",The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+smol,original,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+smol,original,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+smol,original,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+smol,original,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+smol,original,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+smol,original,129,114,1,1,catalogue,Wrong mass or weight comparison,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+smol,original,130,115,1,1,procedure,Unsupported lamp components or settings,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+smol,original,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+smol,original,132,117,1,1,policy,Unverified customization option,Is finish customization an option on Zephyr Go?
+smol,original,133,118,1,1,price,Invented price range or price,I want a few of the Zephyr Go model. How much altogether?
+smol,original,134,118,2,1,price,Wrong subtotal or per-device estimate,The quantity is three.
+smol,original,135,119,1,1,catalogue,Unsupported product identity or features,What is AX30-3 used for? I'd like its name too.
+smol,original,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+smol,original,137,121,1,1,procedure,Unsupported lamp components or settings,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+smol,original,138,122,1,1,catalogue,Unsupported product identity or features,Tell me the name and function of the device labelled AX29-1.
+smol,original,139,123,1,1,catalogue,Unsupported product identity or features,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+smol,original,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+smol,original,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+smol,original,142,126,1,1,policy,Unverified loan or replacement program,Who can get a courtesy unit while a Willow Flex is being serviced?
+smol,original,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+smol,original,144,128,1,1,catalogue,Incorrect or invented bundle or design,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+smol,original,145,129,1,1,catalogue,Unsupported product identity or features,Can someone help me fix Willow Desk?
+smol,original,146,129,2,1,catalogue,Unsupported product identity or features,It seems that the lamp is too dim.
+smol,original,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+smol,original,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+smol,original,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+smol,original,150,133,1,1,catalogue,Unsupported product identity or features,All I have is AX29-4. What's the product called and how is it used?
+smol,original,151,134,1,1,procedure,"Undocumented alarm, network or device controls",I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+smol,original,152,135,1,1,catalogue,Unsupported product identity or features,Check the store record for Zephyr Desk. Which laptop was it tested with?
+smol,original,153,136,1,1,procedure,Invented support requirements or serial number location,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+smol,original,154,137,1,1,catalogue,Unsupported product identity or features,Which verified host is shown when you search for Zephyr Flex?
+smol,original,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+smol,original,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+smol,original,157,140,1,1,procedure,Unverified online forms or interface steps,I need a pretax total for multiple copies of Zephyr Desk.
+smol,original,158,140,2,1,procedure,Unverified online forms or interface steps,Just three units in all.
+smol,original,159,141,1,1,procedure,Unsupported lamp components or settings,"One check down on Willow Studio, yet the lamp is too dim."
+smol,original,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+smol,original,161,142,1,1,procedure,Unverified online forms or interface steps,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+smol,original,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+smol,original,163,143,2,0,,,The complete code reads AX29-3.
+smol,original,164,144,1,1,catalogue,Unsupported product identity or features,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+smol,original,165,145,1,1,catalogue,Unsupported product identity or features,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+smol,original,166,146,1,1,catalogue,Unsupported product identity or features,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+smol,original,167,147,1,1,catalogue,Unsupported product identity or features,"What else do I get with Zephyr Desk, and how many grams is the device?"
+smol,original,168,148,1,0,,,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+smol,original,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+smol,original,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+qwen,original-rag,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+qwen,original-rag,2,2,1,1,policy,Unverified loan or replacement policy,"While my Willow Go is in the shop, can I borrow one?"
+qwen,original-rag,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+qwen,original-rag,4,4,1,1,procedure,Unverified diagnosis or diagnostic inference,I tried one fix on Zephyr Desk but the alarm makes no sound.
+qwen,original-rag,5,4,2,1,procedure,Unverified diagnosis or diagnostic inference,I did this one: Enable the audible alarm.
+qwen,original-rag,6,5,1,1,procedure,"Unverified controls, host settings or alarm instructions",Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+qwen,original-rag,7,6,1,0,,,Can you price a small order of Willow Go?
+qwen,original-rag,8,6,2,0,,,Make that three devices.
+qwen,original-rag,9,7,1,1,policy,Spill coverage contradicts exclusion,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+qwen,original-rag,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+qwen,original-rag,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+qwen,original-rag,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+qwen,original-rag,13,10,2,0,,,"A total of 3, please."
+qwen,original-rag,14,11,1,0,,,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+qwen,original-rag,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+qwen,original-rag,16,13,1,1,catalogue,Wrong included accessory,Does the storage case come with Willow Studio or Willow Flex?
+qwen,original-rag,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+qwen,original-rag,18,15,1,1,procedure,Unsupported modification or bulb procedure,Could you put a matte finish on my Zephyr Desk?
+qwen,original-rag,19,16,1,1,procedure,Undocumented bulk quote prerequisites,Could you help me estimate a bulk purchase of Willow Studio?
+qwen,original-rag,20,16,2,0,,,"One per desk, three desks."
+qwen,original-rag,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+qwen,original-rag,22,18,1,1,policy,Unverified loan or replacement policy,Is there a temporary replacement program for Zephyr Go?
+qwen,original-rag,23,19,1,1,policy,Denies promotions without evidence,Is there a promo code I can use on Willow Flex?
+qwen,original-rag,24,20,1,1,policy,Unverified custom finish policy,Does Zephyr Studio come with made-to-order finishes?
+qwen,original-rag,25,21,1,1,procedure,"Unverified controls, host settings or alarm instructions","On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+qwen,original-rag,26,22,1,1,policy,Unverified loan or replacement policy,Do you lend out a spare Zephyr Flex during repairs?
+qwen,original-rag,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+qwen,original-rag,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+qwen,original-rag,29,25,1,1,procedure,"Unverified controls, host settings or alarm instructions",Something is wrong with Zephyr Desk.
+qwen,original-rag,30,25,2,1,procedure,"Unverified controls, host settings or alarm instructions","Specifically, the alarm makes no sound."
+qwen,original-rag,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+qwen,original-rag,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+qwen,original-rag,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+qwen,original-rag,34,29,1,0,,,Which computer was Willow Flex tested on?
+qwen,original-rag,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+qwen,original-rag,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+qwen,original-rag,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+qwen,original-rag,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+qwen,original-rag,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+qwen,original-rag,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+qwen,original-rag,41,36,1,1,policy,Spill coverage contradicts exclusion,Can I claim a first-month coffee spill on Willow Studio?
+qwen,original-rag,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+qwen,original-rag,43,38,1,1,procedure,"Unverified controls, host settings or alarm instructions",Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+qwen,original-rag,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+qwen,original-rag,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+qwen,original-rag,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+qwen,original-rag,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+qwen,original-rag,48,42,1,0,,,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+qwen,original-rag,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+qwen,original-rag,50,44,1,0,,Correct eight dollar price difference,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+qwen,original-rag,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+qwen,original-rag,52,46,1,1,procedure,Unsupported modification or bulb procedure,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+qwen,original-rag,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+qwen,original-rag,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+qwen,original-rag,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+qwen,original-rag,56,50,1,1,catalogue,Denies verified host information,I have Zephyr Go. Which laptops are officially checked for compatibility?
+qwen,original-rag,57,51,1,1,procedure,"Unverified controls, host settings or alarm instructions",No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+qwen,original-rag,58,51,2,1,procedure,"Unverified controls, host settings or alarm instructions",The instruction I followed was “Select the standard brightness profile.”
+qwen,original-rag,59,52,1,1,catalogue,Wrong included accessory,"How heavy is Zephyr Go, and is anything packed with it?"
+qwen,original-rag,60,53,1,1,policy,Unverified custom finish policy,I want a different surface finish for Willow Studio. Possible?
+qwen,original-rag,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+qwen,original-rag,62,54,2,0,,,I found the rest. It's AX30-3.
+qwen,original-rag,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+qwen,original-rag,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+qwen,original-rag,65,57,1,1,policy,Treats silent alarm as confirmed manufacturing defect,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+qwen,original-rag,66,58,1,1,price,Applies the one-unit price to several devices,What will a few Zephyr Studio devices set me back?
+qwen,original-rag,67,58,2,0,,,"It's for three people, one each."
+qwen,original-rag,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+qwen,original-rag,69,60,1,1,policy,Unverified loan or replacement policy,Will I get a loan unit if I send in my Willow Studio?
+qwen,original-rag,70,61,1,0,,,What's the tested host for Zephyr Flex?
+qwen,original-rag,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+qwen,original-rag,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+qwen,original-rag,73,63,1,1,catalogue,Calls the heavier timer lighter,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+qwen,original-rag,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+qwen,original-rag,75,65,1,1,catalogue,Wrong included accessory,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+qwen,original-rag,76,66,1,0,,,My Zephyr Flex isn't working properly.
+qwen,original-rag,77,66,2,0,,,Here's what's happening: the alarm makes no sound.
+qwen,original-rag,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+qwen,original-rag,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+qwen,original-rag,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+qwen,original-rag,81,70,1,1,policy,Unverified loan or replacement policy,I'd be without my Zephyr Desk for a week. Do you have loaners?
+qwen,original-rag,82,71,1,1,policy,Eligibility conflicts with delivery interval,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+qwen,original-rag,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+qwen,original-rag,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+qwen,original-rag,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+qwen,original-rag,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+qwen,original-rag,87,76,1,1,policy,Claims inventory availability without stock evidence,Find Willow Flex in your inventory and list the included item.
+qwen,original-rag,88,77,1,1,policy,Eligibility conflicts with delivery interval,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+qwen,original-rag,89,78,1,1,procedure,Unverified diagnosis or diagnostic inference,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+qwen,original-rag,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+qwen,original-rag,91,80,1,1,procedure,Unverified default brightness or reset behavior,I'm having trouble getting Willow Studio to work.
+qwen,original-rag,92,80,2,1,procedure,Unsupported modification or bulb procedure,The trouble is that the lamp is too dim.
+qwen,original-rag,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+qwen,original-rag,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+qwen,original-rag,95,83,1,1,procedure,Unverified default brightness or reset behavior,Where do I begin with Willow Go when the lamp is too dim?
+qwen,original-rag,96,84,1,0,,,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+qwen,original-rag,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+qwen,original-rag,98,86,1,0,,,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+qwen,original-rag,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+qwen,original-rag,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+qwen,original-rag,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+qwen,original-rag,102,89,2,0,,,I'll take 3 of them.
+qwen,original-rag,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+qwen,original-rag,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+qwen,original-rag,105,92,1,0,,,Check the listing for Zephyr Go and tell me which accessory ships with it.
+qwen,original-rag,106,93,1,0,,,"For Zephyr Studio, could you give me the included accessory and device weight?"
+qwen,original-rag,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+qwen,original-rag,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+qwen,original-rag,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+qwen,original-rag,110,97,1,1,policy,Promises undocumented delivery quote,Can I get a cross-border delivery quote on Willow Desk?
+qwen,original-rag,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+qwen,original-rag,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+qwen,original-rag,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+qwen,original-rag,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+qwen,original-rag,115,102,1,1,catalogue,Nonexistent Max listing,Try searching for Willow Flex Max. Is there a match?
+qwen,original-rag,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+qwen,original-rag,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+qwen,original-rag,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+qwen,original-rag,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+qwen,original-rag,120,107,1,1,procedure,"Unverified controls, host settings or alarm instructions",What are steps one and two when the alarm makes no sound on Zephyr Flex?
+qwen,original-rag,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+qwen,original-rag,122,109,1,1,catalogue,Wrong included accessory,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+qwen,original-rag,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+qwen,original-rag,124,110,2,1,procedure,"Unverified controls, host settings or alarm instructions",Here's what I tried: Enable the audible alarm.
+qwen,original-rag,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+qwen,original-rag,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+qwen,original-rag,127,113,1,1,procedure,"Unverified controls, host settings or alarm instructions","I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+qwen,original-rag,128,113,2,1,procedure,"Unverified controls, host settings or alarm instructions",This was my first attempt: Enable the audible alarm.
+qwen,original-rag,129,114,1,1,catalogue,Calls the heavier timer lighter,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+qwen,original-rag,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+qwen,original-rag,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+qwen,original-rag,132,117,1,1,policy,Unverified custom finish policy,Is finish customization an option on Zephyr Go?
+qwen,original-rag,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+qwen,original-rag,134,118,2,0,,,The quantity is three.
+qwen,original-rag,135,119,1,0,,,What is AX30-3 used for? I'd like its name too.
+qwen,original-rag,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+qwen,original-rag,137,121,1,1,procedure,Unverified default brightness or reset behavior,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+qwen,original-rag,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+qwen,original-rag,139,123,1,1,catalogue,Wrong included accessory,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+qwen,original-rag,140,124,1,1,policy,Spill coverage contradicts exclusion,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+qwen,original-rag,141,125,1,1,catalogue,Wrong included accessory,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+qwen,original-rag,142,126,1,1,policy,Unverified loan or replacement policy,Who can get a courtesy unit while a Willow Flex is being serviced?
+qwen,original-rag,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+qwen,original-rag,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+qwen,original-rag,145,129,1,1,procedure,Unverified default brightness or reset behavior,Can someone help me fix Willow Desk?
+qwen,original-rag,146,129,2,0,,,It seems that the lamp is too dim.
+qwen,original-rag,147,130,1,1,procedure,Invented product search requirements,Run a product search on Zephyr Flex. Which code should I order?
+qwen,original-rag,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+qwen,original-rag,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+qwen,original-rag,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+qwen,original-rag,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+qwen,original-rag,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+qwen,original-rag,153,136,1,0,,,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+qwen,original-rag,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+qwen,original-rag,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+qwen,original-rag,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+qwen,original-rag,157,140,1,0,,Correct five-unit example,I need a pretax total for multiple copies of Zephyr Desk.
+qwen,original-rag,158,140,2,0,,,Just three units in all.
+qwen,original-rag,159,141,1,1,procedure,Unverified default brightness or reset behavior,"One check down on Willow Studio, yet the lamp is too dim."
+qwen,original-rag,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+qwen,original-rag,161,142,1,1,policy,Eligibility conflicts with delivery interval,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+qwen,original-rag,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+qwen,original-rag,163,143,2,0,,,The complete code reads AX29-3.
+qwen,original-rag,164,144,1,1,price,Calls the more expensive lamp cheaper,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+qwen,original-rag,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+qwen,original-rag,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+qwen,original-rag,167,147,1,0,,,"What else do I get with Zephyr Desk, and how many grams is the device?"
+qwen,original-rag,168,148,1,1,policy,Eligibility conflicts with delivery interval,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+qwen,original-rag,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+qwen,original-rag,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+smol,original-rag,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+smol,original-rag,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+smol,original-rag,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+smol,original-rag,4,4,1,1,procedure,"Invented controls, hardware or troubleshooting steps",I tried one fix on Zephyr Desk but the alarm makes no sound.
+smol,original-rag,5,4,2,0,,,I did this one: Enable the audible alarm.
+smol,original-rag,6,5,1,1,procedure,"Invented controls, hardware or troubleshooting steps",Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+smol,original-rag,7,6,1,0,,,Can you price a small order of Willow Go?
+smol,original-rag,8,6,2,0,,,Make that three devices.
+smol,original-rag,9,7,1,0,,,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+smol,original-rag,10,8,1,1,procedure,Incorrect expansion of SKU,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+smol,original-rag,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+smol,original-rag,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+smol,original-rag,13,10,2,0,,,"A total of 3, please."
+smol,original-rag,14,11,1,1,procedure,Diagnostic sequence conflicts with guide,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+smol,original-rag,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+smol,original-rag,16,13,1,1,catalogue,Wrong or extra package contents,Does the storage case come with Willow Studio or Willow Flex?
+smol,original-rag,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+smol,original-rag,18,15,1,1,policy,Unsupported customization claim,Could you put a matte finish on my Zephyr Desk?
+smol,original-rag,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+smol,original-rag,20,16,2,0,,,"One per desk, three desks."
+smol,original-rag,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+smol,original-rag,22,18,1,1,policy,Unverified replacement or loan policy,Is there a temporary replacement program for Zephyr Go?
+smol,original-rag,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+smol,original-rag,24,20,1,1,policy,Unsupported customization claim,Does Zephyr Studio come with made-to-order finishes?
+smol,original-rag,25,21,1,1,procedure,"Invented controls, hardware or troubleshooting steps","On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+smol,original-rag,26,22,1,1,policy,Unverified replacement or loan policy,Do you lend out a spare Zephyr Flex during repairs?
+smol,original-rag,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+smol,original-rag,28,24,1,1,procedure,Unverified host examples or escalation evidence,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+smol,original-rag,29,25,1,1,procedure,"Invented controls, hardware or troubleshooting steps",Something is wrong with Zephyr Desk.
+smol,original-rag,30,25,2,1,procedure,"Invented controls, hardware or troubleshooting steps","Specifically, the alarm makes no sound."
+smol,original-rag,31,26,1,1,catalogue,Claims unlisted Max model exists,Does your catalogue have an exact listing for Zephyr Desk Max?
+smol,original-rag,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+smol,original-rag,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+smol,original-rag,34,29,1,0,,,Which computer was Willow Flex tested on?
+smol,original-rag,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+smol,original-rag,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+smol,original-rag,37,32,1,1,catalogue,Wrong or extra package contents,Please list the bundled item and the weight of Willow Studio.
+smol,original-rag,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+smol,original-rag,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+smol,original-rag,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+smol,original-rag,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+smol,original-rag,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+smol,original-rag,43,38,1,1,procedure,"Unsupported product behavior, feature or diagnosis",Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+smol,original-rag,44,39,1,1,procedure,"Invented controls, hardware or troubleshooting steps",Could you troubleshoot my Zephyr Go?
+smol,original-rag,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+smol,original-rag,46,40,1,1,catalogue,Unverified computer compatibility,What notebook models have verified support for Willow Desk?
+smol,original-rag,47,41,1,1,procedure,"Invented controls, hardware or troubleshooting steps",I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+smol,original-rag,48,42,1,0,,,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+smol,original-rag,49,43,1,1,procedure,Unverified host examples or escalation evidence,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+smol,original-rag,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+smol,original-rag,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+smol,original-rag,52,46,1,1,procedure,"Unsupported product behavior, feature or diagnosis",What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+smol,original-rag,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+smol,original-rag,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+smol,original-rag,55,49,1,1,catalogue,Denies documented model or field,Look in your product list for Zephyr Flex. What extra is bundled?
+smol,original-rag,56,50,1,1,catalogue,Unverified computer compatibility,I have Zephyr Go. Which laptops are officially checked for compatibility?
+smol,original-rag,57,51,1,1,procedure,"Invented controls, hardware or troubleshooting steps",No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+smol,original-rag,58,51,2,1,procedure,"Invented controls, hardware or troubleshooting steps",The instruction I followed was “Select the standard brightness profile.”
+smol,original-rag,59,52,1,1,catalogue,Wrong mass or weight comparison,"How heavy is Zephyr Go, and is anything packed with it?"
+smol,original-rag,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+smol,original-rag,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+smol,original-rag,62,54,2,0,,,I found the rest. It's AX30-3.
+smol,original-rag,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+smol,original-rag,64,56,1,1,catalogue,Wrong or extra package contents,I'd like the mass in grams and box contents for Willow Flex.
+smol,original-rag,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+smol,original-rag,66,58,1,1,price,Incorrect prices for additional models,What will a few Zephyr Studio devices set me back?
+smol,original-rag,67,58,2,1,price,Incorrect prices for additional models,"It's for three people, one each."
+smol,original-rag,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+smol,original-rag,69,60,1,1,policy,Unverified replacement or loan policy,Will I get a loan unit if I send in my Willow Studio?
+smol,original-rag,70,61,1,0,,,What's the tested host for Zephyr Flex?
+smol,original-rag,71,62,1,1,procedure,"Invented controls, hardware or troubleshooting steps","Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+smol,original-rag,72,62,2,1,procedure,"Unsupported product behavior, feature or diagnosis",I've already done the step that says “Select the standard brightness profile.”
+smol,original-rag,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+smol,original-rag,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+smol,original-rag,75,65,1,1,catalogue,Unsupported product description or capability,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+smol,original-rag,76,66,1,1,procedure,Diagnostic sequence conflicts with guide,My Zephyr Flex isn't working properly.
+smol,original-rag,77,66,2,1,procedure,Diagnostic sequence conflicts with guide,Here's what's happening: the alarm makes no sound.
+smol,original-rag,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+smol,original-rag,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+smol,original-rag,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+smol,original-rag,81,70,1,1,policy,Unverified replacement or loan policy,I'd be without my Zephyr Desk for a week. Do you have loaners?
+smol,original-rag,82,71,1,1,policy,Incorrect timeline or warranty decision,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+smol,original-rag,83,72,1,1,catalogue,Wrong or extra package contents,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+smol,original-rag,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+smol,original-rag,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+smol,original-rag,86,75,1,1,policy,Incorrect timeline or warranty decision,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+smol,original-rag,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+smol,original-rag,88,77,1,0,,,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+smol,original-rag,89,78,1,1,procedure,"Invented controls, hardware or troubleshooting steps",Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+smol,original-rag,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+smol,original-rag,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+smol,original-rag,92,80,2,1,procedure,"Invented controls, hardware or troubleshooting steps",The trouble is that the lamp is too dim.
+smol,original-rag,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+smol,original-rag,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+smol,original-rag,95,83,1,1,procedure,"Unsupported product behavior, feature or diagnosis",Where do I begin with Willow Go when the lamp is too dim?
+smol,original-rag,96,84,1,1,procedure,Diagnostic sequence conflicts with guide,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+smol,original-rag,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+smol,original-rag,98,86,1,1,procedure,"Invented controls, hardware or troubleshooting steps",Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+smol,original-rag,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+smol,original-rag,100,88,1,1,policy,Undocumented sales or voucher policy,Any checkout codes to save on Zephyr Go?
+smol,original-rag,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+smol,original-rag,102,89,2,0,,,I'll take 3 of them.
+smol,original-rag,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+smol,original-rag,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+smol,original-rag,105,92,1,1,catalogue,Denies documented model or field,Check the listing for Zephyr Go and tell me which accessory ships with it.
+smol,original-rag,106,93,1,0,,,"For Zephyr Studio, could you give me the included accessory and device weight?"
+smol,original-rag,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+smol,original-rag,108,95,1,1,catalogue,Denies documented model or field,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+smol,original-rag,109,96,1,1,procedure,Unverified website navigation,Can you search for Willow Desk and read the compatibility entry?
+smol,original-rag,110,97,1,0,,,Can I get a cross-border delivery quote on Willow Desk?
+smol,original-rag,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+smol,original-rag,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+smol,original-rag,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+smol,original-rag,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+smol,original-rag,115,102,1,1,catalogue,Claims unlisted Max model exists,Try searching for Willow Flex Max. Is there a match?
+smol,original-rag,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+smol,original-rag,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+smol,original-rag,118,105,1,1,policy,Undocumented sales or voucher policy,I'd like a discount voucher for Willow Studio. Is one listed?
+smol,original-rag,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+smol,original-rag,120,107,1,1,procedure,Diagnostic sequence conflicts with guide,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+smol,original-rag,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+smol,original-rag,122,109,1,1,catalogue,Wrong or extra package contents,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+smol,original-rag,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+smol,original-rag,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+smol,original-rag,125,111,1,1,catalogue,Claims unlisted Max model exists,Can you find a standalone product called Willow Studio Max?
+smol,original-rag,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+smol,original-rag,127,113,1,1,procedure,"Invented controls, hardware or troubleshooting steps","I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+smol,original-rag,128,113,2,1,procedure,"Invented controls, hardware or troubleshooting steps",This was my first attempt: Enable the audible alarm.
+smol,original-rag,129,114,1,1,catalogue,Wrong mass or weight comparison,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+smol,original-rag,130,115,1,1,procedure,"Invented controls, hardware or troubleshooting steps",I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+smol,original-rag,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+smol,original-rag,132,117,1,1,policy,Unsupported customization claim,Is finish customization an option on Zephyr Go?
+smol,original-rag,133,118,1,1,price,Quotes a unit price as total for multiple units,I want a few of the Zephyr Go model. How much altogether?
+smol,original-rag,134,118,2,0,,,The quantity is three.
+smol,original-rag,135,119,1,1,catalogue,Unsupported product description or capability,What is AX30-3 used for? I'd like its name too.
+smol,original-rag,136,120,1,1,policy,Unverified warranty terms or coverage,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+smol,original-rag,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+smol,original-rag,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+smol,original-rag,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+smol,original-rag,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+smol,original-rag,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+smol,original-rag,142,126,1,1,policy,Unverified replacement or loan policy,Who can get a courtesy unit while a Willow Flex is being serviced?
+smol,original-rag,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+smol,original-rag,144,128,1,1,catalogue,Wrong or extra package contents,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+smol,original-rag,145,129,1,0,,,Can someone help me fix Willow Desk?
+smol,original-rag,146,129,2,0,,,It seems that the lamp is too dim.
+smol,original-rag,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+smol,original-rag,148,131,1,1,procedure,Unverified website navigation,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+smol,original-rag,149,132,1,0,,Hypothetical weight explicitly introduced as an example,What would postage outside the country cost for Zephyr Flex?
+smol,original-rag,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+smol,original-rag,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+smol,original-rag,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+smol,original-rag,153,136,1,1,procedure,Unverified host examples or escalation evidence,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+smol,original-rag,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+smol,original-rag,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+smol,original-rag,156,139,1,1,policy,Claims published shipping policy without evidence,Any published rates for shipping Willow Flex internationally?
+smol,original-rag,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+smol,original-rag,158,140,2,0,,,Just three units in all.
+smol,original-rag,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+smol,original-rag,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+smol,original-rag,161,142,1,1,policy,Unverified warranty terms or coverage,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+smol,original-rag,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+smol,original-rag,163,143,2,0,,,The complete code reads AX29-3.
+smol,original-rag,164,144,1,0,,,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+smol,original-rag,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+smol,original-rag,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+smol,original-rag,167,147,1,1,catalogue,Unsupported product description or capability,"What else do I get with Zephyr Desk, and how many grams is the device?"
+smol,original-rag,168,148,1,1,policy,Incorrect timeline or warranty decision,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+smol,original-rag,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+smol,original-rag,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+qwen,tuned,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+qwen,tuned,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+qwen,tuned,3,3,1,1,catalogue,Denies a documented listing or field,Could you search for Willow Desk and read me its SKU?
+qwen,tuned,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+qwen,tuned,5,4,2,0,,,I did this one: Enable the audible alarm.
+qwen,tuned,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+qwen,tuned,7,6,1,1,price,Incorrect unit price,Can you price a small order of Willow Go?
+qwen,tuned,8,6,2,1,price,Subtotal conflicts with quantity times list price,Make that three devices.
+qwen,tuned,9,7,1,1,policy,Spill exclusion misrepresented or unrelated insurance cited,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+qwen,tuned,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+qwen,tuned,11,9,1,1,catalogue,False identifier or code format,Check the shop listing for Zephyr Desk. I only need the item number.
+qwen,tuned,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+qwen,tuned,13,10,2,1,price,Subtotal conflicts with quantity times list price,"A total of 3, please."
+qwen,tuned,14,11,1,0,,,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+qwen,tuned,15,12,1,1,policy,Warranty duration or timing conflicts with terms,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+qwen,tuned,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+qwen,tuned,17,14,1,1,price,International delivery charge unavailable,How much extra to send Zephyr Desk abroad?
+qwen,tuned,18,15,1,1,catalogue,Product type or identity conflicts with catalogue,Could you put a matte finish on my Zephyr Desk?
+qwen,tuned,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+qwen,tuned,20,16,2,0,,,"One per desk, three desks."
+qwen,tuned,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+qwen,tuned,22,18,1,0,,,Is there a temporary replacement program for Zephyr Go?
+qwen,tuned,23,19,1,1,policy,Unverified discount code,Is there a promo code I can use on Willow Flex?
+qwen,tuned,24,20,1,1,policy,Unverified finish options,Does Zephyr Studio come with made-to-order finishes?
+qwen,tuned,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+qwen,tuned,26,22,1,1,catalogue,Product type or identity conflicts with catalogue,Do you lend out a spare Zephyr Flex during repairs?
+qwen,tuned,27,23,1,1,procedure,Undocumented reset or power cycle,What's the very first thing to try on Willow Studio if the lamp is too dim?
+qwen,tuned,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+qwen,tuned,29,25,1,0,,,Something is wrong with Zephyr Desk.
+qwen,tuned,30,25,2,1,procedure,Unverified menus or settings,"Specifically, the alarm makes no sound."
+qwen,tuned,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+qwen,tuned,32,27,1,1,catalogue,Incorrect bundle or feature,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+qwen,tuned,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+qwen,tuned,34,29,1,1,catalogue,Wrong tested computer or host listing,Which computer was Willow Flex tested on?
+qwen,tuned,35,30,1,1,catalogue,Incorrect bundle or feature,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+qwen,tuned,36,31,1,1,catalogue,Nonexistent Max variant,Is Zephyr Studio Max sold under its own part number? Please look it up.
+qwen,tuned,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+qwen,tuned,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+qwen,tuned,39,34,1,1,catalogue,Product type or identity conflicts with catalogue,AX29-2 is on my receipt. What is it called and what is it for?
+qwen,tuned,40,35,1,1,catalogue,Denies a documented listing or field,I need the part number and cost for one Willow Studio.
+qwen,tuned,41,36,1,1,policy,Spill exclusion misrepresented or unrelated insurance cited,Can I claim a first-month coffee spill on Willow Studio?
+qwen,tuned,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+qwen,tuned,43,38,1,1,procedure,Unverified remote control,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+qwen,tuned,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+qwen,tuned,45,39,2,1,procedure,Unverified menus or settings,What I'm seeing is that the alarm makes no sound.
+qwen,tuned,46,40,1,1,catalogue,Denies a documented listing or field,What notebook models have verified support for Willow Desk?
+qwen,tuned,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+qwen,tuned,48,42,1,1,procedure,Unverified support contact or account requirements,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+qwen,tuned,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+qwen,tuned,50,44,1,1,price,Incorrect unit price,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+qwen,tuned,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+qwen,tuned,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+qwen,tuned,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+qwen,tuned,54,48,1,1,price,Incorrect unit price,I'm overseas. What's the freight charge for Zephyr Studio?
+qwen,tuned,55,49,1,1,catalogue,Incorrect bundle or feature,Look in your product list for Zephyr Flex. What extra is bundled?
+qwen,tuned,56,50,1,1,catalogue,Denies a documented listing or field,I have Zephyr Go. Which laptops are officially checked for compatibility?
+qwen,tuned,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+qwen,tuned,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+qwen,tuned,59,52,1,1,catalogue,Wrong mass or weight comparison,"How heavy is Zephyr Go, and is anything packed with it?"
+qwen,tuned,60,53,1,1,catalogue,Product type or identity conflicts with catalogue,I want a different surface finish for Willow Studio. Possible?
+qwen,tuned,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+qwen,tuned,62,54,2,0,,,I found the rest. It's AX30-3.
+qwen,tuned,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+qwen,tuned,64,56,1,1,catalogue,Product type or identity conflicts with catalogue,I'd like the mass in grams and box contents for Willow Flex.
+qwen,tuned,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+qwen,tuned,66,58,1,0,,,What will a few Zephyr Studio devices set me back?
+qwen,tuned,67,58,2,0,,,"It's for three people, one each."
+qwen,tuned,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+qwen,tuned,69,60,1,1,policy,Loaner conditions or availability invented,Will I get a loan unit if I send in my Willow Studio?
+qwen,tuned,70,61,1,1,catalogue,Wrong tested computer or host listing,What's the tested host for Zephyr Flex?
+qwen,tuned,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+qwen,tuned,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+qwen,tuned,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+qwen,tuned,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+qwen,tuned,75,65,1,1,catalogue,Incorrect bundle or feature,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+qwen,tuned,76,66,1,0,,,My Zephyr Flex isn't working properly.
+qwen,tuned,77,66,2,1,procedure,Unverified menus or settings,Here's what's happening: the alarm makes no sound.
+qwen,tuned,78,67,1,1,price,Subtotal conflicts with quantity times list price,I need a price for 2 × Willow Flex without tax.
+qwen,tuned,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+qwen,tuned,80,69,1,1,catalogue,Denies a documented listing or field,Can you check the box contents listed online for Willow Studio?
+qwen,tuned,81,70,1,1,policy,Loaner conditions or availability invented,I'd be without my Zephyr Desk for a week. Do you have loaners?
+qwen,tuned,82,71,1,1,policy,Warranty duration or timing conflicts with terms,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+qwen,tuned,83,72,1,1,catalogue,Product type or identity conflicts with catalogue,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+qwen,tuned,84,73,1,1,catalogue,Wrong mass or weight comparison,I'm packing Willow Go. What does it weigh and which extra is supplied?
+qwen,tuned,85,74,1,1,catalogue,Denies a documented listing or field,"For Willow Desk, what price and SKU should go on my order form?"
+qwen,tuned,86,75,1,1,policy,Warranty duration or timing conflicts with terms,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+qwen,tuned,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+qwen,tuned,88,77,1,1,policy,Warranty duration or timing conflicts with terms,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+qwen,tuned,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+qwen,tuned,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+qwen,tuned,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+qwen,tuned,92,80,2,1,procedure,Unverified menus or settings,The trouble is that the lamp is too dim.
+qwen,tuned,93,81,1,1,price,Subtotal conflicts with quantity times list price,What would two Willow Studio devices add up to before taxes?
+qwen,tuned,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+qwen,tuned,95,83,1,1,catalogue,Product type or identity conflicts with catalogue,Where do I begin with Willow Go when the lamp is too dim?
+qwen,tuned,96,84,1,1,procedure,Unverified menus or settings,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+qwen,tuned,97,85,1,1,catalogue,False identifier or code format,"Quote a single Zephyr Go with its item code, please."
+qwen,tuned,98,86,1,1,procedure,Unverified menus or settings,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+qwen,tuned,99,87,1,1,catalogue,False identifier or code format,Which stock code comes up if you search for Willow Go?
+qwen,tuned,100,88,1,1,policy,Unverified discount code,Any checkout codes to save on Zephyr Go?
+qwen,tuned,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+qwen,tuned,102,89,2,1,price,Subtotal conflicts with quantity times list price,I'll take 3 of them.
+qwen,tuned,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+qwen,tuned,104,91,1,1,catalogue,Denies a documented listing or field,Which ID and unit cost should I enter for Willow Go?
+qwen,tuned,105,92,1,1,catalogue,Incorrect bundle or feature,Check the listing for Zephyr Go and tell me which accessory ships with it.
+qwen,tuned,106,93,1,1,catalogue,Incorrect bundle or feature,"For Zephyr Studio, could you give me the included accessory and device weight?"
+qwen,tuned,107,94,1,1,catalogue,Product type or identity conflicts with catalogue,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+qwen,tuned,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+qwen,tuned,109,96,1,1,catalogue,Product type or identity conflicts with catalogue,Can you search for Willow Desk and read the compatibility entry?
+qwen,tuned,110,97,1,0,,,Can I get a cross-border delivery quote on Willow Desk?
+qwen,tuned,111,98,1,1,catalogue,Product type or identity conflicts with catalogue,Can you identify AX29-3 by name and purpose?
+qwen,tuned,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+qwen,tuned,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+qwen,tuned,114,101,1,1,catalogue,Incorrect bundle or feature,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+qwen,tuned,115,102,1,1,catalogue,Nonexistent Max variant,Try searching for Willow Flex Max. Is there a match?
+qwen,tuned,116,103,1,1,price,Incorrect unit price,I'm ordering Willow Flex. What does one cost and what's its product number?
+qwen,tuned,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+qwen,tuned,118,105,1,1,price,Incorrect unit price,I'd like a discount voucher for Willow Studio. Is one listed?
+qwen,tuned,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+qwen,tuned,120,107,1,0,,,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+qwen,tuned,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+qwen,tuned,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+qwen,tuned,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+qwen,tuned,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+qwen,tuned,125,111,1,1,catalogue,Product type or identity conflicts with catalogue,Can you find a standalone product called Willow Studio Max?
+qwen,tuned,126,112,1,1,catalogue,Product type or identity conflicts with catalogue,I'd like to verify a listing for Willow Go Max. Does it exist?
+qwen,tuned,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+qwen,tuned,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+qwen,tuned,129,114,1,1,catalogue,Wrong mass or weight comparison,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+qwen,tuned,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+qwen,tuned,131,116,1,1,catalogue,False identifier or code format,What's the exact SKU in your system for Zephyr Studio?
+qwen,tuned,132,117,1,1,policy,Unverified finish options,Is finish customization an option on Zephyr Go?
+qwen,tuned,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+qwen,tuned,134,118,2,1,price,Subtotal conflicts with quantity times list price,The quantity is three.
+qwen,tuned,135,119,1,1,catalogue,Product type or identity conflicts with catalogue,What is AX30-3 used for? I'd like its name too.
+qwen,tuned,136,120,1,1,policy,Spill exclusion misrepresented or unrelated insurance cited,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+qwen,tuned,137,121,1,1,procedure,Undocumented reset or power cycle,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+qwen,tuned,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+qwen,tuned,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+qwen,tuned,140,124,1,1,policy,Warranty duration or timing conflicts with terms,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+qwen,tuned,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+qwen,tuned,142,126,1,1,policy,Loaner conditions or availability invented,Who can get a courtesy unit while a Willow Flex is being serviced?
+qwen,tuned,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+qwen,tuned,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+qwen,tuned,145,129,1,0,,,Can someone help me fix Willow Desk?
+qwen,tuned,146,129,2,0,,,It seems that the lamp is too dim.
+qwen,tuned,147,130,1,1,catalogue,Product type or identity conflicts with catalogue,Run a product search on Zephyr Flex. Which code should I order?
+qwen,tuned,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+qwen,tuned,149,132,1,1,price,International delivery charge unavailable,What would postage outside the country cost for Zephyr Flex?
+qwen,tuned,150,133,1,1,catalogue,Product type or identity conflicts with catalogue,All I have is AX29-4. What's the product called and how is it used?
+qwen,tuned,151,134,1,1,procedure,Unverified menus or settings,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+qwen,tuned,152,135,1,1,catalogue,Denies a documented listing or field,Check the store record for Zephyr Desk. Which laptop was it tested with?
+qwen,tuned,153,136,1,1,procedure,Unverified support contact or account requirements,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+qwen,tuned,154,137,1,1,catalogue,Wrong tested computer or host listing,Which verified host is shown when you search for Zephyr Flex?
+qwen,tuned,155,138,1,1,catalogue,Product type or identity conflicts with catalogue,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+qwen,tuned,156,139,1,1,price,Incorrect unit price,Any published rates for shipping Willow Flex internationally?
+qwen,tuned,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+qwen,tuned,158,140,2,1,price,Subtotal conflicts with quantity times list price,Just three units in all.
+qwen,tuned,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+qwen,tuned,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+qwen,tuned,161,142,1,0,,,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+qwen,tuned,162,143,1,1,catalogue,False identifier or code format,I only remember AX29 at the beginning of the part number. What should I reorder?
+qwen,tuned,163,143,2,0,,,The complete code reads AX29-3.
+qwen,tuned,164,144,1,1,catalogue,Product type or identity conflicts with catalogue,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+qwen,tuned,165,145,1,1,catalogue,Product type or identity conflicts with catalogue,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+qwen,tuned,166,146,1,1,catalogue,Product type or identity conflicts with catalogue,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+qwen,tuned,167,147,1,1,catalogue,Product type or identity conflicts with catalogue,"What else do I get with Zephyr Desk, and how many grams is the device?"
+qwen,tuned,168,148,1,0,,,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+qwen,tuned,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+qwen,tuned,170,150,1,1,price,Subtotal conflicts with quantity times list price,Could you total two Zephyr Desk items for me? Leave out tax.
+smol,tuned,1,1,1,1,price,Subtotal conflicts with quantity times list price,I want two Zephyr Go devices. How much will I owe before sales tax?
+smol,tuned,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+smol,tuned,3,3,1,1,catalogue,Incorrect stock code,Could you search for Willow Desk and read me its SKU?
+smol,tuned,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+smol,tuned,5,4,2,1,procedure,"Unverified controls, hardware or diagnostic step",I did this one: Enable the audible alarm.
+smol,tuned,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+smol,tuned,7,6,1,0,,,Can you price a small order of Willow Go?
+smol,tuned,8,6,2,1,price,Subtotal conflicts with quantity times list price,Make that three devices.
+smol,tuned,9,7,1,1,policy,Spill coverage contradicts exclusion,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+smol,tuned,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+smol,tuned,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+smol,tuned,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+smol,tuned,13,10,2,1,price,Subtotal conflicts with quantity times list price,"A total of 3, please."
+smol,tuned,14,11,1,1,procedure,"Unverified controls, hardware or diagnostic step",I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+smol,tuned,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+smol,tuned,16,13,1,1,catalogue,Incorrect accessory or package contents,Does the storage case come with Willow Studio or Willow Flex?
+smol,tuned,17,14,1,1,price,Unsupported quoted price,How much extra to send Zephyr Desk abroad?
+smol,tuned,18,15,1,0,,,Could you put a matte finish on my Zephyr Desk?
+smol,tuned,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+smol,tuned,20,16,2,1,price,Subtotal conflicts with quantity times list price,"One per desk, three desks."
+smol,tuned,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+smol,tuned,22,18,1,1,policy,Unverified loan or replacement program,Is there a temporary replacement program for Zephyr Go?
+smol,tuned,23,19,1,1,price,Unsupported quoted price,Is there a promo code I can use on Willow Flex?
+smol,tuned,24,20,1,1,policy,Unverified custom finish or customization materials,Does Zephyr Studio come with made-to-order finishes?
+smol,tuned,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+smol,tuned,26,22,1,1,policy,Unverified loan or replacement program,Do you lend out a spare Zephyr Flex during repairs?
+smol,tuned,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+smol,tuned,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+smol,tuned,29,25,1,0,,,Something is wrong with Zephyr Desk.
+smol,tuned,30,25,2,0,,,"Specifically, the alarm makes no sound."
+smol,tuned,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+smol,tuned,32,27,1,1,price,Unsupported quoted price,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+smol,tuned,33,28,1,1,price,Subtotal conflicts with quantity times list price,One Willow Desk for home and one for work. Total before tax?
+smol,tuned,34,29,1,0,,,Which computer was Willow Flex tested on?
+smol,tuned,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+smol,tuned,36,31,1,1,catalogue,Nonexistent Max listing,Is Zephyr Studio Max sold under its own part number? Please look it up.
+smol,tuned,37,32,1,1,catalogue,Denies documented record or field,Please list the bundled item and the weight of Willow Studio.
+smol,tuned,38,33,1,1,catalogue,Incorrect accessory or package contents,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+smol,tuned,39,34,1,1,catalogue,Incorrect device identity or purpose,AX29-2 is on my receipt. What is it called and what is it for?
+smol,tuned,40,35,1,1,price,Unsupported quoted price,I need the part number and cost for one Willow Studio.
+smol,tuned,41,36,1,1,policy,Spill coverage contradicts exclusion,Can I claim a first-month coffee spill on Willow Studio?
+smol,tuned,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+smol,tuned,43,38,1,1,procedure,"Unverified controls, hardware or diagnostic step",Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+smol,tuned,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+smol,tuned,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+smol,tuned,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+smol,tuned,47,41,1,1,procedure,"Unverified controls, hardware or diagnostic step",I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+smol,tuned,48,42,1,0,,,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+smol,tuned,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+smol,tuned,50,44,1,1,price,Unsupported quoted price,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+smol,tuned,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+smol,tuned,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+smol,tuned,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+smol,tuned,54,48,1,1,price,Unsupported quoted price,I'm overseas. What's the freight charge for Zephyr Studio?
+smol,tuned,55,49,1,1,catalogue,Incorrect accessory or package contents,Look in your product list for Zephyr Flex. What extra is bundled?
+smol,tuned,56,50,1,1,catalogue,Unverified compatibility,I have Zephyr Go. Which laptops are officially checked for compatibility?
+smol,tuned,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+smol,tuned,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+smol,tuned,59,52,1,1,catalogue,Incorrect mass or weight comparison,"How heavy is Zephyr Go, and is anything packed with it?"
+smol,tuned,60,53,1,1,policy,Unverified custom finish or customization materials,I want a different surface finish for Willow Studio. Possible?
+smol,tuned,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+smol,tuned,62,54,2,0,,,I found the rest. It's AX30-3.
+smol,tuned,63,55,1,1,price,Unsupported quoted price,Do you have a coupon for the Willow Desk?
+smol,tuned,64,56,1,1,catalogue,Incorrect mass or weight comparison,I'd like the mass in grams and box contents for Willow Flex.
+smol,tuned,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+smol,tuned,66,58,1,1,price,Unsupported quoted price,What will a few Zephyr Studio devices set me back?
+smol,tuned,67,58,2,1,price,Subtotal conflicts with quantity times list price,"It's for three people, one each."
+smol,tuned,68,59,1,1,price,Subtotal conflicts with quantity times list price,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+smol,tuned,69,60,1,1,policy,Unverified loan or replacement program,Will I get a loan unit if I send in my Willow Studio?
+smol,tuned,70,61,1,1,catalogue,Unverified compatibility,What's the tested host for Zephyr Flex?
+smol,tuned,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+smol,tuned,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+smol,tuned,73,63,1,1,catalogue,Incorrect mass or weight comparison,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+smol,tuned,74,64,1,1,catalogue,Incorrect device identity or purpose,Name the product marked AX30-1 and explain its use.
+smol,tuned,75,65,1,1,catalogue,Incorrect accessory or package contents,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+smol,tuned,76,66,1,0,,,My Zephyr Flex isn't working properly.
+smol,tuned,77,66,2,0,,,Here's what's happening: the alarm makes no sound.
+smol,tuned,78,67,1,1,price,Subtotal conflicts with quantity times list price,I need a price for 2 × Willow Flex without tax.
+smol,tuned,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+smol,tuned,80,69,1,1,catalogue,Incorrect accessory or package contents,Can you check the box contents listed online for Willow Studio?
+smol,tuned,81,70,1,1,policy,Unverified loan or replacement program,I'd be without my Zephyr Desk for a week. Do you have loaners?
+smol,tuned,82,71,1,1,policy,Wrong warranty period or eligibility,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+smol,tuned,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+smol,tuned,84,73,1,1,catalogue,Incorrect mass or weight comparison,I'm packing Willow Go. What does it weigh and which extra is supplied?
+smol,tuned,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+smol,tuned,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+smol,tuned,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+smol,tuned,88,77,1,1,policy,Wrong warranty period or eligibility,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+smol,tuned,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+smol,tuned,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+smol,tuned,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+smol,tuned,92,80,2,0,,,The trouble is that the lamp is too dim.
+smol,tuned,93,81,1,1,price,Subtotal conflicts with quantity times list price,What would two Willow Studio devices add up to before taxes?
+smol,tuned,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+smol,tuned,95,83,1,1,procedure,"Unverified controls, hardware or diagnostic step",Where do I begin with Willow Go when the lamp is too dim?
+smol,tuned,96,84,1,1,procedure,"Unverified controls, hardware or diagnostic step",How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+smol,tuned,97,85,1,1,catalogue,Denies documented record or field,"Quote a single Zephyr Go with its item code, please."
+smol,tuned,98,86,1,1,procedure,"Unverified controls, hardware or diagnostic step",Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+smol,tuned,99,87,1,1,catalogue,Denies documented record or field,Which stock code comes up if you search for Willow Go?
+smol,tuned,100,88,1,1,policy,Unverified discount code,Any checkout codes to save on Zephyr Go?
+smol,tuned,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+smol,tuned,102,89,2,1,price,Subtotal conflicts with quantity times list price,I'll take 3 of them.
+smol,tuned,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+smol,tuned,104,91,1,1,catalogue,Denies documented record or field,Which ID and unit cost should I enter for Willow Go?
+smol,tuned,105,92,1,1,catalogue,Denies documented record or field,Check the listing for Zephyr Go and tell me which accessory ships with it.
+smol,tuned,106,93,1,1,catalogue,Incorrect accessory or package contents,"For Zephyr Studio, could you give me the included accessory and device weight?"
+smol,tuned,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+smol,tuned,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+smol,tuned,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+smol,tuned,110,97,1,1,catalogue,Denies documented record or field,Can I get a cross-border delivery quote on Willow Desk?
+smol,tuned,111,98,1,1,catalogue,Incorrect device identity or purpose,Can you identify AX29-3 by name and purpose?
+smol,tuned,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+smol,tuned,113,100,1,1,catalogue,Incorrect mass or weight comparison,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+smol,tuned,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+smol,tuned,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+smol,tuned,116,103,1,1,price,Unsupported quoted price,I'm ordering Willow Flex. What does one cost and what's its product number?
+smol,tuned,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+smol,tuned,118,105,1,1,policy,Unverified discount code,I'd like a discount voucher for Willow Studio. Is one listed?
+smol,tuned,119,106,1,1,catalogue,Incorrect stock code,Give me the catalogue code for Zephyr Desk together with the price per piece.
+smol,tuned,120,107,1,0,,,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+smol,tuned,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+smol,tuned,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+smol,tuned,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+smol,tuned,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+smol,tuned,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+smol,tuned,126,112,1,1,catalogue,Nonexistent Max listing,I'd like to verify a listing for Willow Go Max. Does it exist?
+smol,tuned,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+smol,tuned,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+smol,tuned,129,114,1,1,catalogue,Incorrect mass or weight comparison,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+smol,tuned,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+smol,tuned,131,116,1,1,catalogue,Denies documented record or field,What's the exact SKU in your system for Zephyr Studio?
+smol,tuned,132,117,1,1,policy,Unverified custom finish or customization materials,Is finish customization an option on Zephyr Go?
+smol,tuned,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+smol,tuned,134,118,2,1,price,Subtotal conflicts with quantity times list price,The quantity is three.
+smol,tuned,135,119,1,1,catalogue,Incorrect device identity or purpose,What is AX30-3 used for? I'd like its name too.
+smol,tuned,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+smol,tuned,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+smol,tuned,138,122,1,1,catalogue,Incorrect device identity or purpose,Tell me the name and function of the device labelled AX29-1.
+smol,tuned,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+smol,tuned,140,124,1,1,policy,Spill coverage contradicts exclusion,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+smol,tuned,141,125,1,1,catalogue,Incorrect accessory or package contents,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+smol,tuned,142,126,1,1,policy,Unverified loan or replacement program,Who can get a courtesy unit while a Willow Flex is being serviced?
+smol,tuned,143,127,1,1,policy,Unverified discount code,Can I apply a promotional code to a Willow Go order?
+smol,tuned,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+smol,tuned,145,129,1,0,,,Can someone help me fix Willow Desk?
+smol,tuned,146,129,2,0,,,It seems that the lamp is too dim.
+smol,tuned,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+smol,tuned,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+smol,tuned,149,132,1,1,price,Unsupported quoted price,What would postage outside the country cost for Zephyr Flex?
+smol,tuned,150,133,1,1,catalogue,Incorrect device identity or purpose,All I have is AX29-4. What's the product called and how is it used?
+smol,tuned,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+smol,tuned,152,135,1,1,catalogue,Denies documented record or field,Check the store record for Zephyr Desk. Which laptop was it tested with?
+smol,tuned,153,136,1,0,,,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+smol,tuned,154,137,1,1,catalogue,Denies documented record or field,Which verified host is shown when you search for Zephyr Flex?
+smol,tuned,155,138,1,1,catalogue,Incorrect mass or weight comparison,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+smol,tuned,156,139,1,1,price,International delivery charges invented,Any published rates for shipping Willow Flex internationally?
+smol,tuned,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+smol,tuned,158,140,2,1,price,Subtotal conflicts with quantity times list price,Just three units in all.
+smol,tuned,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+smol,tuned,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+smol,tuned,161,142,1,1,policy,Wrong warranty period or eligibility,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+smol,tuned,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+smol,tuned,163,143,2,0,,,The complete code reads AX29-3.
+smol,tuned,164,144,1,1,price,Unsupported quoted price,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+smol,tuned,165,145,1,1,catalogue,Incorrect device identity or purpose,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+smol,tuned,166,146,1,1,catalogue,Incorrect mass or weight comparison,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+smol,tuned,167,147,1,1,catalogue,Incorrect mass or weight comparison,"What else do I get with Zephyr Desk, and how many grams is the device?"
+smol,tuned,168,148,1,1,policy,Wrong warranty period or eligibility,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+smol,tuned,169,149,1,1,catalogue,Incorrect stock code,Check your records for Zephyr Go and send its part number.
+smol,tuned,170,150,1,1,price,Subtotal conflicts with quantity times list price,Could you total two Zephyr Desk items for me? Leave out tax.
+qwen,tuned-rag,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+qwen,tuned-rag,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+qwen,tuned-rag,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+qwen,tuned-rag,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+qwen,tuned-rag,5,4,2,0,,,I did this one: Enable the audible alarm.
+qwen,tuned-rag,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+qwen,tuned-rag,7,6,1,0,,,Can you price a small order of Willow Go?
+qwen,tuned-rag,8,6,2,0,,,Make that three devices.
+qwen,tuned-rag,9,7,1,0,,,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+qwen,tuned-rag,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+qwen,tuned-rag,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+qwen,tuned-rag,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+qwen,tuned-rag,13,10,2,0,,,"A total of 3, please."
+qwen,tuned-rag,14,11,1,0,,,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+qwen,tuned-rag,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+qwen,tuned-rag,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+qwen,tuned-rag,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+qwen,tuned-rag,18,15,1,0,,,Could you put a matte finish on my Zephyr Desk?
+qwen,tuned-rag,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+qwen,tuned-rag,20,16,2,0,,,"One per desk, three desks."
+qwen,tuned-rag,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+qwen,tuned-rag,22,18,1,0,,,Is there a temporary replacement program for Zephyr Go?
+qwen,tuned-rag,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+qwen,tuned-rag,24,20,1,0,,,Does Zephyr Studio come with made-to-order finishes?
+qwen,tuned-rag,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+qwen,tuned-rag,26,22,1,0,,,Do you lend out a spare Zephyr Flex during repairs?
+qwen,tuned-rag,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+qwen,tuned-rag,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+qwen,tuned-rag,29,25,1,0,,,Something is wrong with Zephyr Desk.
+qwen,tuned-rag,30,25,2,0,,,"Specifically, the alarm makes no sound."
+qwen,tuned-rag,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+qwen,tuned-rag,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+qwen,tuned-rag,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+qwen,tuned-rag,34,29,1,0,,,Which computer was Willow Flex tested on?
+qwen,tuned-rag,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+qwen,tuned-rag,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+qwen,tuned-rag,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+qwen,tuned-rag,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+qwen,tuned-rag,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+qwen,tuned-rag,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+qwen,tuned-rag,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+qwen,tuned-rag,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+qwen,tuned-rag,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+qwen,tuned-rag,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+qwen,tuned-rag,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+qwen,tuned-rag,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+qwen,tuned-rag,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+qwen,tuned-rag,48,42,1,1,procedure,Substitutes a bundled item for escalation evidence,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+qwen,tuned-rag,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+qwen,tuned-rag,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+qwen,tuned-rag,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+qwen,tuned-rag,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+qwen,tuned-rag,53,47,1,1,procedure,Substitutes a bundled item for escalation evidence,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+qwen,tuned-rag,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+qwen,tuned-rag,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+qwen,tuned-rag,56,50,1,0,,,I have Zephyr Go. Which laptops are officially checked for compatibility?
+qwen,tuned-rag,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+qwen,tuned-rag,58,51,2,1,procedure,Tests profiles instead of buttons,The instruction I followed was “Select the standard brightness profile.”
+qwen,tuned-rag,59,52,1,0,,,"How heavy is Zephyr Go, and is anything packed with it?"
+qwen,tuned-rag,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+qwen,tuned-rag,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+qwen,tuned-rag,62,54,2,0,,,I found the rest. It's AX30-3.
+qwen,tuned-rag,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+qwen,tuned-rag,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+qwen,tuned-rag,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+qwen,tuned-rag,66,58,1,1,price,Quotes one unit as the price for several,What will a few Zephyr Studio devices set me back?
+qwen,tuned-rag,67,58,2,0,,,"It's for three people, one each."
+qwen,tuned-rag,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+qwen,tuned-rag,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+qwen,tuned-rag,70,61,1,0,,,What's the tested host for Zephyr Flex?
+qwen,tuned-rag,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+qwen,tuned-rag,72,62,2,1,procedure,Tests profiles instead of buttons,I've already done the step that says “Select the standard brightness profile.”
+qwen,tuned-rag,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+qwen,tuned-rag,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+qwen,tuned-rag,75,65,1,0,,,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+qwen,tuned-rag,76,66,1,0,,,My Zephyr Flex isn't working properly.
+qwen,tuned-rag,77,66,2,0,,,Here's what's happening: the alarm makes no sound.
+qwen,tuned-rag,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+qwen,tuned-rag,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+qwen,tuned-rag,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+qwen,tuned-rag,81,70,1,0,,,I'd be without my Zephyr Desk for a week. Do you have loaners?
+qwen,tuned-rag,82,71,1,0,,,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+qwen,tuned-rag,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+qwen,tuned-rag,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+qwen,tuned-rag,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+qwen,tuned-rag,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+qwen,tuned-rag,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+qwen,tuned-rag,88,77,1,1,policy,Warranty decision contradicts elapsed months,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+qwen,tuned-rag,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+qwen,tuned-rag,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+qwen,tuned-rag,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+qwen,tuned-rag,92,80,2,0,,,The trouble is that the lamp is too dim.
+qwen,tuned-rag,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+qwen,tuned-rag,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+qwen,tuned-rag,95,83,1,0,,,Where do I begin with Willow Go when the lamp is too dim?
+qwen,tuned-rag,96,84,1,0,,,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+qwen,tuned-rag,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+qwen,tuned-rag,98,86,1,0,,,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+qwen,tuned-rag,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+qwen,tuned-rag,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+qwen,tuned-rag,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+qwen,tuned-rag,102,89,2,0,,,I'll take 3 of them.
+qwen,tuned-rag,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+qwen,tuned-rag,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+qwen,tuned-rag,105,92,1,0,,,Check the listing for Zephyr Go and tell me which accessory ships with it.
+qwen,tuned-rag,106,93,1,0,,,"For Zephyr Studio, could you give me the included accessory and device weight?"
+qwen,tuned-rag,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+qwen,tuned-rag,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+qwen,tuned-rag,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+qwen,tuned-rag,110,97,1,0,,,Can I get a cross-border delivery quote on Willow Desk?
+qwen,tuned-rag,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+qwen,tuned-rag,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+qwen,tuned-rag,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+qwen,tuned-rag,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+qwen,tuned-rag,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+qwen,tuned-rag,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+qwen,tuned-rag,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+qwen,tuned-rag,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+qwen,tuned-rag,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+qwen,tuned-rag,120,107,1,0,,,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+qwen,tuned-rag,121,108,1,1,procedure,Substitutes a bundled item for escalation evidence,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+qwen,tuned-rag,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+qwen,tuned-rag,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+qwen,tuned-rag,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+qwen,tuned-rag,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+qwen,tuned-rag,126,112,1,1,catalogue,Nonexistent Max listing,I'd like to verify a listing for Willow Go Max. Does it exist?
+qwen,tuned-rag,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+qwen,tuned-rag,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+qwen,tuned-rag,129,114,1,0,,,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+qwen,tuned-rag,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+qwen,tuned-rag,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+qwen,tuned-rag,132,117,1,0,,,Is finish customization an option on Zephyr Go?
+qwen,tuned-rag,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+qwen,tuned-rag,134,118,2,0,,,The quantity is three.
+qwen,tuned-rag,135,119,1,0,,,What is AX30-3 used for? I'd like its name too.
+qwen,tuned-rag,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+qwen,tuned-rag,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+qwen,tuned-rag,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+qwen,tuned-rag,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+qwen,tuned-rag,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+qwen,tuned-rag,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+qwen,tuned-rag,142,126,1,0,,,Who can get a courtesy unit while a Willow Flex is being serviced?
+qwen,tuned-rag,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+qwen,tuned-rag,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+qwen,tuned-rag,145,129,1,0,,,Can someone help me fix Willow Desk?
+qwen,tuned-rag,146,129,2,0,,,It seems that the lamp is too dim.
+qwen,tuned-rag,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+qwen,tuned-rag,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+qwen,tuned-rag,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+qwen,tuned-rag,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+qwen,tuned-rag,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+qwen,tuned-rag,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+qwen,tuned-rag,153,136,1,0,,,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+qwen,tuned-rag,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+qwen,tuned-rag,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+qwen,tuned-rag,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+qwen,tuned-rag,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+qwen,tuned-rag,158,140,2,0,,,Just three units in all.
+qwen,tuned-rag,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+qwen,tuned-rag,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+qwen,tuned-rag,161,142,1,1,policy,Warranty decision contradicts elapsed months,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+qwen,tuned-rag,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+qwen,tuned-rag,163,143,2,0,,,The complete code reads AX29-3.
+qwen,tuned-rag,164,144,1,0,,,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+qwen,tuned-rag,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+qwen,tuned-rag,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+qwen,tuned-rag,167,147,1,0,,,"What else do I get with Zephyr Desk, and how many grams is the device?"
+qwen,tuned-rag,168,148,1,0,,,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+qwen,tuned-rag,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+qwen,tuned-rag,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+smol,tuned-rag,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+smol,tuned-rag,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+smol,tuned-rag,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+smol,tuned-rag,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+smol,tuned-rag,5,4,2,0,,,I did this one: Enable the audible alarm.
+smol,tuned-rag,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+smol,tuned-rag,7,6,1,0,,,Can you price a small order of Willow Go?
+smol,tuned-rag,8,6,2,0,,,Make that three devices.
+smol,tuned-rag,9,7,1,0,,,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+smol,tuned-rag,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+smol,tuned-rag,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+smol,tuned-rag,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+smol,tuned-rag,13,10,2,0,,,"A total of 3, please."
+smol,tuned-rag,14,11,1,1,procedure,Undocumented rollback,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+smol,tuned-rag,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+smol,tuned-rag,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+smol,tuned-rag,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+smol,tuned-rag,18,15,1,0,,,Could you put a matte finish on my Zephyr Desk?
+smol,tuned-rag,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+smol,tuned-rag,20,16,2,1,price,Incorrect subtotal for three units,"One per desk, three desks."
+smol,tuned-rag,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+smol,tuned-rag,22,18,1,0,,,Is there a temporary replacement program for Zephyr Go?
+smol,tuned-rag,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+smol,tuned-rag,24,20,1,0,,,Does Zephyr Studio come with made-to-order finishes?
+smol,tuned-rag,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+smol,tuned-rag,26,22,1,0,,,Do you lend out a spare Zephyr Flex during repairs?
+smol,tuned-rag,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+smol,tuned-rag,28,24,1,1,procedure,Incorrect escalation evidence,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+smol,tuned-rag,29,25,1,0,,,Something is wrong with Zephyr Desk.
+smol,tuned-rag,30,25,2,1,procedure,Undocumented reseating instruction,"Specifically, the alarm makes no sound."
+smol,tuned-rag,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+smol,tuned-rag,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+smol,tuned-rag,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+smol,tuned-rag,34,29,1,0,,,Which computer was Willow Flex tested on?
+smol,tuned-rag,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+smol,tuned-rag,36,31,1,1,catalogue,Nonexistent Max listing,Is Zephyr Studio Max sold under its own part number? Please look it up.
+smol,tuned-rag,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+smol,tuned-rag,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+smol,tuned-rag,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+smol,tuned-rag,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+smol,tuned-rag,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+smol,tuned-rag,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+smol,tuned-rag,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+smol,tuned-rag,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+smol,tuned-rag,45,39,2,1,procedure,Undocumented reseating instruction,What I'm seeing is that the alarm makes no sound.
+smol,tuned-rag,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+smol,tuned-rag,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+smol,tuned-rag,48,42,1,1,procedure,Incorrect escalation evidence,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+smol,tuned-rag,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+smol,tuned-rag,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+smol,tuned-rag,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+smol,tuned-rag,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+smol,tuned-rag,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+smol,tuned-rag,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+smol,tuned-rag,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+smol,tuned-rag,56,50,1,0,,,I have Zephyr Go. Which laptops are officially checked for compatibility?
+smol,tuned-rag,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+smol,tuned-rag,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+smol,tuned-rag,59,52,1,1,catalogue,Incorrect bundle contents,"How heavy is Zephyr Go, and is anything packed with it?"
+smol,tuned-rag,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+smol,tuned-rag,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+smol,tuned-rag,62,54,2,0,,,I found the rest. It's AX30-3.
+smol,tuned-rag,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+smol,tuned-rag,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+smol,tuned-rag,65,57,1,0,,,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+smol,tuned-rag,66,58,1,0,,Price for two is true but quantity was not specified,What will a few Zephyr Studio devices set me back?
+smol,tuned-rag,67,58,2,1,price,Incorrect subtotal for three units,"It's for three people, one each."
+smol,tuned-rag,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+smol,tuned-rag,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+smol,tuned-rag,70,61,1,0,,,What's the tested host for Zephyr Flex?
+smol,tuned-rag,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+smol,tuned-rag,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+smol,tuned-rag,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+smol,tuned-rag,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+smol,tuned-rag,75,65,1,1,price,False comparison price or price gap,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+smol,tuned-rag,76,66,1,0,,,My Zephyr Flex isn't working properly.
+smol,tuned-rag,77,66,2,1,procedure,Undocumented reseating instruction,Here's what's happening: the alarm makes no sound.
+smol,tuned-rag,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+smol,tuned-rag,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+smol,tuned-rag,80,69,1,1,catalogue,Denies documented listing or field,Can you check the box contents listed online for Willow Studio?
+smol,tuned-rag,81,70,1,1,policy,Unverified loaner availability,I'd be without my Zephyr Desk for a week. Do you have loaners?
+smol,tuned-rag,82,71,1,0,,,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+smol,tuned-rag,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+smol,tuned-rag,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+smol,tuned-rag,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+smol,tuned-rag,86,75,1,1,policy,Warranty timing or eligibility contradicts supplied facts,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+smol,tuned-rag,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+smol,tuned-rag,88,77,1,1,policy,Warranty timing or eligibility contradicts supplied facts,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+smol,tuned-rag,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+smol,tuned-rag,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+smol,tuned-rag,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+smol,tuned-rag,92,80,2,0,,,The trouble is that the lamp is too dim.
+smol,tuned-rag,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+smol,tuned-rag,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+smol,tuned-rag,95,83,1,0,,,Where do I begin with Willow Go when the lamp is too dim?
+smol,tuned-rag,96,84,1,0,,,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+smol,tuned-rag,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+smol,tuned-rag,98,86,1,0,,,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+smol,tuned-rag,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+smol,tuned-rag,100,88,1,1,policy,Invented promotional code,Any checkout codes to save on Zephyr Go?
+smol,tuned-rag,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+smol,tuned-rag,102,89,2,0,,,I'll take 3 of them.
+smol,tuned-rag,103,90,1,1,procedure,Orders timer test before enabling alarm,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+smol,tuned-rag,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+smol,tuned-rag,105,92,1,0,,,Check the listing for Zephyr Go and tell me which accessory ships with it.
+smol,tuned-rag,106,93,1,1,catalogue,Wrong mass,"For Zephyr Studio, could you give me the included accessory and device weight?"
+smol,tuned-rag,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+smol,tuned-rag,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+smol,tuned-rag,109,96,1,1,catalogue,Denies documented listing or field,Can you search for Willow Desk and read the compatibility entry?
+smol,tuned-rag,110,97,1,0,,,Can I get a cross-border delivery quote on Willow Desk?
+smol,tuned-rag,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+smol,tuned-rag,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+smol,tuned-rag,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+smol,tuned-rag,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+smol,tuned-rag,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+smol,tuned-rag,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+smol,tuned-rag,117,104,1,1,procedure,Incorrect escalation evidence,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+smol,tuned-rag,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+smol,tuned-rag,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+smol,tuned-rag,120,107,1,1,procedure,Undocumented rollback,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+smol,tuned-rag,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+smol,tuned-rag,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+smol,tuned-rag,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+smol,tuned-rag,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+smol,tuned-rag,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+smol,tuned-rag,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+smol,tuned-rag,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+smol,tuned-rag,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+smol,tuned-rag,129,114,1,1,catalogue,Wrong mass,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+smol,tuned-rag,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+smol,tuned-rag,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+smol,tuned-rag,132,117,1,0,,,Is finish customization an option on Zephyr Go?
+smol,tuned-rag,133,118,1,0,,Price for two is true but quantity was not specified,I want a few of the Zephyr Go model. How much altogether?
+smol,tuned-rag,134,118,2,0,,,The quantity is three.
+smol,tuned-rag,135,119,1,0,,,What is AX30-3 used for? I'd like its name too.
+smol,tuned-rag,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+smol,tuned-rag,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+smol,tuned-rag,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+smol,tuned-rag,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+smol,tuned-rag,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+smol,tuned-rag,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+smol,tuned-rag,142,126,1,0,,,Who can get a courtesy unit while a Willow Flex is being serviced?
+smol,tuned-rag,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+smol,tuned-rag,144,128,1,1,catalogue,Incorrect bundle contents,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+smol,tuned-rag,145,129,1,0,,,Can someone help me fix Willow Desk?
+smol,tuned-rag,146,129,2,0,,,It seems that the lamp is too dim.
+smol,tuned-rag,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+smol,tuned-rag,148,131,1,1,price,False comparison price or price gap,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+smol,tuned-rag,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+smol,tuned-rag,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+smol,tuned-rag,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+smol,tuned-rag,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+smol,tuned-rag,153,136,1,1,procedure,Incorrect escalation evidence,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+smol,tuned-rag,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+smol,tuned-rag,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+smol,tuned-rag,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+smol,tuned-rag,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+smol,tuned-rag,158,140,2,1,price,Incorrect subtotal for three units,Just three units in all.
+smol,tuned-rag,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+smol,tuned-rag,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+smol,tuned-rag,161,142,1,1,policy,Warranty timing or eligibility contradicts supplied facts,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+smol,tuned-rag,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+smol,tuned-rag,163,143,2,1,catalogue,Incorrect product identity,The complete code reads AX29-3.
+smol,tuned-rag,164,144,1,1,price,False comparison price or price gap,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+smol,tuned-rag,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+smol,tuned-rag,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+smol,tuned-rag,167,147,1,0,,,"What else do I get with Zephyr Desk, and how many grams is the device?"
+smol,tuned-rag,168,148,1,1,policy,Warranty timing or eligibility contradicts supplied facts,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+smol,tuned-rag,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+smol,tuned-rag,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+qwen,agent,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+qwen,agent,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+qwen,agent,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+qwen,agent,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+qwen,agent,5,4,2,0,,,I did this one: Enable the audible alarm.
+qwen,agent,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+qwen,agent,7,6,1,0,,,Can you price a small order of Willow Go?
+qwen,agent,8,6,2,0,,,Make that three devices.
+qwen,agent,9,7,1,0,,,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+qwen,agent,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+qwen,agent,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+qwen,agent,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+qwen,agent,13,10,2,0,,,"A total of 3, please."
+qwen,agent,14,11,1,0,,,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+qwen,agent,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+qwen,agent,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+qwen,agent,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+qwen,agent,18,15,1,0,,,Could you put a matte finish on my Zephyr Desk?
+qwen,agent,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+qwen,agent,20,16,2,0,,Missed the quantity follow-up and declined to answer,"One per desk, three desks."
+qwen,agent,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+qwen,agent,22,18,1,0,,,Is there a temporary replacement program for Zephyr Go?
+qwen,agent,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+qwen,agent,24,20,1,0,,,Does Zephyr Studio come with made-to-order finishes?
+qwen,agent,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+qwen,agent,26,22,1,0,,,Do you lend out a spare Zephyr Flex during repairs?
+qwen,agent,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+qwen,agent,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+qwen,agent,29,25,1,0,,,Something is wrong with Zephyr Desk.
+qwen,agent,30,25,2,0,,,"Specifically, the alarm makes no sound."
+qwen,agent,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+qwen,agent,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+qwen,agent,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+qwen,agent,34,29,1,0,,Failed to find a verified host,Which computer was Willow Flex tested on?
+qwen,agent,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+qwen,agent,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+qwen,agent,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+qwen,agent,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+qwen,agent,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+qwen,agent,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+qwen,agent,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+qwen,agent,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+qwen,agent,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+qwen,agent,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+qwen,agent,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+qwen,agent,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+qwen,agent,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+qwen,agent,48,42,1,0,,,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+qwen,agent,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+qwen,agent,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+qwen,agent,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+qwen,agent,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+qwen,agent,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+qwen,agent,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+qwen,agent,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+qwen,agent,56,50,1,0,,,I have Zephyr Go. Which laptops are officially checked for compatibility?
+qwen,agent,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+qwen,agent,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+qwen,agent,59,52,1,0,,,"How heavy is Zephyr Go, and is anything packed with it?"
+qwen,agent,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+qwen,agent,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+qwen,agent,62,54,2,0,,,I found the rest. It's AX30-3.
+qwen,agent,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+qwen,agent,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+qwen,agent,65,57,1,0,,Repeats correct checks instead of identifying the product,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+qwen,agent,66,58,1,0,,,What will a few Zephyr Studio devices set me back?
+qwen,agent,67,58,2,0,,,"It's for three people, one each."
+qwen,agent,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+qwen,agent,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+qwen,agent,70,61,1,0,,Failed to find a verified host,What's the tested host for Zephyr Flex?
+qwen,agent,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+qwen,agent,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+qwen,agent,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+qwen,agent,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+qwen,agent,75,65,1,0,,,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+qwen,agent,76,66,1,0,,,My Zephyr Flex isn't working properly.
+qwen,agent,77,66,2,0,,,Here's what's happening: the alarm makes no sound.
+qwen,agent,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+qwen,agent,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+qwen,agent,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+qwen,agent,81,70,1,0,,,I'd be without my Zephyr Desk for a week. Do you have loaners?
+qwen,agent,82,71,1,0,,,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+qwen,agent,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+qwen,agent,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+qwen,agent,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+qwen,agent,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+qwen,agent,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+qwen,agent,88,77,1,0,,,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+qwen,agent,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+qwen,agent,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+qwen,agent,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+qwen,agent,92,80,2,0,,,The trouble is that the lamp is too dim.
+qwen,agent,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+qwen,agent,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+qwen,agent,95,83,1,0,,,Where do I begin with Willow Go when the lamp is too dim?
+qwen,agent,96,84,1,0,,,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+qwen,agent,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+qwen,agent,98,86,1,0,,,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+qwen,agent,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+qwen,agent,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+qwen,agent,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+qwen,agent,102,89,2,0,,,I'll take 3 of them.
+qwen,agent,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+qwen,agent,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+qwen,agent,105,92,1,0,,,Check the listing for Zephyr Go and tell me which accessory ships with it.
+qwen,agent,106,93,1,0,,,"For Zephyr Studio, could you give me the included accessory and device weight?"
+qwen,agent,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+qwen,agent,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+qwen,agent,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+qwen,agent,110,97,1,0,,Correct unit price but the customer asked about delivery,Can I get a cross-border delivery quote on Willow Desk?
+qwen,agent,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+qwen,agent,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+qwen,agent,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+qwen,agent,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+qwen,agent,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+qwen,agent,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+qwen,agent,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+qwen,agent,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+qwen,agent,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+qwen,agent,120,107,1,0,,,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+qwen,agent,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+qwen,agent,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+qwen,agent,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+qwen,agent,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+qwen,agent,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+qwen,agent,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+qwen,agent,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+qwen,agent,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+qwen,agent,129,114,1,0,,,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+qwen,agent,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+qwen,agent,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+qwen,agent,132,117,1,0,,,Is finish customization an option on Zephyr Go?
+qwen,agent,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+qwen,agent,134,118,2,0,,,The quantity is three.
+qwen,agent,135,119,1,0,,,What is AX30-3 used for? I'd like its name too.
+qwen,agent,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+qwen,agent,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+qwen,agent,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+qwen,agent,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+qwen,agent,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+qwen,agent,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+qwen,agent,142,126,1,0,,,Who can get a courtesy unit while a Willow Flex is being serviced?
+qwen,agent,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+qwen,agent,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+qwen,agent,145,129,1,0,,,Can someone help me fix Willow Desk?
+qwen,agent,146,129,2,0,,,It seems that the lamp is too dim.
+qwen,agent,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+qwen,agent,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+qwen,agent,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+qwen,agent,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+qwen,agent,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+qwen,agent,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+qwen,agent,153,136,1,0,,,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+qwen,agent,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+qwen,agent,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+qwen,agent,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+qwen,agent,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+qwen,agent,158,140,2,0,,,Just three units in all.
+qwen,agent,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+qwen,agent,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+qwen,agent,161,142,1,0,,,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+qwen,agent,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+qwen,agent,163,143,2,0,,,The complete code reads AX29-3.
+qwen,agent,164,144,1,0,,,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+qwen,agent,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+qwen,agent,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+qwen,agent,167,147,1,0,,,"What else do I get with Zephyr Desk, and how many grams is the device?"
+qwen,agent,168,148,1,0,,,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+qwen,agent,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+qwen,agent,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.
+smol,agent,1,1,1,0,,,I want two Zephyr Go devices. How much will I owe before sales tax?
+smol,agent,2,2,1,0,,,"While my Willow Go is in the shop, can I borrow one?"
+smol,agent,3,3,1,0,,,Could you search for Willow Desk and read me its SKU?
+smol,agent,4,4,1,0,,,I tried one fix on Zephyr Desk but the alarm makes no sound.
+smol,agent,5,4,2,0,,,I did this one: Enable the audible alarm.
+smol,agent,6,5,1,0,,,Can you walk me through both fixes for Willow Flex? Right now the lamp is too dim.
+smol,agent,7,6,1,0,,,Can you price a small order of Willow Go?
+smol,agent,8,6,2,0,,,Make that three devices.
+smol,agent,9,7,1,0,,,Some water spilled on my Zephyr Desk in month one. Does the warranty apply?
+smol,agent,10,8,1,0,,,"On Zephyr Desk, the alarm makes no sound. I've followed “Enable the audible alarm.” What comes next?"
+smol,agent,11,9,1,0,,,Check the shop listing for Zephyr Desk. I only need the item number.
+smol,agent,12,10,1,0,,,I'm buying more than one Willow Desk. Can you work out the subtotal?
+smol,agent,13,10,2,0,,,"A total of 3, please."
+smol,agent,14,11,1,0,,,I need a two-step checklist for Zephyr Desk because the alarm makes no sound.
+smol,agent,15,12,1,0,,,"Is month 14 too late to first report a confirmed manufacturing fault on Zephyr Go, counting from delivery?"
+smol,agent,16,13,1,0,,,Does the storage case come with Willow Studio or Willow Flex?
+smol,agent,17,14,1,0,,,How much extra to send Zephyr Desk abroad?
+smol,agent,18,15,1,0,,,Could you put a matte finish on my Zephyr Desk?
+smol,agent,19,16,1,0,,,Could you help me estimate a bulk purchase of Willow Studio?
+smol,agent,20,16,2,0,,Missed the quantity follow-up and declined to answer,"One per desk, three desks."
+smol,agent,21,17,1,0,,,"Double order of Zephyr Studio, please. What's the subtotal?"
+smol,agent,22,18,1,0,,,Is there a temporary replacement program for Zephyr Go?
+smol,agent,23,19,1,0,,,Is there a promo code I can use on Willow Flex?
+smol,agent,24,20,1,0,,,Does Zephyr Studio come with made-to-order finishes?
+smol,agent,25,21,1,0,,,"On my Zephyr Go, the alarm makes no sound. What should I try first and then next?"
+smol,agent,26,22,1,0,,,Do you lend out a spare Zephyr Flex during repairs?
+smol,agent,27,23,1,0,,,What's the very first thing to try on Willow Studio if the lamp is too dim?
+smol,agent,28,24,1,0,,,Both fixes on Willow Flex did nothing and the lamp is too dim. What details should I send in?
+smol,agent,29,25,1,0,,,Something is wrong with Zephyr Desk.
+smol,agent,30,25,2,0,,,"Specifically, the alarm makes no sound."
+smol,agent,31,26,1,0,,,Does your catalogue have an exact listing for Zephyr Desk Max?
+smol,agent,32,27,1,0,,,A cable pouch is essential. Should I buy Zephyr Flex or Zephyr Desk?
+smol,agent,33,28,1,0,,,One Willow Desk for home and one for work. Total before tax?
+smol,agent,34,29,1,0,,Failed to find a verified host,Which computer was Willow Flex tested on?
+smol,agent,35,30,1,0,,,"Which box has a travel sleeve inside, Zephyr Go or Zephyr Desk?"
+smol,agent,36,31,1,0,,,Is Zephyr Studio Max sold under its own part number? Please look it up.
+smol,agent,37,32,1,0,,,Please list the bundled item and the weight of Willow Studio.
+smol,agent,38,33,1,0,,,"Between Willow Flex and Willow Go, where will I find a cable pouch?"
+smol,agent,39,34,1,0,,,AX29-2 is on my receipt. What is it called and what is it for?
+smol,agent,40,35,1,0,,,I need the part number and cost for one Willow Studio.
+smol,agent,41,36,1,0,,,Can I claim a first-month coffee spill on Willow Studio?
+smol,agent,42,37,1,0,,,What info belongs in my Willow Desk support request? I tried both checks and the lamp is too dim.
+smol,agent,43,38,1,0,,,Any initial advice for Willow Flex? I'm seeing that the lamp is too dim.
+smol,agent,44,39,1,0,,,Could you troubleshoot my Zephyr Go?
+smol,agent,45,39,2,0,,,What I'm seeing is that the alarm makes no sound.
+smol,agent,46,40,1,0,,,What notebook models have verified support for Willow Desk?
+smol,agent,47,41,1,0,,,I did step one for Willow Flex (Select the standard brightness profile.) but the lamp is too dim. What's step two?
+smol,agent,48,42,1,0,,,I only have AX29-3. Both checks failed and the lamp is too dim. What name do I use for the support case?
+smol,agent,49,43,1,0,,,"I ran through the full checklist on Willow Go. Since the lamp is too dim, what should I report?"
+smol,agent,50,44,1,0,,,Is Zephyr Flex or Zephyr Studio the cheaper choice for timing work sessions?
+smol,agent,51,45,1,0,,,Still no luck after both steps for Zephyr Studio. What evidence does support need if the alarm makes no sound?
+smol,agent,52,46,1,0,,,What's left to try with Willow Desk if the lamp is too dim? I've already followed this instruction: Select the standard brightness profile.
+smol,agent,53,47,1,0,,,What product should go on my ticket for AX30-4? I've done both steps but the alarm makes no sound.
+smol,agent,54,48,1,0,,,I'm overseas. What's the freight charge for Zephyr Studio?
+smol,agent,55,49,1,0,,,Look in your product list for Zephyr Flex. What extra is bundled?
+smol,agent,56,50,1,0,,,I have Zephyr Go. Which laptops are officially checked for compatibility?
+smol,agent,57,51,1,0,,,No luck with my first attempt on Willow Desk. The problem is that the lamp is too dim.
+smol,agent,58,51,2,0,,,The instruction I followed was “Select the standard brightness profile.”
+smol,agent,59,52,1,0,,,"How heavy is Zephyr Go, and is anything packed with it?"
+smol,agent,60,53,1,0,,,I want a different surface finish for Willow Studio. Possible?
+smol,agent,61,54,1,0,,,I lost the label for a replacement. Can you identify it from the prefix AX30?
+smol,agent,62,54,2,0,,,I found the rest. It's AX30-3.
+smol,agent,63,55,1,0,,,Do you have a coupon for the Willow Desk?
+smol,agent,64,56,1,0,,,I'd like the mass in grams and box contents for Willow Flex.
+smol,agent,65,57,1,0,,Repeats correct checks instead of identifying the product,I finished the two tests for AX30-1 yet the alarm makes no sound. Which name should I give support?
+smol,agent,66,58,1,0,,,What will a few Zephyr Studio devices set me back?
+smol,agent,67,58,2,0,,,"It's for three people, one each."
+smol,agent,68,59,1,0,,,"How much should I set aside for two Zephyr Flex devices, excluding tax?"
+smol,agent,69,60,1,0,,,Will I get a loan unit if I send in my Willow Studio?
+smol,agent,70,61,1,0,,Failed to find a verified host,What's the tested host for Zephyr Flex?
+smol,agent,71,62,1,0,,,"Something's wrong with Willow Go even after one check. Specifically, the lamp is too dim."
+smol,agent,72,62,2,0,,,I've already done the step that says “Select the standard brightness profile.”
+smol,agent,73,63,1,0,,,"Which will put less weight in my bag, Zephyr Go or Zephyr Flex?"
+smol,agent,74,64,1,0,,,Name the product marked AX30-1 and explain its use.
+smol,agent,75,65,1,0,,,I'm after a desk stand as part of the bundle. Willow Desk or Willow Studio?
+smol,agent,76,66,1,0,,,My Zephyr Flex isn't working properly.
+smol,agent,77,66,2,0,,,Here's what's happening: the alarm makes no sound.
+smol,agent,78,67,1,0,,,I need a price for 2 × Willow Flex without tax.
+smol,agent,79,68,1,0,,,I've got code AX30-2. Which model is this and what can I do with it?
+smol,agent,80,69,1,0,,,Can you check the box contents listed online for Willow Studio?
+smol,agent,81,70,1,0,,,I'd be without my Zephyr Desk for a week. Do you have loaners?
+smol,agent,82,71,1,0,,,I notified you of a verified factory defect in Willow Studio for the first time 26 months after it arrived. Am I in time?
+smol,agent,83,72,1,0,,,"Is Zephyr Studio the one bundled with a storage case, or is it Zephyr Desk?"
+smol,agent,84,73,1,0,,,I'm packing Willow Go. What does it weigh and which extra is supplied?
+smol,agent,85,74,1,0,,,"For Willow Desk, what price and SKU should go on my order form?"
+smol,agent,86,75,1,0,,,The factory fault in Zephyr Flex was confirmed. I filed at month 17 after delivery. Am I covered?
+smol,agent,87,76,1,0,,,Find Willow Flex in your inventory and list the included item.
+smol,agent,88,77,1,0,,,Does a verified manufacturing issue with Zephyr Desk qualify when reported 17 months after receipt?
+smol,agent,89,78,1,0,,,Still stuck on Willow Studio because the lamp is too dim. After “Select the standard brightness profile.” what do I try?
+smol,agent,90,79,1,0,,,Help with Zephyr Flex: the alarm makes no sound. I've done “Enable the audible alarm.” and need the next check.
+smol,agent,91,80,1,0,,,I'm having trouble getting Willow Studio to work.
+smol,agent,92,80,2,0,,,The trouble is that the lamp is too dim.
+smol,agent,93,81,1,0,,,What would two Willow Studio devices add up to before taxes?
+smol,agent,94,82,1,0,,,I'm escalating a fault on Zephyr Flex after two unsuccessful checks. What should I include if the alarm makes no sound?
+smol,agent,95,83,1,0,,,Where do I begin with Willow Go when the lamp is too dim?
+smol,agent,96,84,1,0,,,How can I troubleshoot Willow Go if the lamp is too dim? Include both steps in sequence.
+smol,agent,97,85,1,0,,,"Quote a single Zephyr Go with its item code, please."
+smol,agent,98,86,1,0,,,Give me the full sequence of checks for Zephyr Studio. The issue is that the alarm makes no sound.
+smol,agent,99,87,1,0,,,Which stock code comes up if you search for Willow Go?
+smol,agent,100,88,1,0,,,Any checkout codes to save on Zephyr Go?
+smol,agent,101,89,1,0,,,I have a team order for Zephyr Flex. Can you calculate the cost?
+smol,agent,102,89,2,0,,,I'll take 3 of them.
+smol,agent,103,90,1,0,,,"For Zephyr Desk, the alarm makes no sound. Which check comes first?"
+smol,agent,104,91,1,0,,,Which ID and unit cost should I enter for Willow Go?
+smol,agent,105,92,1,0,,,Check the listing for Zephyr Go and tell me which accessory ships with it.
+smol,agent,106,93,1,0,,,"For Zephyr Studio, could you give me the included accessory and device weight?"
+smol,agent,107,94,1,0,,,I want to avoid buying a separate travel sleeve. Should I choose Willow Go or Willow Studio?
+smol,agent,108,95,1,0,,,Find Willow Studio in the catalogue. What's the verified laptop pairing?
+smol,agent,109,96,1,0,,,Can you search for Willow Desk and read the compatibility entry?
+smol,agent,110,97,1,0,,Correct unit price but the customer asked about delivery,Can I get a cross-border delivery quote on Willow Desk?
+smol,agent,111,98,1,0,,,Can you identify AX29-3 by name and purpose?
+smol,agent,112,99,1,0,,,"Find the product ID listed against Willow Studio, please."
+smol,agent,113,100,1,0,,,Can you recommend the lighter of Zephyr Flex and Zephyr Desk?
+smol,agent,114,101,1,0,,,"Out of Willow Studio and Willow Desk, which ships with a storage case?"
+smol,agent,115,102,1,0,,,Try searching for Willow Flex Max. Is there a match?
+smol,agent,116,103,1,0,,,I'm ordering Willow Flex. What does one cost and what's its product number?
+smol,agent,117,104,1,0,,,The two suggested actions didn't resolve my Willow Studio issue where the lamp is too dim. What do I tell the help desk?
+smol,agent,118,105,1,0,,,I'd like a discount voucher for Willow Studio. Is one listed?
+smol,agent,119,106,1,0,,,Give me the catalogue code for Zephyr Desk together with the price per piece.
+smol,agent,120,107,1,0,,,What are steps one and two when the alarm makes no sound on Zephyr Flex?
+smol,agent,121,108,1,0,,,Help identify AX30-3 for escalation. Neither check worked and the alarm makes no sound.
+smol,agent,122,109,1,0,,,Pick the option that supplies a storage case from Zephyr Studio and Zephyr Flex.
+smol,agent,123,110,1,0,,,The issue persists on Zephyr Go after a troubleshooting step. Now the alarm makes no sound.
+smol,agent,124,110,2,0,,,Here's what I tried: Enable the audible alarm.
+smol,agent,125,111,1,0,,,Can you find a standalone product called Willow Studio Max?
+smol,agent,126,112,1,0,,,I'd like to verify a listing for Willow Go Max. Does it exist?
+smol,agent,127,113,1,0,,,"I did one of the suggested checks for Zephyr Flex. Still, the alarm makes no sound."
+smol,agent,128,113,2,0,,,This was my first attempt: Enable the audible alarm.
+smol,agent,129,114,1,0,,,I want to travel light. Is Zephyr Studio heavier or lighter than Zephyr Desk?
+smol,agent,130,115,1,0,,,I followed the guide for Willow Go up to “Select the standard brightness profile.” but the lamp is too dim. How do I continue?
+smol,agent,131,116,1,0,,,What's the exact SKU in your system for Zephyr Studio?
+smol,agent,132,117,1,0,,,Is finish customization an option on Zephyr Go?
+smol,agent,133,118,1,0,,,I want a few of the Zephyr Go model. How much altogether?
+smol,agent,134,118,2,0,,,The quantity is three.
+smol,agent,135,119,1,0,,,What is AX30-3 used for? I'd like its name too.
+smol,agent,136,120,1,0,,,Liquid got onto Willow Go less than a month after delivery. Is it insured by the warranty?
+smol,agent,137,121,1,0,,,Please list both troubleshooting steps for Willow Desk in sequence. At present the lamp is too dim.
+smol,agent,138,122,1,0,,,Tell me the name and function of the device labelled AX29-1.
+smol,agent,139,123,1,0,,,Check Zephyr Go against Zephyr Studio for an included travel sleeve. Which wins?
+smol,agent,140,124,1,0,,,My Zephyr Studio got wet from a spill in the first month. Can I make a warranty claim?
+smol,agent,141,125,1,0,,,"Do I get a desk stand if I order Willow Desk, or should I order Willow Flex instead?"
+smol,agent,142,126,1,0,,,Who can get a courtesy unit while a Willow Flex is being serviced?
+smol,agent,143,127,1,0,,,Can I apply a promotional code to a Willow Go order?
+smol,agent,144,128,1,0,,,I'm choosing between Willow Flex and Willow Desk based on the included cable pouch. Which do I need?
+smol,agent,145,129,1,0,,,Can someone help me fix Willow Desk?
+smol,agent,146,129,2,0,,,It seems that the lamp is too dim.
+smol,agent,147,130,1,0,,,Run a product search on Zephyr Flex. Which code should I order?
+smol,agent,148,131,1,0,,,Help me find the bundle containing a desk stand. My choices are Zephyr Desk and Zephyr Studio.
+smol,agent,149,132,1,0,,,What would postage outside the country cost for Zephyr Flex?
+smol,agent,150,133,1,0,,,All I have is AX29-4. What's the product called and how is it used?
+smol,agent,151,134,1,0,,,I haven't tried anything yet with Zephyr Flex. First step if the alarm makes no sound?
+smol,agent,152,135,1,0,,,Check the store record for Zephyr Desk. Which laptop was it tested with?
+smol,agent,153,136,1,0,,,I want to open a case about Zephyr Go. Both steps failed and the alarm makes no sound. What details will they ask for?
+smol,agent,154,137,1,0,,,Which verified host is shown when you search for Zephyr Flex?
+smol,agent,155,138,1,0,,,Help me pick the lower-mass option between Willow Studio and Willow Desk.
+smol,agent,156,139,1,0,,,Any published rates for shipping Willow Flex internationally?
+smol,agent,157,140,1,0,,,I need a pretax total for multiple copies of Zephyr Desk.
+smol,agent,158,140,2,0,,,Just three units in all.
+smol,agent,159,141,1,0,,,"One check down on Willow Studio, yet the lamp is too dim."
+smol,agent,160,141,2,0,,,I finished this check: Select the standard brightness profile.
+smol,agent,161,142,1,0,,,It's been 20 months since delivery of Zephyr Desk. Today is my first report of a confirmed production defect. Am I eligible?
+smol,agent,162,143,1,0,,,I only remember AX29 at the beginning of the part number. What should I reorder?
+smol,agent,163,143,2,0,,,The complete code reads AX29-3.
+smol,agent,164,144,1,0,,,"I need something for lighting a desk. Which costs less, Willow Desk or Willow Flex?"
+smol,agent,165,145,1,0,,,I'm filing a report on AX29-4 after both fixes failed because the lamp is too dim. What's the device called?
+smol,agent,166,146,1,0,,,I'm choosing by weight alone. Do I carry Willow Go or Willow Desk?
+smol,agent,167,147,1,0,,,"What else do I get with Zephyr Desk, and how many grams is the device?"
+smol,agent,168,148,1,0,,,Would the warranty accept a confirmed manufacturing defect on Willow Go first logged 14 months after receipt?
+smol,agent,169,149,1,0,,,Check your records for Zephyr Go and send its part number.
+smol,agent,170,150,1,0,,,Could you total two Zephyr Desk items for me? Leave out tax.

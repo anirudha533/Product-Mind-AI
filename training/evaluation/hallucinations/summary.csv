@@ -1,0 +1,11 @@
+model,arm,replies,unsupported,rate_pct,catalogue,price,policy,procedure,also_credited,credited_clear,other_miss
+qwen,original,170,94,55.29,45,9,14,26,0,20,56
+smol,original,170,91,53.53,40,6,4,41,0,8,71
+qwen,original-rag,170,56,32.94,10,2,20,24,14,83,31
+smol,original-rag,170,69,40.59,19,3,16,31,9,44,57
+qwen,tuned,170,91,53.53,48,16,15,12,0,30,49
+smol,tuned,170,89,52.35,39,25,18,7,0,28,53
+qwen,tuned-rag,170,9,5.29,1,1,2,5,0,139,22
+smol,tuned-rag,170,30,17.65,8,6,6,10,1,118,22
+qwen,agent,170,0,0.0,0,0,0,0,0,165,5
+smol,agent,170,0,0.0,0,0,0,0,0,165,5

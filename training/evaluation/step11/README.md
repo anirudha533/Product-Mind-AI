@@ -14,6 +14,8 @@
 | Tuned + RAG | 139 (81.8%) | 119 (70.0%) | 0.88 | 1.77 |
 | Full chatbot | 165 (97.1%) | 165 (97.1%) | 1.05 | 1.55 |
 
+[Step 16](../hallucinations/README.md) separately reviews unsupported claims across the same ten runs, including errors the number and code checks could miss.
+
 ## What made the difference
 
 Document search gave the tuned models 109 more correct replies for Qwen and 91 more for SmolLM2. For example, Qwen priced two Zephyr Go devices at USD 199.99 in the original run. With search it found the correct USD 124 total. All four RAG-only runs retrieved the target product code on 148 of 150 applicable turns.
