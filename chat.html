@@ -1,36 +1,51 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>NovaTech · Customer support</title>
+<link rel="stylesheet" href="/nova.css">
 <style>
-*{box-sizing:border-box}body{margin:0;height:100dvh;display:flex;flex-direction:column;background:#f7f9f7;color:#142f2c;font:16px/1.55 system-ui}
-header,form,header div{display:flex;align-items:center;gap:12px}header{background:white;padding:16px 5%;border-bottom:1px solid #dde5e2;justify-content:space-between}
-.logo,form button{color:white;background:#006354;border-radius:14px;width:44px;height:44px;display:grid;place-items:center;font-size:23px;font-weight:700}
-button,textarea{font:inherit;color:inherit}button{cursor:pointer;background:white;border:1px solid #d7e2de;border-radius:14px;padding:9px 15px}button:hover{background:#e2f4ee;color:#005649}button:disabled{opacity:.55;cursor:wait}
-main{flex:1;overflow:auto}section,footer{width:min(760px,92%);margin:auto}
-#welcome{padding:clamp(30px,10vh,110px) 0 28px}small{color:#526965;font-size:13px;display:block}h1{font-size:clamp(30px,5vw,44px);letter-spacing:-.05em;margin:8px 0 22px;line-height:1.15}
-nav{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}nav button{text-align:left;padding:16px;font-weight:600}nav button:after{content:'↗';float:right;color:#007765}
-article{white-space:pre-wrap;overflow-wrap:anywhere;max-width:92%;width:fit-content;background:white;border:1px solid #e0e8e5;border-radius:5px 20px 20px;padding:14px 18px;margin:18px 0}
-.me{margin-left:auto;background:#005c50;color:white;border-radius:20px 5px 20px 20px}article small{margin-bottom:6px;font-weight:600;color:#006454}
-form{background:white;padding:12px;border:1px solid #cadad6;border-radius:24px;box-shadow:0 6px 24px #003a3010}form:focus-within{border-color:#008673}textarea{border:none;outline:none;resize:none;flex:1;min-width:0;padding:8px}form button{padding:0;border:0}footer small{text-align:center;padding:10px 0 16px}
-@media(max-width:540px){nav button{font-size:14px;padding:10px}nav button:after{display:none}header{font-size:14px}header button{padding:7px}footer small{font-size:12px}}
+body{height:100dvh;display:flex;flex-direction:column}
+main{flex:1;overflow:auto}
+section,footer{width:min(990px,92%);margin:auto}
+#welcome{padding:clamp(20px,5vh,60px) 0 24px}
+h2{font-size:19px;letter-spacing:-.5px;margin:28px 0 14px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+nav button{position:relative;background:white;border:1px solid #dbe7e6;box-shadow:0 3px 6px #193f4205;border-radius:17px;padding:18px;text-align:left;font-weight:600}
+nav svg{display:block;width:40px;height:40px;padding:9px;color:#007568;background:#dcf6ee;border-radius:12px;margin-bottom:14px}
+nav button:nth-child(3n+2) svg{color:#465ec1;background:#e8eeff}
+nav button:nth-child(3n) svg{color:#b55814;background:#fff0d9}
+nav button:nth-child(4n) svg{color:#7952b2;background:#f1eaff}
+nav button:after{content:'↗';position:absolute;right:16px;top:14px;font-size:18px;color:#779190}
+nav button:is(:hover,.selected){border-color:#189688;transform:translateY(-3px);box-shadow:0 7px 15px #135a5014;background:#fafffe}
+article{white-space:pre-wrap;overflow-wrap:anywhere;max-width:92%;width:fit-content;background:white;border:1px solid #dae7e6;border-radius:5px 20px 20px;padding:14px 18px;margin:18px 0}
+.me{margin-left:auto;background:#00685f;color:white;border-radius:20px 5px 20px 20px}
+article small{margin-bottom:6px;font-weight:600;color:#006454}
+form{display:flex;align-items:center;background:white;padding:12px;border:1px solid #c6dad7;border-radius:21px;box-shadow:0 6px 24px #003a300c}
+form:focus-within{border-color:#008673;box-shadow:0 0 0 3px #00867318}
+textarea{border:none;outline:none!important;resize:none;flex:1;min-width:0;padding:8px;font-size:16px}
+form button{display:grid;place-items:center;background:#00685f;color:white;border-radius:14px;width:44px;height:44px;padding:0;border:0}
+form button:hover,#reset:hover{background:#004b47}
+footer small{text-align:center;padding:10px 0 16px}
+@media(max-width:740px){nav{grid-template-columns:repeat(2,1fr);gap:9px}nav button{font-size:13px;padding:12px}nav svg{width:32px;height:32px;padding:6px;margin-bottom:7px}footer small{font-size:11px;padding:6px 0}header svg{display:none}h2{margin:16px 0 10px}form{padding:7px}}
 </style>
-<header><div><span class="logo">N</span><strong>NovaTech</strong> Support</div><a href="/dashboard" style="color:inherit;font-size:13px">Dashboard</a><button id="reset">＋ New chat</button></header>
+<header><strong>NovaTech</strong><a href="/dashboard"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Dashboard</a><button id="reset">＋ New chat</button></header>
 <main><section>
-<div id="welcome"><small>ENGLISH SUPPORT &nbsp; / &nbsp; LOCAL DEMO</small>
+<div id="welcome"><div class="hero"><b>NOVATECH SUPPORT</b>
 <h1>How can we help?</h1>
+<p>Ask a question or pick a shortcut below.</p></div>
+<h2>Quick actions</h2>
 <nav>
-<button data-q="Search for NovaBook">Find a product</button>
-<button data-q="Where is my order NT-2102?">Track a demo order</button>
-<button data-q="Compare NovaBook Air and Pro">Compare laptops</button>
-<button data-q="Is NovaBook Air in stock?">Check stock</button>
-<button data-q="I dropped my NovaBook Air. Is that covered?">Check warranty</button>
-<button data-q="Please create a support ticket for ">Open a ticket</button>
-<button data-q="My NovaBook won’t connect to wireless internet. What should I try?">Fix Wi-Fi</button>
-<button data-q="Where is the NovaTech recycling desk located?">Find recycling desk</button>
+<button data-q="Search for NovaBook"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 16l5 5M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/></svg>Find a product</button>
+<button data-q="Where is my order NT-2102?"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h12v12H7M2 17h1m11-9h4l4 5v4h-2m-6 0h2M7 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0m13 0a2 2 0 1 1-4 0 2 2 0 1 1 4 0"/></svg>Track demo order</button>
+<button data-q="Compare NovaBook Air and Pro"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-4-4m4 14H3l4 4"/></svg>Compare laptops</button>
+<button data-q="Is NovaBook Air in stock?"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-5 9 5v10l-9 5-9-5zM3 7l9 5 9-5m-9 5v10M8 5l9 5"/></svg>Check stock</button>
+<button data-q="I dropped my NovaBook Air. Is that covered?"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM8 11l3 3 5-5"/></svg>Check warranty</button>
+<button data-q="Please create a support ticket for "><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v5a2 2 0 0 0 0 4v5H2v-5a2 2 0 0 0 0-4zM15 8v1m0 3v1m0 3v1"/></svg>Open a ticket</button>
+<button data-q="My NovaBook won’t connect to wireless internet. What should I try?"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8q10-9 20 0M5 12q7-6 14 0M8 16q4-4 8 0m-4 4h.1"/></svg>Fix Wi-Fi</button>
+<button data-q="Where is the NovaTech recycling desk located?"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10q0 5-8 12-8-7-8-12a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>Find recycling desk</button>
 </nav></div>
 <div id="messages" role="log" aria-live="polite"></div>
 </section></main>
-<footer><form><textarea aria-label="Your question" rows="1" maxlength="2000" placeholder="Ask about a NovaTech product…" required></textarea><button aria-label="Send question">↑</button></form>
+<footer><form><textarea aria-label="Your question" rows="1" maxlength="2000" placeholder="Ask about a NovaTech product…" required></textarea><button aria-label="Send question"><svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button></form>
 <small>New chat or refresh clears context. Demo tickets are saved locally. Avoid personal details.</small></footer>
 <script>
 const $=s=>document.querySelector(s), box=$('textarea'), form=$('form'), log=$('#messages')
@@ -43,8 +58,14 @@ function bubble(text,mine=false){
  item.scrollIntoView({block:'end'})
  return item
 }
-$('#reset').onclick=()=>{memory={};log.replaceChildren();$('#welcome').hidden=false;box.value='';box.focus()}
-document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{box.value=b.dataset.q;box.focus();box.setSelectionRange(box.value.length,box.value.length)})
+function highlight(){
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('selected',b.dataset.q===box.value))
+ box.style.height='auto'
+ box.style.height=Math.min(116,box.scrollHeight)+'px'
+}
+box.oninput=highlight
+$('#reset').onclick=()=>{memory={};log.replaceChildren();$('#welcome').hidden=false;box.value='';highlight();box.focus();$('main').scrollTop=0}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{box.value=b.dataset.q;highlight();box.focus();box.setSelectionRange(box.value.length,box.value.length)})
 box.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit()}}
 form.onsubmit=async e=>{
  e.preventDefault()
@@ -52,6 +73,7 @@ form.onsubmit=async e=>{
  if(!question||box.disabled)return
  $('#welcome').hidden=true
  box.value=''
+ highlight()
  const busy=v=>{box.disabled=$('form button').disabled=$('#reset').disabled=v}
  busy(true)
  bubble(question,true)

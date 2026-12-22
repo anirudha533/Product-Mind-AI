@@ -1,0 +1,29 @@
+*{box-sizing:border-box}
+body{margin:0;color:#10333a;background:#f4f8f8;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{display:flex;align-items:center;gap:20px;padding:15px 5%;background:white;border-bottom:1px solid #dae7e6}
+header strong{display:flex;align-items:center;margin-right:auto;gap:10px;font-size:21px;letter-spacing:-.8px}
+header strong:before{content:"";width:36px;height:36px;background:#006b63 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Cpath d='M8 26L12 10 23 26 27 10' fill='none' stroke='white' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E");border-radius:11px}
+header a,#reset{display:flex;align-items:center;gap:7px;color:#17484b;text-decoration:none;font-size:14px;font-weight:600}
+header a:hover{color:#008477}
+#reset,#run{color:white;background:#00685f;border:none;border-radius:11px;padding:10px 16px}
+button,textarea,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:disabled{opacity:.55;cursor:wait}
+:focus-visible{outline:3px solid #09968b;outline-offset:3px}
+.hero{background:#def6ef url(/landscape.svg) right bottom/auto 100% no-repeat;padding:36px 4%;border-radius:24px;overflow:hidden}
+.hero b{font-size:11px;letter-spacing:1.6px;color:#006b63;display:flex;align-items:center;gap:10px}
+.hero b:before{content:"";background:#00947d;width:7px;height:7px;border-radius:50%;box-shadow:0 0 0 4px #0ba98921}
+h1{font-size:clamp(32px,4vw,48px);letter-spacing:-.052em;margin:12px 0 8px;line-height:1.1}
+.hero p{margin:0;color:#325a5b;font-size:16px}
+small{display:block;color:#566e76;font-size:13px}
+@media(max-width:960px){.hero{background-size:55% auto;padding:24px 4%;background-image:linear-gradient(90deg,#def6ef,transparent),url(/landscape.svg);background-size:75% 100%,auto 100%}}
+@media(max-width:740px){
+header{gap:12px;padding:12px 4%}header strong{font-size:17px;gap:6px}header strong:before{width:29px;height:29px}
+header a,#reset{font-size:12px}#reset{padding:8px}
+.hero{background-image:linear-gradient(#def6ef,transparent 65%),url(/landscape.svg);background-size:100% 138px,370px auto;padding:22px 20px 102px}
+.hero p{font-size:14px;max-width:280px}}
+@media(prefers-reduced-motion:no-preference){
+button,a,article{transition:background .2s,box-shadow .2s,transform .2s,color .2s}
+button:active{transform:scale(.97)}
+article{animation:enter .24s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(6px)}}}

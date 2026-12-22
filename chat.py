@@ -27,6 +27,9 @@ class Chat(BaseHTTPRequestHandler):
         self.wfile.write(body)
 
     def do_GET(self):
+        if self.path in ("/nova.css", "/landscape.svg"):
+            mime = "text/css" if self.path.endswith(".css") else "image/svg+xml"
+            return self.send_body(Path(__file__).with_name(self.path[1:]).read_bytes(), mime)
         if self.path == "/release":
             return self.send_body((Path(__file__).parent/"final_release.json").read_bytes(), "application/json")
         if self.path == "/adapters":

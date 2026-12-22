@@ -14,6 +14,20 @@ The narrated demo follows a customer through a stock check, compares both models
 
 [Roadmap review and remaining experiments](docs/roadmap-review.md) · [Docker deployment](DOCKER.md) · [Final evaluation](training/evaluation/step11/README.md)
 
+## Screenshots
+
+### NovaTech customer chat
+
+Choose a shortcut to fill in a question, edit it if needed, then send it. The eight shortcuts cover product searches, orders, troubleshooting and more.
+
+[![NovaTech support home with eight quick actions and a message box](docs/screenshots/novatech.png)](docs/screenshots/novatech.png)
+
+### ProductMind AI dashboard
+
+Select **Compare both models**, choose **Stock** and click **Compare answers**. Qwen and SmolLM2 receive the same inventory result so you can compare how each model uses it.
+
+[![ProductMind AI model playground showing configuration controls and side-by-side answers to a NovaBook Air stock question](docs/screenshots/playground.png)](docs/screenshots/playground.png)
+
 ## Explore the training notebooks
 
 [Start with the notebook guide](notebooks/README.md) or open the saved examples on GitHub.

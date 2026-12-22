@@ -28,3 +28,6 @@ knowledge/uploads/**
 !grounded.py
 !long_context.py
 !final_release.json
+
+!nova.css
+!landscape.svg

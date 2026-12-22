@@ -29,17 +29,51 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 #releaseCards p{color:#39415a}
 #scores{overflow:auto}
 </style>
-<header><strong><span class="logo">P</span>ProductMind AI</strong><a href="/">Customer chat ↗</a></header>
-<main><b>NOVATECH &nbsp; / &nbsp; LOCAL WORKSPACE</b><h1>Model playground</h1><nav><a href="#history">History ↓</a> · <a href="#activation">Active models ↓</a> · <a href="#training" onclick="document.querySelector('#training').open=true">Training settings ↓</a> · <a href="#scores">Final results ↓</a></nav>
-<form id="uploadForm" style="background:white;padding:18px 22px;border:1px solid #dee1eb;border-radius:16px;margin-bottom:20px;overflow-wrap:anywhere">
-<div class="row">
-<div><label for="documentFile" style="margin:0">Add a knowledge document</label>
-<small>PDF with text, Markdown, TXT, CSV or JSON · Up to 2 MiB and 250 passages</small></div>
-<input style="max-width:100%;min-width:0;font-size:13px" id="documentFile" type="file" required accept=".pdf,.md,.txt,.csv,.json">
-<button id="uploadButton">Upload and index</button></div>
-<small id="uploadStatus" role="status" style="margin-top:10px">Use trusted documents only. Files stay on this Mac and are searchable by everyone using this app.</small>
-</form>
-<form class="grid">
+<link rel="stylesheet" href="/nova.css">
+<style>
+main{margin:26px auto}
+.hero{padding:25px 34px}
+h1{font-size:36px}
+.tabs{position:sticky;top:0;z-index:2;padding:10px 0;gap:5px;flex-wrap:nowrap;overflow:auto;background:#f4f8f8;margin:8px 0 10px}
+.tabs a{padding:9px 14px;font-size:14px;border-radius:10px;color:#486369;white-space:nowrap}
+.tabs a:hover,.tabs a.active{background:#d7efe9;color:#00594e}
+[id],.grid{scroll-margin-top:78px}
+.grid{grid-template-columns:306px minmax(0,1fr)}
+.grid>div{min-width:0}
+section,fieldset,article,#uploadForm,#training,#scores{border-color:#dce7e6;box-shadow:0 4px 14px #0d454506}
+h2{letter-spacing:-.4px;font-size:19px}
+.grid h2{display:flex;align-items:center;gap:10px}
+.grid h2:before{content:"";background:#16a692;width:5px;height:20px;border-radius:4px}
+a,b,#status,#releaseCards strong{color:#00685f}
+p{color:#566e76}
+select,textarea{background:#fbfdfd;border-color:#d7e4e2}
+textarea:focus,select:focus{outline-color:#1a9187}
+button,input::file-selector-button{border:none;padding:9px 13px;border-radius:9px;background:#e1f4ef;color:#00685f;font-size:13px;font-weight:600;cursor:pointer}
+input{accent-color:#00766c}
+label.row input[type=checkbox]{appearance:none;background:#aababc;width:36px;height:21px;border-radius:20px;padding:3px;cursor:pointer;flex:none}
+label.row input[type=checkbox]:checked{background:#00796f}
+label.row input[type=checkbox]:before{display:block;content:"";width:15px;height:15px;border-radius:50%;background:white;transition:transform .18s}
+label.row input[type=checkbox]:checked:before{transform:translateX(15px)}
+#remember{vertical-align:middle;margin-left:0}
+#value{color:#00685f;background:#def6ef;padding:2px 9px;border-radius:7px}
+#run,#uploadButton,#launch{background:#00685f;color:white;font-weight:600}
+#run{padding:12px 23px}
+#releaseCards article{background:#edf9f5}
+#releaseCards article+article{background:#eef1ff}
+#releaseCards article+article strong{color:#5149a5}
+@media(max-width:800px){.grid{grid-template-columns:1fr}.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}.tabs a{text-align:center;padding:7px 2px;font-size:13px}[id],.grid{scroll-margin-top:98px}.hero{padding:22px 18px 105px}h1{font-size:29px}section,fieldset{padding:16px}#documentFile{width:100%}}
+</style>
+<header><strong>ProductMind AI</strong><a href="/">Customer chat ↗</a></header>
+<main><div class="hero"><b>NOVATECH WORKSPACE</b><h1>Model playground</h1><p>Test Qwen and SmolLM2 with your own questions.</p></div>
+<nav class="tabs" aria-label="Workspace">
+<a href="#play" class="active">Playground</a>
+<a href="#uploadForm">Documents</a>
+<a href="#history">History</a>
+<a href="#activation">Active models</a>
+<a href="#training">Training</a>
+<a href="#scores">Results</a>
+</nav>
+<form class="grid" id="play">
 <fieldset><h2>Configuration</h2>
 <label for="mode">Model selection</label>
 <select id="mode"><option value="both">Compare both models</option><option value="auto">Automatic routing</option><option value="qwen">Qwen2.5 · 1.5B</option><option value="smol">SmolLM2 · 1.7B</option></select>
@@ -58,10 +92,11 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 </fieldset>
 <div><section><h2><label for="question" style="font:inherit;margin:0">Customer question</label></h2>
 <textarea required maxlength="2000" id="question" rows="3" placeholder="Type an English question or choose an example…">Where is the NovaTech recycling desk located?</textarea>
+<nav><button type="button" data-q="Where is the NovaTech recycling desk located?">Recycling</button><button type="button" data-q="My NovaBook won’t connect to wireless internet. What should I try?">Wi-Fi help</button><button type="button" data-q="Is NovaBook Air in stock?">Stock</button><button type="button" data-q="Where is my order NT-2102?">Order status</button></nav>
 <div class="row"><label for="systemPrompt">Custom system prompt · optional</label><button id="clearPrompt" type="button">Use default</button></div>
 <textarea id="systemPrompt" maxlength="1500" rows="2" placeholder="Answer in one short sentence. Include the exact location."></textarea>
 <small>Applies to this playground only. Both models receive the same instructions. Leave blank for the default prompt.</small>
-<nav><button type="button" data-q="Where is the NovaTech recycling desk located?">Recycling</button><button type="button" data-q="My NovaBook won’t connect to wireless internet. What should I try?">Wi-Fi help</button><button type="button" data-q="Is NovaBook Air in stock?">Stock</button><button type="button" data-q="Where is my order NT-2102?">Order status</button></nav>
+
 <label style="font-size:13px"><input type="checkbox" id="remember" checked> Save this run in this browser</label>
 <div class="row"><small>Each run starts fresh. Models run one at a time.</small><button id="run">Compare answers →</button></div></section>
 <div id="status" role="status"></div>
@@ -70,6 +105,14 @@ details{background:#eaf1f1;border-radius:12px;padding:14px;color:#25565a;font-si
 <div id="cards"></div>
 <p>Outputs are unedited. Verify company facts against the reference. Times include model loading and generation.</p>
 </div></form>
+<form id="uploadForm" style="background:white;padding:18px 22px;border:1px solid #dee1eb;border-radius:16px;margin-bottom:20px;overflow-wrap:anywhere">
+<div class="row">
+<div><label for="documentFile" style="margin:0">Add a knowledge document</label>
+<small>PDF with text, Markdown, TXT, CSV or JSON · Up to 2 MiB and 250 passages</small></div>
+<input style="max-width:100%;min-width:0;font-size:13px" id="documentFile" type="file" required accept=".pdf,.md,.txt,.csv,.json">
+<button id="uploadButton">Upload and index</button></div>
+<small id="uploadStatus" role="status" style="margin-top:10px">Use trusted documents only. Files stay on this Mac and are searchable by everyone using this app.</small>
+</form>
 <section id="history" style="margin-top:22px;overflow-wrap:anywhere">
 <div class="row"><h2 style="margin:0">Playground history</h2><button type="button" id="clearHistory">Clear history</button></div>
 <p>Last 20 runs in this browser on this address. Saved runs include prompts, settings, answers and reference text. Open a run to review it without calling models or tools. Running again uses the currently active adapters.</p>
@@ -255,10 +298,18 @@ $('#uploadForm').onsubmit=async event=>{
    input.value=''
    $('#rag').checked=true
    reset()
-   message.textContent='Ready · '+result.source+' · '+result.passages+' searchable passage'+(result.passages===1?'':'s')+'. Ask a question below.'
+   message.textContent='Ready · '+result.source+' · '+result.passages+' searchable passage'+(result.passages===1?'':'s')+'. Return to Playground to ask a question.'
  }catch{message.textContent='Upload failed. Check the local server and try again.'}
  finally{input.disabled=$('#uploadButton').disabled=false}
 }
+const tabs=[...document.querySelectorAll('.tabs a')]
+function updateTabs(){
+ const active=tabs.filter(a=>$(a.hash).getBoundingClientRect().top<=100).pop()||tabs[0]
+ for(const a of tabs)a.classList.toggle('active',a===active)
+}
+window.addEventListener('scroll',updateTabs)
+if(location.hash==='#training')$('#training').open=true
+$('.tabs a[href="#training"]').onclick=()=>{$('#training').open=true}
 for(const btn of document.querySelectorAll('nav button'))btn.onclick=()=>{q.value=btn.dataset.q;reset();q.focus()}
 form.onsubmit=async e=>{
  e.preventDefault()
